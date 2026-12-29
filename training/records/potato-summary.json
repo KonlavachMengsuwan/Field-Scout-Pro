@@ -1,0 +1,34 @@
+{
+  "field": {
+    "potatoes": 343,
+    "windows": 97,
+    "weeds": 213,
+    "other": 8
+  },
+  "zoom": {
+    "potatoes": 624,
+    "windows": 291,
+    "weeds": 151,
+    "other": 8
+  },
+  "backdrop": {
+    "weeds": 1822,
+    "windows": 155
+  },
+  "group": {
+    "weeds": 1396,
+    "potatoes": 1424,
+    "windows": 310
+  },
+  "comparison": {
+    "other": 1301,
+    "windows": 235,
+    "weeds": 1754
+  },
+  "validation": {
+    "weeds": 1398,
+    "windows": 145,
+    "other": 426,
+    "potatoes": 7
+  }
+}

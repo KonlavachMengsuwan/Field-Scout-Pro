@@ -1,0 +1,60 @@
+{
+  "before": {
+    "wn": 1647,
+    "wh": 841,
+    "wp": 1521,
+    "tn": 358,
+    "th": 131,
+    "tp": 480,
+    "correctTiny": 155,
+    "sn": 763,
+    "sh": 429,
+    "pn": 9,
+    "ph": 2,
+    "pp": 5,
+    "miss": 10,
+    "overlap": 4,
+    "overlapHit": 0,
+    "precision": 0.5529257067718606,
+    "tinyRecall": 0.3659217877094972,
+    "tinyPrecision": 0.3229166666666667,
+    "f1": 0.5309343434343434
+  },
+  "result": {
+    "wn": 1647,
+    "wh": 936,
+    "wp": 1687,
+    "tn": 358,
+    "th": 184,
+    "tp": 611,
+    "correctTiny": 222,
+    "sn": 763,
+    "sh": 452,
+    "pn": 9,
+    "ph": 6,
+    "pp": 10,
+    "miss": 7,
+    "overlap": 4,
+    "overlapHit": 3,
+    "precision": 0.5548310610551275,
+    "tinyRecall": 0.5139664804469274,
+    "tinyPrecision": 0.36333878887070375,
+    "f1": 0.5614877024595081
+  },
+  "chosen": {
+    "tiny": {
+      "cut": 0.32,
+      "floor": 0.72,
+      "blend": 1,
+      "limit": 30,
+      "minArea": 225
+    },
+    "potato": {
+      "group": 0.31,
+      "single": 0.7,
+      "seed": 0.35,
+      "raw": 0.2,
+      "geo": 0.5
+    }
+  }
+}

@@ -1,0 +1,17 @@
+mode,band,reference,matched,predicted,correct_predictions,within_band_matches
+multi,under_30,432,200,598,235,176
+multi,30_to_79,1053,677,1002,657,615
+multi,80_to_159,369,268,307,247,239
+multi,160_or_more,274,229,257,235,224
+multi,under_10,0,0,9,0,0
+multi,10_to_19,56,18,150,22,7
+multi,20_to_29,376,182,439,213,144
+multi,30_to_159,1422,945,1309,904,875
+detail,under_30,432,261,730,295,232
+detail,30_to_79,1053,714,1033,695,648
+detail,80_to_159,369,267,306,247,239
+detail,160_or_more,274,229,256,234,224
+detail,under_10,0,0,0,0,0
+detail,10_to_19,56,29,155,27,12
+detail,20_to_29,376,232,575,268,189
+detail,30_to_159,1422,981,1339,942,908

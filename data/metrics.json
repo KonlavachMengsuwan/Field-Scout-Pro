@@ -1,0 +1,406 @@
+{
+  "multi": {
+    "combined": {
+      "frames": 224,
+      "sessions": 58,
+      "crop": {
+        "reference": 1013,
+        "predicted": 956,
+        "matched": 842,
+        "missed": 171,
+        "extra": 114,
+        "recall": 0.8311944718657454,
+        "precision": 0.8807531380753139,
+        "f1": 0.8552564753682073
+      },
+      "weed": {
+        "reference": 2128,
+        "predicted": 2164,
+        "matched": 1374,
+        "missed": 754,
+        "extra": 790,
+        "recall": 0.6456766917293233,
+        "precision": 0.6349353049907579,
+        "f1": 0.6402609506057781,
+        "small": 1037,
+        "small_matched": 712,
+        "small_recall": 0.686595949855352,
+        "count_mae": 2.5535714285714284,
+        "tiny_count_mae": 1.5267857142857142,
+        "by_long_edge_px": {
+          "under_30": {
+            "reference": 432,
+            "matched": 200,
+            "predicted": 598,
+            "correct_predictions": 235,
+            "within_band_matches": 176,
+            "missed": 232,
+            "false_positive": 363,
+            "recall": 0.46296296296296297,
+            "precision": 0.39297658862876256
+          },
+          "30_to_79": {
+            "reference": 1053,
+            "matched": 677,
+            "predicted": 1002,
+            "correct_predictions": 657,
+            "within_band_matches": 615,
+            "missed": 376,
+            "false_positive": 345,
+            "recall": 0.6429249762583096,
+            "precision": 0.655688622754491
+          },
+          "80_to_159": {
+            "reference": 369,
+            "matched": 268,
+            "predicted": 307,
+            "correct_predictions": 247,
+            "within_band_matches": 239,
+            "missed": 101,
+            "false_positive": 60,
+            "recall": 0.7262872628726287,
+            "precision": 0.8045602605863192
+          },
+          "160_or_more": {
+            "reference": 274,
+            "matched": 229,
+            "predicted": 257,
+            "correct_predictions": 235,
+            "within_band_matches": 224,
+            "missed": 45,
+            "false_positive": 22,
+            "recall": 0.8357664233576643,
+            "precision": 0.914396887159533
+          },
+          "under_10": {
+            "reference": 0,
+            "matched": 0,
+            "predicted": 9,
+            "correct_predictions": 0,
+            "within_band_matches": 0,
+            "missed": 0,
+            "false_positive": 9,
+            "recall": null,
+            "precision": 0.0
+          },
+          "10_to_19": {
+            "reference": 56,
+            "matched": 18,
+            "predicted": 150,
+            "correct_predictions": 22,
+            "within_band_matches": 7,
+            "missed": 38,
+            "false_positive": 128,
+            "recall": 0.32142857142857145,
+            "precision": 0.14666666666666667
+          },
+          "20_to_29": {
+            "reference": 376,
+            "matched": 182,
+            "predicted": 439,
+            "correct_predictions": 213,
+            "within_band_matches": 144,
+            "missed": 194,
+            "false_positive": 226,
+            "recall": 0.48404255319148937,
+            "precision": 0.48519362186788156
+          },
+          "30_to_159": {
+            "reference": 1422,
+            "matched": 945,
+            "predicted": 1309,
+            "correct_predictions": 904,
+            "within_band_matches": 875,
+            "missed": 477,
+            "false_positive": 405,
+            "recall": 0.6645569620253164,
+            "precision": 0.6906035141329259
+          }
+        }
+      },
+      "count": {
+        "mae": 0.6026785714285714,
+        "exact": 137
+      }
+    },
+    "potatoes": {
+      "frames": 7,
+      "sessions": 3,
+      "potato": {
+        "reference": 19,
+        "located": 12,
+        "recall": 0.631578947368421,
+        "issued": 12,
+        "named": 12,
+        "precision": 1.0,
+        "false_positive": 0,
+        "mae": 1.0,
+        "overlapping": {
+          "10": {
+            "reference": 7,
+            "located": 3,
+            "named": 3,
+            "pairs": 4,
+            "pairs_located": 0,
+            "pairs_named": 0
+          }
+        }
+      }
+    },
+    "potato_overlap10": {
+      "frames": 2,
+      "sessions": 2,
+      "potato": {
+        "reference": 13,
+        "located": 6,
+        "recall": 0.46153846153846156,
+        "issued": 6,
+        "named": 6,
+        "precision": 1.0,
+        "false_positive": 0,
+        "mae": 3.5,
+        "overlapping": {
+          "10": {
+            "reference": 7,
+            "located": 3,
+            "named": 3,
+            "pairs": 4,
+            "pairs_located": 0,
+            "pairs_named": 0
+          }
+        }
+      }
+    },
+    "all": {
+      "frames": 231,
+      "sessions": 60,
+      "potato": {
+        "reference": 19,
+        "located": 12,
+        "recall": 0.631578947368421,
+        "issued": 16,
+        "named": 12,
+        "precision": 0.75,
+        "false_positive": 4,
+        "mae": 0.047619047619047616,
+        "overlapping": {
+          "10": {
+            "reference": 7,
+            "located": 3,
+            "named": 3,
+            "pairs": 4,
+            "pairs_located": 0,
+            "pairs_named": 0
+          }
+        }
+      }
+    }
+  },
+  "detail": {
+    "combined": {
+      "frames": 224,
+      "sessions": 58,
+      "crop": {
+        "reference": 1013,
+        "predicted": 962,
+        "matched": 842,
+        "missed": 171,
+        "extra": 120,
+        "recall": 0.8311944718657454,
+        "precision": 0.8752598752598753,
+        "f1": 0.8526582278481013
+      },
+      "weed": {
+        "reference": 2128,
+        "predicted": 2325,
+        "matched": 1471,
+        "missed": 657,
+        "extra": 854,
+        "recall": 0.6912593984962406,
+        "precision": 0.6326881720430108,
+        "f1": 0.6606781944756344,
+        "small": 1037,
+        "small_matched": 732,
+        "small_recall": 0.7058823529411765,
+        "count_mae": 2.8080357142857144,
+        "tiny_count_mae": 1.8035714285714286,
+        "by_long_edge_px": {
+          "under_30": {
+            "reference": 432,
+            "matched": 261,
+            "predicted": 730,
+            "correct_predictions": 295,
+            "within_band_matches": 232,
+            "missed": 171,
+            "false_positive": 435,
+            "recall": 0.6041666666666666,
+            "precision": 0.4041095890410959
+          },
+          "30_to_79": {
+            "reference": 1053,
+            "matched": 714,
+            "predicted": 1033,
+            "correct_predictions": 695,
+            "within_band_matches": 648,
+            "missed": 339,
+            "false_positive": 338,
+            "recall": 0.6780626780626781,
+            "precision": 0.6727976766698935
+          },
+          "80_to_159": {
+            "reference": 369,
+            "matched": 267,
+            "predicted": 306,
+            "correct_predictions": 247,
+            "within_band_matches": 239,
+            "missed": 102,
+            "false_positive": 59,
+            "recall": 0.7235772357723578,
+            "precision": 0.8071895424836601
+          },
+          "160_or_more": {
+            "reference": 274,
+            "matched": 229,
+            "predicted": 256,
+            "correct_predictions": 234,
+            "within_band_matches": 224,
+            "missed": 45,
+            "false_positive": 22,
+            "recall": 0.8357664233576643,
+            "precision": 0.9140625
+          },
+          "under_10": {
+            "reference": 0,
+            "matched": 0,
+            "predicted": 0,
+            "correct_predictions": 0,
+            "within_band_matches": 0,
+            "missed": 0,
+            "false_positive": 0,
+            "recall": null,
+            "precision": null
+          },
+          "10_to_19": {
+            "reference": 56,
+            "matched": 29,
+            "predicted": 155,
+            "correct_predictions": 27,
+            "within_band_matches": 12,
+            "missed": 27,
+            "false_positive": 128,
+            "recall": 0.5178571428571429,
+            "precision": 0.17419354838709677
+          },
+          "20_to_29": {
+            "reference": 376,
+            "matched": 232,
+            "predicted": 575,
+            "correct_predictions": 268,
+            "within_band_matches": 189,
+            "missed": 144,
+            "false_positive": 307,
+            "recall": 0.6170212765957447,
+            "precision": 0.46608695652173915
+          },
+          "30_to_159": {
+            "reference": 1422,
+            "matched": 981,
+            "predicted": 1339,
+            "correct_predictions": 942,
+            "within_band_matches": 908,
+            "missed": 441,
+            "false_positive": 397,
+            "recall": 0.689873417721519,
+            "precision": 0.7035100821508589
+          }
+        }
+      },
+      "count": {
+        "mae": 0.6026785714285714,
+        "exact": 137
+      }
+    },
+    "potatoes": {
+      "frames": 7,
+      "sessions": 3,
+      "potato": {
+        "reference": 19,
+        "located": 13,
+        "recall": 0.6842105263157895,
+        "issued": 16,
+        "named": 13,
+        "precision": 0.8125,
+        "false_positive": 3,
+        "mae": 0.42857142857142855,
+        "overlapping": {
+          "10": {
+            "reference": 7,
+            "located": 4,
+            "named": 4,
+            "pairs": 4,
+            "pairs_located": 1,
+            "pairs_named": 1
+          }
+        }
+      }
+    },
+    "potato_overlap10": {
+      "frames": 2,
+      "sessions": 2,
+      "potato": {
+        "reference": 13,
+        "located": 7,
+        "recall": 0.5384615384615384,
+        "issued": 10,
+        "named": 7,
+        "precision": 0.7,
+        "false_positive": 3,
+        "mae": 1.5,
+        "overlapping": {
+          "10": {
+            "reference": 7,
+            "located": 4,
+            "named": 4,
+            "pairs": 4,
+            "pairs_located": 1,
+            "pairs_named": 1
+          }
+        }
+      }
+    },
+    "all": {
+      "frames": 231,
+      "sessions": 60,
+      "potato": {
+        "reference": 19,
+        "located": 13,
+        "recall": 0.6842105263157895,
+        "issued": 23,
+        "named": 13,
+        "precision": 0.5652173913043478,
+        "false_positive": 10,
+        "mae": 0.04329004329004329,
+        "overlapping": {
+          "10": {
+            "reference": 7,
+            "located": 4,
+            "named": 4,
+            "pairs": 4,
+            "pairs_located": 1,
+            "pairs_named": 1
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "combined": {
+      "under_30": {
+        "added": 70,
+        "lost": 9,
+        "retained": 191,
+        "net": 61
+      }
+    }
+  }
+}

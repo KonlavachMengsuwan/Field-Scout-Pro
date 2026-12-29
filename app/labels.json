@@ -1,0 +1,106 @@
+{
+  "weeds": [
+    {
+      "id": 29,
+      "latin": "Chenopodium hybridum",
+      "common": "Maple-leaf goosefoot"
+    },
+    {
+      "id": 30,
+      "latin": "Fallopia convolvulus",
+      "common": "Black-bindweed"
+    },
+    {
+      "id": 32,
+      "latin": "Amaranthus retroflexus",
+      "common": "Red-root amaranth"
+    },
+    {
+      "id": 33,
+      "latin": "Chenopodium album",
+      "common": "White goosefoot"
+    },
+    {
+      "id": 34,
+      "latin": "Datura stramonium",
+      "common": "Thornapple"
+    },
+    {
+      "id": 38,
+      "latin": "Cirsium arvense",
+      "common": "Creeping thistle"
+    },
+    {
+      "id": 39,
+      "latin": "Sonchus arvensis",
+      "common": "Field sowthistle"
+    },
+    {
+      "id": 66,
+      "latin": "Persicaria maculosa",
+      "common": "Redshank"
+    },
+    {
+      "id": 71,
+      "latin": "Centaurea cyanus",
+      "common": "Cornflower"
+    },
+    {
+      "id": 72,
+      "latin": "Agrostemma githago",
+      "common": "Common corncockle"
+    },
+    {
+      "id": 77,
+      "latin": "Plantago lanceolata",
+      "common": "Ribwort plantain"
+    },
+    {
+      "id": 89,
+      "latin": "Fallopia dumetorum",
+      "common": "Copse bindweed"
+    }
+  ],
+  "crops": [
+    {
+      "id": 1,
+      "common": "Maize",
+      "latin": "Zea mays"
+    },
+    {
+      "id": 7,
+      "common": "Sugar beet",
+      "latin": "Beta vulgaris subsp. vulgaris"
+    },
+    {
+      "id": 13,
+      "common": "Pea",
+      "latin": "Pisum sativum"
+    },
+    {
+      "id": 15,
+      "common": "Pumpkin",
+      "latin": "Cucurbita spp."
+    },
+    {
+      "id": 18,
+      "common": "Potato",
+      "latin": "Solanum tuberosum"
+    },
+    {
+      "id": 24,
+      "common": "Sunflower",
+      "latin": "Helianthus annuus"
+    },
+    {
+      "id": 27,
+      "common": "Faba bean",
+      "latin": "Vicia faba"
+    },
+    {
+      "id": 94,
+      "common": "Soybean",
+      "latin": "Glycine max"
+    }
+  ]
+}

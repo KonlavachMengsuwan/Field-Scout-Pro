@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 1200 552" role="img" aria-labelledby="heading summary" font-family="Arial, Helvetica, sans-serif">
+<title id="heading">Weed detection by size</title>
+<desc id="summary">Multi-Crop and Detail recall and precision by longer box side. Below 30 pixels, Detail found 61 more labeled weeds and produced 72 more unmatched predictions.</desc>
+<rect x="0" y="0" width="1200" height="552" fill="#fcfcf8"/>
+<text x="42" y="51" fill="#103e33" font-size="39" font-weight="700" text-anchor="start" font-family="Georgia, serif">Weed detection by size</text>
+<text x="44" y="83" fill="#536471" font-size="20" font-weight="400" text-anchor="start">224 field photos   ·   2,128 labeled weeds   ·   Box IoU ≥ 0.50</text>
+<rect x="825" y="43" width="33" height="15" fill="#536471"/>
+<text x="870" y="58" fill="#536471" font-size="22" font-weight="700" text-anchor="start">Multi-Crop</text>
+<rect x="1034" y="43" width="33" height="15" fill="#007561"/>
+<text x="1079" y="58" fill="#007561" font-size="22" font-weight="700" text-anchor="start">Detail</text>
+<rect x="44" y="103" width="1112" height="1" fill="#b8c5bd"/>
+<text x="44" y="139" fill="#103e33" font-size="24" font-weight="700" text-anchor="start">Longer side</text>
+<text x="44" y="164" fill="#536471" font-size="18" font-weight="400" text-anchor="start">Reference count</text>
+<rect x="26" y="176" width="1148" height="74" fill="#f7f1dc"/>
+<rect x="26" y="176" width="5" height="74" fill="#bc8823"/>
+<text x="44" y="211" fill="#103e33" font-size="22" font-weight="700" text-anchor="start">Below 30 px</text>
+<text x="44" y="235" fill="#536471" font-size="18" font-weight="400" text-anchor="start">n = 432</text>
+<rect x="44" y="250" width="1112" height="1" fill="#dce2dc"/>
+<text x="44" y="285" fill="#103e33" font-size="22" font-weight="700" text-anchor="start">30–79 px</text>
+<text x="44" y="309" fill="#536471" font-size="18" font-weight="400" text-anchor="start">n = 1,053</text>
+<rect x="44" y="324" width="1112" height="1" fill="#dce2dc"/>
+<text x="44" y="359" fill="#103e33" font-size="22" font-weight="700" text-anchor="start">80–159 px</text>
+<text x="44" y="383" fill="#536471" font-size="18" font-weight="400" text-anchor="start">n = 369</text>
+<rect x="44" y="398" width="1112" height="1" fill="#dce2dc"/>
+<text x="44" y="433" fill="#103e33" font-size="22" font-weight="700" text-anchor="start">160 px and up</text>
+<text x="44" y="457" fill="#536471" font-size="18" font-weight="400" text-anchor="start">n = 274</text>
+<rect x="44" y="472" width="1112" height="1" fill="#dce2dc"/>
+<text x="252" y="139" fill="#103e33" font-size="25" font-weight="700" text-anchor="start">Recall</text>
+<text x="402" y="139" fill="#536471" font-size="18" font-weight="400" text-anchor="start">by reference box size</text>
+<text x="252" y="165" fill="#536471" font-size="17" font-weight="400" text-anchor="middle">0%</text>
+<rect x="252" y="176" width="1" height="296" fill="#c8d3cd"/>
+<text x="421" y="165" fill="#536471" font-size="17" font-weight="400" text-anchor="middle">50%</text>
+<rect x="421" y="176" width="1" height="296" fill="#c8d3cd"/>
+<text x="590" y="165" fill="#536471" font-size="17" font-weight="400" text-anchor="middle">100%</text>
+<rect x="590" y="176" width="1" height="296" fill="#c8d3cd"/>
+<rect x="252" y="192" width="156.48" height="16" fill="#536471"/>
+<text x="668" y="207" fill="#536471" font-size="21" font-weight="400" text-anchor="end">46.3%</text>
+<rect x="252" y="218" width="204.21" height="16" fill="#007561"/>
+<text x="668" y="233" fill="#007561" font-size="21" font-weight="700" text-anchor="end">60.4%</text>
+<rect x="252" y="266" width="217.31" height="16" fill="#536471"/>
+<text x="668" y="281" fill="#536471" font-size="21" font-weight="400" text-anchor="end">64.3%</text>
+<rect x="252" y="292" width="229.19" height="16" fill="#007561"/>
+<text x="668" y="307" fill="#007561" font-size="21" font-weight="700" text-anchor="end">67.8%</text>
+<rect x="252" y="340" width="245.49" height="16" fill="#536471"/>
+<text x="668" y="355" fill="#536471" font-size="21" font-weight="400" text-anchor="end">72.6%</text>
+<rect x="252" y="366" width="244.57" height="16" fill="#007561"/>
+<text x="668" y="381" fill="#007561" font-size="21" font-weight="700" text-anchor="end">72.4%</text>
+<rect x="252" y="414" width="282.49" height="16" fill="#536471"/>
+<text x="668" y="429" fill="#536471" font-size="21" font-weight="400" text-anchor="end">83.6%</text>
+<rect x="252" y="440" width="282.49" height="16" fill="#007561"/>
+<text x="668" y="455" fill="#007561" font-size="21" font-weight="700" text-anchor="end">83.6%</text>
+<text x="740" y="139" fill="#103e33" font-size="25" font-weight="700" text-anchor="start">Precision</text>
+<text x="890" y="139" fill="#536471" font-size="18" font-weight="400" text-anchor="start">by predicted box size</text>
+<text x="740" y="165" fill="#536471" font-size="17" font-weight="400" text-anchor="middle">0%</text>
+<rect x="740" y="176" width="1" height="296" fill="#c8d3cd"/>
+<text x="909" y="165" fill="#536471" font-size="17" font-weight="400" text-anchor="middle">50%</text>
+<rect x="909" y="176" width="1" height="296" fill="#c8d3cd"/>
+<text x="1078" y="165" fill="#536471" font-size="17" font-weight="400" text-anchor="middle">100%</text>
+<rect x="1078" y="176" width="1" height="296" fill="#c8d3cd"/>
+<rect x="740" y="192" width="132.83" height="16" fill="#536471"/>
+<text x="1156" y="207" fill="#536471" font-size="21" font-weight="400" text-anchor="end">39.3%</text>
+<rect x="740" y="218" width="136.59" height="16" fill="#007561"/>
+<text x="1156" y="233" fill="#007561" font-size="21" font-weight="700" text-anchor="end">40.4%</text>
+<rect x="740" y="266" width="221.62" height="16" fill="#536471"/>
+<text x="1156" y="281" fill="#536471" font-size="21" font-weight="400" text-anchor="end">65.6%</text>
+<rect x="740" y="292" width="227.41" height="16" fill="#007561"/>
+<text x="1156" y="307" fill="#007561" font-size="21" font-weight="700" text-anchor="end">67.3%</text>
+<rect x="740" y="340" width="271.94" height="16" fill="#536471"/>
+<text x="1156" y="355" fill="#536471" font-size="21" font-weight="400" text-anchor="end">80.5%</text>
+<rect x="740" y="366" width="272.83" height="16" fill="#007561"/>
+<text x="1156" y="381" fill="#007561" font-size="21" font-weight="700" text-anchor="end">80.7%</text>
+<rect x="740" y="414" width="309.07" height="16" fill="#536471"/>
+<text x="1156" y="429" fill="#536471" font-size="21" font-weight="400" text-anchor="end">91.4%</text>
+<rect x="740" y="440" width="308.95" height="16" fill="#007561"/>
+<text x="1156" y="455" fill="#007561" font-size="21" font-weight="700" text-anchor="end">91.4%</text>
+<text x="44" y="520" fill="#103e33" font-size="22" font-weight="700" text-anchor="start">Below 30 px</text>
+<text x="211" y="520" fill="#103e33" font-size="21" font-weight="400" text-anchor="start">Detail found 61 more labeled weeds and produced 72 more unmatched predictions.</text>
+</svg>

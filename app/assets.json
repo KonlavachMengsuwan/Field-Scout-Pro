@@ -1,0 +1,82 @@
+{
+  "field.onnx": {
+    "path": "work/weeds/trained/field.onnx",
+    "size": 11793658,
+    "sha256": "2014ccb30952b50c47d36c4f2b95886fbc190cc29d24cdc580b45503f2f79020"
+  },
+  "leaf.onnx": {
+    "path": "work/pro/trained/leaf.onnx",
+    "size": 11618138,
+    "sha256": "c83127f74ac151eeed9691ced718cffae34e617b687032a1634b277fc93c6881"
+  },
+  "refine.onnx": {
+    "path": "work/pro/trained/refine.onnx",
+    "size": 425389,
+    "sha256": "2de5d9f52cb3ca75dc2447c335881ac80cf1afa798f76c1b7cf7aff4b1911266"
+  },
+  "close.onnx": {
+    "path": "work/weeds/trained/close.onnx",
+    "size": 11465671,
+    "sha256": "a0831ef441924d916eec170c1660dbc0d93f1cc20a2f780dcd7dc9aec54a544d"
+  },
+  "distance.onnx": {
+    "path": "work/distance/trained/distance.onnx",
+    "size": 12087662,
+    "sha256": "f6d0ff8418a0e324b48a06af5e71abe7eb3d4ba2dceab096087c34e2431b4985"
+  },
+  "identity.onnx": {
+    "path": "work/cropid/identity.onnx",
+    "size": 22599111,
+    "sha256": "5bfcb759e7c0a3244c90189c0dc32af3767f1c415234cb816d0c2b00cfc781e1"
+  },
+  "multicrop.onnx": {
+    "path": "work/cropcount/trained/multicrop.onnx",
+    "size": 11851299,
+    "sha256": "5983577e3a1bd5e5184b7ec1940ed2878503455f012ce4964854c09f438afc96"
+  },
+  "overlap.onnx": {
+    "path": "work/overlap/trained/overlap.onnx",
+    "size": 12093217,
+    "sha256": "241cecd81e23dcbc9d839d85eb2d41f241f6485d50b2e71c57a380b0fee9e163"
+  },
+  "multi.onnx": {
+    "path": "work/multi/trained/multi.onnx",
+    "size": 12027695,
+    "sha256": "a3a84f5e9946521364c9fedfe5c0d8fef57e8d0fbf63c144a17d98d131e53fb5"
+  },
+  "tiny.onnx": {
+    "path": "work/detail/trained/tiny.onnx",
+    "size": 11600868,
+    "sha256": "a14d31e58a6df560a21e31ff984b20422cffee015586fda0aeb757eab6d10810"
+  },
+  "potato.onnx": {
+    "path": "work/detail/trained/potato.onnx",
+    "size": 11851298,
+    "sha256": "c77f461f662ecf7230a6bfd0d13e42301b43fdb3cb0b52d0d97d3b28f5c01aad"
+  },
+  "ort.wasm.min.js": {
+    "path": "work/pro/web/package/dist/ort.wasm.min.js",
+    "size": 145070,
+    "sha256": "654435ead2d823e56d5893ec53be49f6ddb7e827096561aae63501071470cf23"
+  },
+  "ort-wasm-simd.wasm": {
+    "path": "work/pro/web/package/dist/ort-wasm-simd.wasm",
+    "size": 10551547,
+    "sha256": "6783fcd6647ce1b426a527c31412a9c40894552faa609e9c931b3239a3438071"
+  },
+  "ORT_LICENSE.txt": {
+    "path": "work/pro/web/ORT_LICENSE.txt",
+    "size": 1073,
+    "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+  },
+  "YOLO_LICENSE.txt": {
+    "path": "work/pro/web/YOLO_LICENSE.txt",
+    "size": 34523,
+    "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+  },
+  "Apache-2.0.txt": {
+    "path": "work/species/Apache-2.0.txt",
+    "size": 11359,
+    "sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7"
+  }
+}

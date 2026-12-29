@@ -1,0 +1,16 @@
+{
+  "tiny": {
+    "cut": 0.32,
+    "floor": 0.72,
+    "blend": 1,
+    "limit": 30,
+    "minArea": 225
+  },
+  "potato": {
+    "group": 0.31,
+    "single": 0.7,
+    "seed": 0.35,
+    "raw": 0.2,
+    "geo": 0.5
+  }
+}
