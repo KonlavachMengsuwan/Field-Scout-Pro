@@ -27,9 +27,9 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body><header><nav><div><strong>Field Scout Pro</strong><span>v1.0 &nbsp; / &nbsp; Research</span></div>
-<div class="flex"><a href="#views">Examples</a><a href="#evidence">Results</a><a href="#load">Run locally</a><a href="docs/poster.pdf">Poster ↗</a></div></nav></header>
+<div class="flex"><a href="#views">Examples</a><a href="#evidence">Results</a><a href="#load">Your photos</a><a href="docs/poster.pdf">Poster ↗</a></div></nav></header>
 <main><section id="views"><div class="intro"><h1>From a field row to a single leaf</h1>
-<p>Slide across a real photograph to reveal the model’s predictions. Switch views to see which leaves belong to each plant.</p></div>
+<p>Drag the divider to reveal saved predictions on a real photograph. Switch views to see which leaves belong to each plant.</p></div>
 <noscript>Enable JavaScript for the comparison and local model loader.</noscript>
 <div class="board"><figure><div class="photo">
 <img id="before" src="figures/field.jpg" alt="Sugar beet row from PhenoBench"><img id="after" src="figures/hier.jpg" alt="Predicted leaf links on a beet">
@@ -53,7 +53,7 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 <p>Already have the v1.0 Training folder? Choose <code>Field-Scout-Detail-Models-and-Tests.zip</code> in desktop Chrome or Edge. Your browser checks the release, then assembles the application in memory. Your files stay on this device.</p></div>
 <div><div class="actions"><input id="kit" type="file" accept=".zip" hidden><button class="primary" id="pick">Choose local model kit</button>
 <a class="button primary" href="#" id="open" target="_blank" rel="noopener" hidden>Open Field Scout Pro ↗</a>
-<a class="button" id="save" download="Field-Scout-Pro-local.html" hidden>Save offline app</a></div><p id="status" role="status" class="note">This public download excludes the model kit. All examples and counts above work without it. <a href="guide.html#app">Build from source</a>.</p></div></section></main>
+<a class="button" id="save" download="Field-Scout-Pro-local.html" hidden>Save offline app</a></div><p id="status" role="status" class="note">The examples and results above work without a model kit. Your own photos require the separate v1.0 kit. <a href="guide.html#app">Build from source</a>.</p></div></section></main>
 <footer><div class="foot"><p><b>Field Scout Pro</b> &nbsp; · &nbsp; Konlavach Mengsuwan &nbsp; / &nbsp; <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro">GitHub</a> &nbsp; / &nbsp; <a href="guide.html#credits">Image credits and terms</a></p>
 <p>Illustrations from <a href="https://www.phenobench.org/dataset.html">PhenoBench</a> (Weyler et al., 2023, 05-15_00114_P0030943) and <a href="https://doi.org/10.5281/zenodo.20116408">CropAndWeedAndLeaf</a> (Martinko et al., © AIT 2026, vwg-0055-0023-007). Resized views and predicted overlays under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Field comparison from <a href="https://github.com/cropandweed/cropandweed-dataset">CropAndWeed</a> (Steininger et al., 2023).</p></div></footer>
 <script src="app/review-data.js"></script><script src="app/kit.js"></script><script src="app/review.js"></script>
