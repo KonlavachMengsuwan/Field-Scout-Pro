@@ -5,7 +5,7 @@
 **Field Scout Pro** detects crops and weeds, counts plants and segments individual leaves in field photographs. Explore eight interactive views and 231 test cases in your browser. The public analyzer maps your own images in the browser. The original seven field views and the close-up example show saved predictions.
 
 Research prototype · v1.0 Detail Edition · Konlavach Mengsuwan  
-[Methods](docs/methods.md) · [Training guide](docs/training.md) · [Reproduce the results](analysis/README.md) · [Banner credits](docs/rights.md)
+**[Materials and Methods](docs/materials-and-methods.md)** · [Counting guide](docs/methods.md) · [Training guide](docs/training.md) · [Reproduce the results](analysis/README.md) · [Banner credits](docs/rights.md)
 
 ## Bring your own field photo
 
@@ -81,9 +81,17 @@ The public download includes the interactive examples, anonymized measurements, 
 The [class definitions](app/labels.json) include scientific names. The model ranks a fixed list. A newly located tiny weed may have no species suggestion. Photographing a single plant at closer range can give the classifier more information.
 </details>
 
-## Research question and design
+## Materials and Methods
 
-**Objective.** Measure whether adding a fine-scale weed detector and a potato specialist improves localization while preserving crop counts. We compared the earlier Multi-Crop system with Detail on the same images using the browser's default settings. The comparison evaluates the complete application. It does not isolate the effect of either model.
+We compared two versions of Field Scout Pro on the same CropAndWeed photographs to determine whether additional high-resolution scans improved weed localization and crop counting. The primary panel comprised 224 photographs from 58 recording sessions. We expanded the panel to 231 photographs for potato identification, including scenes without potatoes so that false suggestions contributed to precision.
+
+We fine-tuned two YOLO11n-seg models using overlapping image regions and simulated potato groups. We selected operating thresholds on 204 validation photographs from separate sessions. In the field comparison, we matched final detections to reference boxes once per plant at intersection over union ≥ 0.50. We estimated uncertainty in paired changes by resampling whole recording sessions 5,000 times. Earlier development used these test panels, which limits conclusions about transfer to new farms.
+
+We evaluated the public photo analyzer separately. Two compact networks estimated crop and weed cover using PhenoBench and WeedsGalore. We compared predicted and labeled pixels and measured the absolute error in visible cover per photograph.
+
+**[Read the full Materials and Methods](docs/materials-and-methods.md)** · [Model training and decision rules](docs/model-specifications.md) · [Read in the browser](https://konlavachmengsuwan.github.io/Field-Scout-Pro/guide.html#materials)
+
+### Field analysis workflow
 
 ```mermaid
 flowchart TD
@@ -105,7 +113,7 @@ flowchart TD
     class C,D,J special
 ```
 
-The browser coordinates **11 ONNX models**. Nine YOLO11n-seg models cover plant and leaf tasks at different scales. A refinement model and a multi-output identity model complete the pipeline. The same predictions support several views. Identity scores also help reject conflicting proposals during processing. See [the methods](docs/methods.md) and [the model inventory](app/README.md).
+The browser coordinates **11 ONNX models**. Nine YOLO11n-seg models cover plant and leaf tasks at different scales. A refinement model and a multi-output identity model complete the pipeline. The same predictions support several views. Identity scores also help reject conflicting proposals during processing. See the [inference rules](docs/model-specifications.md#d-inference-and-instance-assembly) and [model inventory](app/README.md).
 
 ## Results on held-out field photographs
 

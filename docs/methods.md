@@ -1,5 +1,7 @@
 # How Field Scout Pro counts plants
 
+For the academic account, see [Materials and Methods](materials-and-methods.md) and the [technical supplement](model-specifications.md).
+
 **What changes when the camera sees a whole row?** A small weed may occupy only a few pixels after resizing. Two neighboring potato plants can look like one connected canopy. Field Scout Pro tests whether a second look at selected scales helps resolve both problems. Each photograph is one observation. The app does not track plants between photographs.
 
 ## From pixels to individual plants

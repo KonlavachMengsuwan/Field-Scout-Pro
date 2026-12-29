@@ -38,7 +38,7 @@ The sugar beet field example is excluded from all 771-photo evaluations. The mai
 
 ## Training and verification
 
-The two networks started from independent random initialization without any transferred parameters. Neither uses the YOLO or DINOv2 checkpoints, CropAndWeed data or vendor inference code. Each six-level encoder–decoder has 388,515 trainable parameters. Channel widths are 8, 16, 24, 40, 64 and 80. Blocks use 3 × 3 convolutions, batch normalization and ReLU. The decoder uses skip connections and nearest-neighbor upsampling.
+We trained each network from scratch with the same initialization seed (5289) and no transferred weights. See [Materials and Methods](../docs/materials-and-methods.md#semantic-segmentation-in-the-public-analyzer) for the architecture, loss and evaluation protocol. Neither uses the YOLO or DINOv2 checkpoints, CropAndWeed data or vendor inference code. Each six-level encoder–decoder has 388,515 trainable parameters. Channel widths are 8, 16, 24, 40, 64 and 80. Blocks use 3 × 3 convolutions, batch normalization and ReLU. The decoder uses skip connections and nearest-neighbor upsampling.
 
 | Setting | Sugar beet | Maize |
 |---|---:|---:|
@@ -62,7 +62,7 @@ python export.py /work/beet/model.pt /work/beet.f16
 python export.py /work/maize/model.pt /work/maize.f16
 ```
 
-The following Node.js 24 commands evaluate the published weights on the prepared arrays. To evaluate new exports, put the new weights in a separate copy of the `scout` folder next to `runner.js`. No image identifiers or original labels are included here.
+The following Node.js 24 commands evaluate the published weights on the prepared arrays. To evaluate new exports, put the new weights in a separate copy of the `scout` folder next to `runner.js`. The evaluation reports contain aggregate counts and metrics.
 
 ```sh
 node evaluate.cjs beet /work/beet/val.npy 4

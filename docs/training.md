@@ -1,5 +1,7 @@
 # Training and reproducibility
 
+See [Materials and Methods](materials-and-methods.md) for the study design and [model specifications](model-specifications.md) for the complete sequence of training and calibration steps.
+
 The v1.0 Detail release fine-tunes two YOLO11n-seg models from the preceding field and multi-crop checkpoints. The commands below require the **separate v1.0 training kit**, including all four archives, the data directory and the starting weights. A public checkout alone cannot run these experiments.
 
 ## What the models saw
