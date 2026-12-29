@@ -5,7 +5,7 @@
 **Field Scout Pro** detects crops and weeds, counts plants and segments individual leaves in field photographs. Explore eight interactive views and 231 test cases in your browser. The public analyzer maps your own images in the browser. The original seven field views and the close-up example show saved predictions.
 
 Research prototype · v1.0 Detail Edition · Konlavach Mengsuwan  
-**[Materials and Methods](docs/materials-and-methods.md)** · [Counting guide](docs/methods.md) · [Training guide](docs/training.md) · [Reproduce the results](analysis/README.md) · [Banner credits](docs/rights.md)
+**[Materials and Methods](docs/materials-and-methods.md)** · **[Results and Discussion](docs/results-and-discussion.md)** · [Counting guide](docs/methods.md) · [Training guide](docs/training.md) · [Reproduce the results](analysis/README.md) · [Banner credits](docs/rights.md)
 
 ## Bring your own field photo
 
@@ -117,6 +117,8 @@ The browser coordinates **11 ONNX models**. Nine YOLO11n-seg models cover plant 
 
 ## Results on held-out field photographs
 
+[Full results, figures and study comparisons](docs/results-and-discussion.md) · [Paired uncertainty estimates](docs/results-and-discussion.md#field-detection-and-counts)
+
 The main comparison covers **224 CropAndWeed photos from 58 recording sessions**, with **2,128 labeled weeds** and **1,013 labeled crops**. We matched predicted boxes to reference boxes once within each plant group at intersection over union (IoU) ≥ 0.50. Recall measures the fraction of labels found. Precision measures the fraction of predictions that matched.
 
 | Outcome | Multi-Crop | Detail |
@@ -147,6 +149,14 @@ We extended the comparison to **231 photos across 60 sessions**. Seven photos co
 | 197 | 8 | 4 / 4 | 7 / 4 |
 
 In case 197 the count moved closer to eight while the number of correct matches stayed at four. Mean absolute potato count error fell from 1.00 to 0.43 on the seven potato photos, yet potato identification precision across all 231 fell from 75.0% to 56.5%. Larger independent tests are needed before drawing conclusions about overlapping potatoes.
+
+## Discussion
+
+The Detail scan helped most with weeds below 30 pixels. It found 61 more labeled weeds in that size group and produced 72 more unmatched tiny predictions. Across all weed sizes, the absolute count error fell on 32 photographs, rose on 60 and stayed the same on 132. A scout looking for missed weeds may benefit from the extra locations. A stand count still requires checking individual plants.
+
+The browser models illustrate a related distinction between finding plants and measuring cover. On 771 sugar beet validation images, the compact network estimated total weed cover more closely than ERFNet and DeepLabV3+ on average, while both reference models located a larger fraction of the weed pixels. An accurate total can hide mistakes in the map.
+
+**[Read Results and Discussion](docs/results-and-discussion.md)** · [Compare with previous studies](docs/results-and-discussion.md#comparison-with-previous-studies) · [View the illustrated article online](https://konlavachmengsuwan.github.io/Field-Scout-Pro/guide.html#results)
 
 ## Technical setup and training
 

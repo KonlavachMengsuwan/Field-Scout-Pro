@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">How the browser models classified pixels</title>
+<desc id="description">Rows show the reference class. Columns show the predicted class. Labels are percentages of each reference class, pooled over the split.</desc>
+<rect x="0" y="0" width="1200" height="610" fill="#fbfcf8"/>
+<text x="38" y="59" text-anchor="start" font-size="39" fill="#103e33" font-weight="400" font-family="Georgia, serif">How the browser models classified pixels</text>
+<text x="39" y="102" text-anchor="start" font-size="21" fill="#435b58" font-weight="400">Reference class by row    /    Predicted class by column    /    Each row sums to about 100%</text>
+<text x="37" y="164" text-anchor="start" font-size="27" fill="#103e33" font-weight="700">A    Sugar beet</text>
+<text x="573" y="163" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">771 images</text>
+<text x="244" y="218" text-anchor="middle" font-size="19" fill="#103e33" font-weight="400">Background</text>
+<text x="376" y="218" text-anchor="middle" font-size="19" fill="#103e33" font-weight="400">Beet</text>
+<text x="508" y="218" text-anchor="middle" font-size="19" fill="#103e33" font-weight="400">Weed</text>
+<text x="37" y="289" text-anchor="start" font-size="21" fill="#103e33" font-weight="700">Background</text>
+<rect x="179" y="235" width="128" height="99" fill="#007361"/>
+<text x="243" y="282" text-anchor="middle" font-size="23" fill="white" font-weight="700">99.59%</text>
+<text x="243" y="310" text-anchor="middle" font-size="17" fill="white" font-weight="400">180,974,199</text>
+<rect x="311" y="235" width="128" height="99" fill="#e8efeb"/>
+<text x="375" y="282" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">0.33%</text>
+<text x="375" y="310" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">605,576</text>
+<rect x="443" y="235" width="128" height="99" fill="#e8efeb"/>
+<text x="507" y="282" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">0.08%</text>
+<text x="507" y="310" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">148,496</text>
+<text x="37" y="392" text-anchor="start" font-size="21" fill="#103e33" font-weight="700">Beet</text>
+<rect x="179" y="338" width="128" height="99" fill="#e8efeb"/>
+<text x="243" y="385" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">1.68%</text>
+<text x="243" y="413" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">325,322</text>
+<rect x="311" y="338" width="128" height="99" fill="#007361"/>
+<text x="375" y="385" text-anchor="middle" font-size="23" fill="white" font-weight="700">97.92%</text>
+<text x="375" y="413" text-anchor="middle" font-size="17" fill="white" font-weight="400">18,913,522</text>
+<rect x="443" y="338" width="128" height="99" fill="#e8efeb"/>
+<text x="507" y="385" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">0.40%</text>
+<text x="507" y="413" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">76,998</text>
+<text x="37" y="495" text-anchor="start" font-size="21" fill="#103e33" font-weight="700">Weed</text>
+<rect x="179" y="441" width="128" height="99" fill="#f8d7b4"/>
+<text x="243" y="488" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">11.72%</text>
+<text x="243" y="516" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">125,283</text>
+<rect x="311" y="441" width="128" height="99" fill="#fbead7"/>
+<text x="375" y="488" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">9.84%</text>
+<text x="375" y="516" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">105,129</text>
+<rect x="443" y="441" width="128" height="99" fill="#007361"/>
+<text x="507" y="488" text-anchor="middle" font-size="23" fill="white" font-weight="700">78.44%</text>
+<text x="507" y="516" text-anchor="middle" font-size="17" fill="white" font-weight="400">838,499</text>
+<text x="626" y="164" text-anchor="start" font-size="27" fill="#103e33" font-weight="700">B    Maize</text>
+<text x="1162" y="163" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">26 images</text>
+<text x="833" y="218" text-anchor="middle" font-size="19" fill="#103e33" font-weight="400">Background</text>
+<text x="965" y="218" text-anchor="middle" font-size="19" fill="#103e33" font-weight="400">Maize</text>
+<text x="1097" y="218" text-anchor="middle" font-size="19" fill="#103e33" font-weight="400">Weed</text>
+<text x="626" y="289" text-anchor="start" font-size="21" fill="#103e33" font-weight="700">Background</text>
+<rect x="768" y="235" width="128" height="99" fill="#007361"/>
+<text x="832" y="282" text-anchor="middle" font-size="23" fill="white" font-weight="700">98.29%</text>
+<text x="832" y="310" text-anchor="middle" font-size="17" fill="white" font-weight="400">8,527,970</text>
+<rect x="900" y="235" width="128" height="99" fill="#e8efeb"/>
+<text x="964" y="282" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">0.45%</text>
+<text x="964" y="310" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">39,074</text>
+<rect x="1032" y="235" width="128" height="99" fill="#e8efeb"/>
+<text x="1096" y="282" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">1.26%</text>
+<text x="1096" y="310" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">109,135</text>
+<text x="626" y="392" text-anchor="start" font-size="21" fill="#103e33" font-weight="700">Maize</text>
+<rect x="768" y="338" width="128" height="99" fill="#fbead7"/>
+<text x="832" y="385" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">6.86%</text>
+<text x="832" y="413" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">12,808</text>
+<rect x="900" y="338" width="128" height="99" fill="#007361"/>
+<text x="964" y="385" text-anchor="middle" font-size="23" fill="white" font-weight="700">87.21%</text>
+<text x="964" y="413" text-anchor="middle" font-size="17" fill="white" font-weight="400">162,712</text>
+<rect x="1032" y="338" width="128" height="99" fill="#fbead7"/>
+<text x="1096" y="385" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">5.93%</text>
+<text x="1096" y="413" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">11,065</text>
+<text x="626" y="495" text-anchor="start" font-size="21" fill="#103e33" font-weight="700">Weed</text>
+<rect x="768" y="441" width="128" height="99" fill="#fbead7"/>
+<text x="832" y="488" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">7.76%</text>
+<text x="832" y="516" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">38,583</text>
+<rect x="900" y="441" width="128" height="99" fill="#f8d7b4"/>
+<text x="964" y="488" text-anchor="middle" font-size="23" fill="#103e33" font-weight="700">10.73%</text>
+<text x="964" y="516" text-anchor="middle" font-size="17" fill="#103e33" font-weight="400">53,333</text>
+<rect x="1032" y="441" width="128" height="99" fill="#007361"/>
+<text x="1096" y="488" text-anchor="middle" font-size="23" fill="white" font-weight="700">81.51%</text>
+<text x="1096" y="516" text-anchor="middle" font-size="17" fill="white" font-weight="400">405,320</text>
+<text x="39" y="583" text-anchor="start" font-size="21" fill="#435b58" font-weight="400">Green marks correct classifications. Orange marks errors affecting at least 5% of a reference class.</text>
+</svg>

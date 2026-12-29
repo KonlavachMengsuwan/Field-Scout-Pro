@@ -1,0 +1,163 @@
+{
+  "dataset": "PhenoBench 1.1",
+  "split": "val",
+  "images": 771,
+  "excluded_demo": 1,
+  "validation_label_content_sha256": "f30f2e2c872c73716c2c7ecba19bf5c159f704b967bd5854e97aa9a7683156ba",
+  "prediction_archive_sha256": {
+    "ERFNet": "2e21129799861b2683a76028cfcc4e719b82dc183b02c408f4b49c4277dd6ada",
+    "DeepLabV3+": "846f67be3e331f8b1ff85deae2d90ab1bcf8fe568015445640a9496ba331ed13"
+  },
+  "semantic_512": {
+    "ERFNet": {
+      "pixels": 202113024,
+      "classes": {
+        "background": {
+          "iou": 0.9932891005002846,
+          "precision": 0.999033678915621,
+          "recall": 0.9942443352691117,
+          "cover_mae_percentage_points": 0.4311256062350539,
+          "signed_cover_error_percentage_points": -0.4310464426082705
+        },
+        "beet": {
+          "iou": 0.9536657804609449,
+          "precision": 0.9619769209036453,
+          "recall": 0.9910219290466343,
+          "cover_mae_percentage_points": 0.2892450909051759,
+          "signed_cover_error_percentage_points": 0.288553398716156
+        },
+        "weed": {
+          "iou": 0.6873102851530656,
+          "precision": 0.7282254950225071,
+          "recall": 0.9244315008452528,
+          "cover_mae_percentage_points": 0.15012243842336453,
+          "signed_cover_error_percentage_points": 0.14249304389211453
+        }
+      },
+      "mean_iou_all_classes": 0.8780883887047651,
+      "confusion_reference_rows_prediction_columns": [
+        [
+          180682304,
+          709309,
+          336658
+        ],
+        [
+          141304,
+          19142423,
+          32115
+        ],
+        [
+          33462,
+          47314,
+          988135
+        ]
+      ]
+    },
+    "DeepLabV3+": {
+      "pixels": 202113024,
+      "classes": {
+        "background": {
+          "iou": 0.9929694536880574,
+          "precision": 0.9990629921037283,
+          "recall": 0.9938950610496922,
+          "cover_mae_percentage_points": 0.4659105986163465,
+          "signed_cover_error_percentage_points": -0.46510609825916016
+        },
+        "beet": {
+          "iou": 0.9514531510079239,
+          "precision": 0.9596828319413149,
+          "recall": 0.9910675392768278,
+          "cover_mae_percentage_points": 0.314011431544362,
+          "signed_cover_error_percentage_points": 0.31254294626753
+        },
+        "weed": {
+          "iou": 0.6802085894795841,
+          "precision": 0.7190343732959839,
+          "recall": 0.9264550556594515,
+          "cover_mae_percentage_points": 0.1594009102550462,
+          "signed_cover_error_percentage_points": 0.15256315199163017
+        }
+      },
+      "mean_iou_all_classes": 0.8748770647251884,
+      "confusion_reference_rows_prediction_columns": [
+        [
+          180618831,
+          761661,
+          347779
+        ],
+        [
+          133354,
+          19143304,
+          39184
+        ],
+        [
+          36046,
+          42567,
+          990298
+        ]
+      ]
+    }
+  },
+  "vegetation_1024": {
+    "ERFNet": {
+      "pixels": 808452096,
+      "classes": {
+        "background": {
+          "iou": 0.9932515891069781,
+          "precision": 0.9990430666801009,
+          "recall": 0.9941974546003681,
+          "cover_mae_percentage_points": 0.4361855226113484,
+          "signed_cover_error_percentage_points": -0.43611130671123893
+        },
+        "vegetation": {
+          "iou": 0.9427372105780322,
+          "precision": 0.9504097405894281,
+          "recall": 0.9915094867954337,
+          "cover_mae_percentage_points": 0.4361855226113484,
+          "signed_cover_error_percentage_points": 0.43611130671123893
+        }
+      },
+      "mean_iou_all_classes": 0.9679943998425051,
+      "confusion_reference_rows_prediction_columns": [
+        [
+          722702990,
+          4217992
+        ],
+        [
+          692241,
+          80838873
+        ]
+      ]
+    },
+    "DeepLabV3+": {
+      "pixels": 808452096,
+      "classes": {
+        "background": {
+          "iou": 0.9929513427354417,
+          "precision": 0.9990620121086693,
+          "recall": 0.9938778861661748,
+          "cover_mae_percentage_points": 0.4673758678708404,
+          "signed_cover_error_percentage_points": -0.46656914103665087
+        },
+        "vegetation": {
+          "iou": 0.9403522438287152,
+          "precision": 0.9478296463357218,
+          "recall": 0.9916804154055837,
+          "cover_mae_percentage_points": 0.4673758678708404,
+          "signed_cover_error_percentage_points": 0.46656914103665087
+        }
+      },
+      "mean_iou_all_classes": 0.9666517932820784,
+      "confusion_reference_rows_prediction_columns": [
+        [
+          722470689,
+          4450293
+        ],
+        [
+          678305,
+          80852809
+        ]
+      ]
+    }
+  }
+}

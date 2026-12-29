@@ -2,7 +2,7 @@
 
 *Field Scout Pro v1.0, Detail Edition and public browser analyzer*
 
-[Study design](#study-design) · [Data](#image-sources-and-annotations) · [Field models](#plant-and-leaf-analysis) · [Field evaluation](#paired-field-evaluation) · [Browser analysis](#semantic-segmentation-in-the-public-analyzer) · [Reproducibility](#reproducibility-and-data-access) · [Technical supplement](model-specifications.md)
+[Study design](#study-design) · [Data](#image-sources-and-annotations) · [Field models](#plant-and-leaf-analysis) · [Field evaluation](#paired-field-evaluation) · [Browser analysis](#semantic-segmentation-in-the-public-analyzer) · [Reproducibility](#reproducibility-and-data-access) · [Technical supplement](model-specifications.md) · [Results and Discussion](results-and-discussion.md)
 
 ## Study design
 
@@ -156,6 +156,12 @@ We [evaluated the deployed networks](../scout/evaluate.cjs) on prepared RGB arra
 For each class, we pooled true-positive (TP), false-positive (FP) and false-negative (FN) pixels over the evaluation split. IoU equaled TP / (TP + FP + FN), precision equaled TP / (TP + FP) and recall equaled TP / (TP + FN). For green cover we also computed the unweighted mean of individual image IoUs. Pooled IoU gives greater weight to images with a larger foreground union.
 
 Cover was 100 times the class pixel count divided by the unpadded image pixel count. We reported mean absolute and signed differences between predicted and reference cover in percentage points, with positive signed error indicating overestimation. The image grids were constant within each evaluation, so the pooled difference in class proportions equaled the mean signed difference per photograph. The [pixel results](../scout/README.md#how-well-did-it-work) concern different crops, resolutions and label sets. They do not measure the detection of individual plants.
+
+## Additional analyses for Results and Discussion
+
+We examined signed count error and the number of photographs with lower, unchanged or higher absolute count error after the Detail scan. For the exploratory intervals on weed F1, MAE and signed error, we applied the same paired session weights as in the original comparison. For overall crop identification we matched all reference and predicted plants jointly at box IoU ≥ 0.50, then examined the first-ranked name of each crop prediction. The potato-specific analysis retained its original crop-only matching protocol.
+
+We compared browser masks with [the PhenoBench authors' released validation predictions](https://github.com/PRBonn/phenobench-baselines#predictions). We checked image identifiers, removed the same demonstration tile and used a common 512 × 512 grid for the three-class task. For the separate native-resolution analysis, crop and weed predictions were pooled as vegetation. For maize, we restricted the literature comparison to three-class RGB results on the same WeedsGalore test split. The [analysis instructions](../analysis/README.md#results-and-discussion) give the scoring and example-selection procedures.
 
 ## Reproducibility and data access
 

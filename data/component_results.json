@@ -1,0 +1,266 @@
+{
+  "sources": {
+    "offline": "work/detail/eval/results.json",
+    "initial_pro": "work/pro/test_both.json (configurations 0 and 1)",
+    "weed_leaves": "work/weeds/close_test.json",
+    "weed_id": "work/species/test.json",
+    "field_weed_id": "work/distance/id/test.json (test)"
+  },
+  "offline": {
+    "multi": {
+      "identification": {
+        "missed": 101,
+        "as_weed": 70,
+        "as_crop": 842,
+        "named": 842,
+        "right": 826,
+        "top3": 841,
+        "issued": 956,
+        "on_weed": 31,
+        "on_unmatched": 83
+      },
+      "by_crop": {
+        "Maize": {
+          "reference": 193,
+          "detected": 159,
+          "issued": 170,
+          "named": 159,
+          "right": 158
+        },
+        "Sugar beet": {
+          "reference": 233,
+          "detected": 198,
+          "issued": 213,
+          "named": 198,
+          "right": 194
+        },
+        "Pea": {
+          "reference": 20,
+          "detected": 17,
+          "issued": 17,
+          "named": 17,
+          "right": 17
+        },
+        "Pumpkin": {
+          "reference": 13,
+          "detected": 12,
+          "issued": 12,
+          "named": 12,
+          "right": 10
+        },
+        "Potato": {
+          "reference": 10,
+          "detected": 6,
+          "issued": 10,
+          "named": 6,
+          "right": 6
+        },
+        "Sunflower": {
+          "reference": 93,
+          "detected": 76,
+          "issued": 85,
+          "named": 76,
+          "right": 73
+        },
+        "Faba bean": {
+          "reference": 38,
+          "detected": 34,
+          "issued": 33,
+          "named": 34,
+          "right": 31
+        },
+        "Soybean": {
+          "reference": 413,
+          "detected": 340,
+          "issued": 416,
+          "named": 340,
+          "right": 337
+        }
+      },
+      "overlap10_all_crops": {
+        "reference": 297,
+        "matched": 227,
+        "pairs": 186,
+        "both_matched": 103,
+        "frames": 50
+      },
+      "expanded_potato_overlap25": {
+        "reference": 5,
+        "located": 2,
+        "pairs": 3,
+        "pairs_located": 0
+      }
+    },
+    "detail": {
+      "identification": {
+        "missed": 104,
+        "as_weed": 67,
+        "as_crop": 842,
+        "named": 842,
+        "right": 826,
+        "top3": 841,
+        "issued": 962,
+        "on_weed": 34,
+        "on_unmatched": 86
+      },
+      "by_crop": {
+        "Maize": {
+          "reference": 193,
+          "detected": 159,
+          "issued": 170,
+          "named": 159,
+          "right": 158
+        },
+        "Sugar beet": {
+          "reference": 233,
+          "detected": 198,
+          "issued": 213,
+          "named": 198,
+          "right": 194
+        },
+        "Pea": {
+          "reference": 20,
+          "detected": 17,
+          "issued": 17,
+          "named": 17,
+          "right": 17
+        },
+        "Pumpkin": {
+          "reference": 13,
+          "detected": 12,
+          "issued": 12,
+          "named": 12,
+          "right": 10
+        },
+        "Potato": {
+          "reference": 10,
+          "detected": 6,
+          "issued": 16,
+          "named": 6,
+          "right": 6
+        },
+        "Sunflower": {
+          "reference": 93,
+          "detected": 76,
+          "issued": 85,
+          "named": 76,
+          "right": 73
+        },
+        "Faba bean": {
+          "reference": 38,
+          "detected": 34,
+          "issued": 33,
+          "named": 34,
+          "right": 31
+        },
+        "Soybean": {
+          "reference": 413,
+          "detected": 340,
+          "issued": 416,
+          "named": 340,
+          "right": 337
+        }
+      },
+      "overlap10_all_crops": {
+        "reference": 297,
+        "matched": 227,
+        "pairs": 186,
+        "both_matched": 103,
+        "frames": 50
+      },
+      "expanded_potato_overlap25": {
+        "reference": 5,
+        "located": 2,
+        "pairs": 3,
+        "pairs_located": 0
+      }
+    }
+  },
+  "initial_pro": {
+    "images": 772,
+    "plant_boxes": {
+      "tp": 8363,
+      "fp": 1388,
+      "fn": 2045
+    },
+    "leaf_boxes": {
+      "tp": 26617,
+      "fp": 3464,
+      "fn": 8886
+    },
+    "plant_masks": {
+      "tp": 8293,
+      "fp": 1458,
+      "fn": 2115
+    },
+    "plant_mask_pooled_pq": 0.6826937464300733,
+    "leaf_masks": {
+      "tp": 26790,
+      "fp": 3291,
+      "fn": 8713
+    },
+    "hierarchy": {
+      "tp": 26335,
+      "fp": 3746,
+      "fn": 9168
+    },
+    "agnostic": {
+      "tp": 26349,
+      "fp": 3732,
+      "fn": 9154
+    },
+    "semantic_confusion_reference_rows": [
+      [
+        724972185,
+        2449694,
+        467428
+      ],
+      [
+        1258318,
+        75995003,
+        81333
+      ],
+      [
+        614426,
+        362825,
+        3299460
+      ]
+    ]
+  },
+  "weed_leaves": {
+    "images": 36,
+    "reference": 334,
+    "predicted": 269,
+    "matched": 224,
+    "mae": 2.75
+  },
+  "weed_id": {
+    "n": 309,
+    "first": 262,
+    "top3": 306
+  },
+  "field_weed_id": {
+    "overall": {
+      "n": 731,
+      "prior": {
+        "correct": 535,
+        "top3": 666
+      },
+      "field": {
+        "correct": 602,
+        "top3": 689
+      }
+    },
+    "eligible_small": {
+      "n": 420,
+      "prior": {
+        "correct": 274,
+        "top3": 373
+      },
+      "field": {
+        "correct": 333,
+        "top3": 394
+      }
+    }
+  }
+}

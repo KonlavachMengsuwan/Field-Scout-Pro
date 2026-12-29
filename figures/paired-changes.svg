@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Changes in detection and count error</title>
+<desc id="description">Detail minus Multi-Crop on 224 photos. Tiny weed recall rose most. The interval for overall weed count MAE included zero.</desc>
+<rect x="0" y="0" width="1200" height="820" fill="#fbfcf8"/>
+<text x="38" y="59" text-anchor="start" font-size="39" fill="#103e33" font-weight="400" font-family="Georgia, serif">Changes in detection and count error</text>
+<text x="39" y="100" text-anchor="start" font-size="22" fill="#435b58" font-weight="400">Detail minus Multi-Crop    /    224 photographs    /    58 recording sessions</text>
+<text x="39" y="157" text-anchor="start" font-size="23" fill="#103e33" font-weight="700">A    Detection  ·  percentage points</text>
+<text x="1159" y="157" text-anchor="end" font-size="21" fill="#435b58" font-weight="700">Change   [95% interval]</text>
+<rect x="325.0" y="181" width="1" height="341" fill="#c9d6d1"/>
+<text x="326.0" y="548" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">−4</text>
+<rect x="413.0" y="181" width="2" height="341" fill="#435b58"/>
+<text x="414.0" y="548" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">0</text>
+<rect x="501.0" y="181" width="1" height="341" fill="#c9d6d1"/>
+<text x="502.0" y="548" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">4</text>
+<rect x="589.0" y="181" width="1" height="341" fill="#c9d6d1"/>
+<text x="590.0" y="548" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">8</text>
+<rect x="677.0" y="181" width="1" height="341" fill="#c9d6d1"/>
+<text x="678.0" y="548" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">12</text>
+<rect x="765.0" y="181" width="1" height="341" fill="#c9d6d1"/>
+<text x="766.0" y="548" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">16</text>
+<rect x="853.0" y="181" width="1" height="341" fill="#c9d6d1"/>
+<text x="854.0" y="548" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">20</text>
+<text x="39" y="219" text-anchor="start" font-size="22" fill="#103e33" font-weight="400">Tiny weed recall</text>
+<rect x="627.883" y="210" width="194.978" height="4" fill="#007361"/>
+<rect x="626.283" y="203" width="3.2" height="18" fill="#007361"/>
+<rect x="821.261" y="203" width="3.2" height="18" fill="#007361"/>
+<circle cx="724.648" cy="212" r="8" fill="#007361" stroke="#fbfcf8" stroke-width="2"/>
+<text x="963" y="219" text-anchor="end" font-size="22" fill="#007361" font-weight="700">+14.12</text>
+<text x="1159" y="219" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">[+9.72, +18.58]</text>
+<text x="39" y="274" text-anchor="start" font-size="22" fill="#103e33" font-weight="400">Tiny weed precision</text>
+<rect x="360.145" y="265" width="142.203" height="4" fill="#007361"/>
+<rect x="358.54499999999996" y="258" width="3.2" height="18" fill="#007361"/>
+<rect x="500.748" y="258" width="3.2" height="18" fill="#007361"/>
+<circle cx="438.493" cy="267" r="8" fill="#007361" stroke="#fbfcf8" stroke-width="2"/>
+<text x="963" y="274" text-anchor="end" font-size="22" fill="#007361" font-weight="700">+1.11</text>
+<text x="1159" y="274" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">[−2.45, +4.02]</text>
+<text x="39" y="329" text-anchor="start" font-size="22" fill="#103e33" font-weight="400">All weed recall</text>
+<rect x="485.66" y="320" width="62.056" height="4" fill="#007361"/>
+<rect x="484.06" y="313" width="3.2" height="18" fill="#007361"/>
+<rect x="546.116" y="313" width="3.2" height="18" fill="#007361"/>
+<circle cx="514.282" cy="322" r="8" fill="#007361" stroke="#fbfcf8" stroke-width="2"/>
+<text x="963" y="329" text-anchor="end" font-size="22" fill="#007361" font-weight="700">+4.56</text>
+<text x="1159" y="329" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">[+3.26, +6.08]</text>
+<text x="39" y="384" text-anchor="start" font-size="22" fill="#103e33" font-weight="400">All weed precision</text>
+<rect x="373.114" y="375" width="66.502" height="4" fill="#007361"/>
+<rect x="371.51399999999995" y="368" width="3.2" height="18" fill="#007361"/>
+<rect x="438.01599999999996" y="368" width="3.2" height="18" fill="#007361"/>
+<circle cx="409.056" cy="377" r="8" fill="#007361" stroke="#fbfcf8" stroke-width="2"/>
+<text x="963" y="384" text-anchor="end" font-size="22" fill="#007361" font-weight="700">−0.22</text>
+<text x="1159" y="384" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">[−1.86, +1.16]</text>
+<text x="39" y="439" text-anchor="start" font-size="22" fill="#103e33" font-weight="400">Crop recall</text>
+<rect x="414.0" y="430" width="0.0" height="4" fill="#007361"/>
+<rect x="412.4" y="423" width="3.2" height="18" fill="#007361"/>
+<rect x="412.4" y="423" width="3.2" height="18" fill="#007361"/>
+<circle cx="414.0" cy="432" r="8" fill="#007361" stroke="#fbfcf8" stroke-width="2"/>
+<text x="963" y="439" text-anchor="end" font-size="22" fill="#007361" font-weight="700">0.00</text>
+<text x="1159" y="439" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">[0.00, 0.00]</text>
+<text x="39" y="494" text-anchor="start" font-size="22" fill="#103e33" font-weight="400">Crop precision</text>
+<rect x="374.192" y="485" width="39.808" height="4" fill="#007361"/>
+<rect x="372.592" y="478" width="3.2" height="18" fill="#007361"/>
+<rect x="412.4" y="478" width="3.2" height="18" fill="#007361"/>
+<circle cx="401.915" cy="487" r="8" fill="#007361" stroke="#fbfcf8" stroke-width="2"/>
+<text x="963" y="494" text-anchor="end" font-size="22" fill="#007361" font-weight="700">−0.55</text>
+<text x="1159" y="494" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">[−1.81, 0.00]</text>
+<rect x="39" y="580" width="1121" height="1" fill="#c9d6d1"/>
+<text x="39" y="631" text-anchor="start" font-size="23" fill="#103e33" font-weight="700">B    Mean absolute error  ·  plants per photograph</text>
+<text x="1159" y="631" text-anchor="end" font-size="21" fill="#435b58" font-weight="700">Change   [95% interval]</text>
+<rect x="325.0" y="655" width="1" height="121" fill="#c9d6d1"/>
+<text x="326.0" y="802" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">−0.15</text>
+<rect x="430.6" y="655" width="2" height="121" fill="#435b58"/>
+<text x="431.6" y="802" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">0</text>
+<rect x="536.2" y="655" width="1" height="121" fill="#c9d6d1"/>
+<text x="537.2" y="802" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">0.15</text>
+<rect x="641.8" y="655" width="1" height="121" fill="#c9d6d1"/>
+<text x="642.8" y="802" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">0.3</text>
+<rect x="747.4" y="655" width="1" height="121" fill="#c9d6d1"/>
+<text x="748.4" y="802" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">0.45</text>
+<rect x="853.0" y="655" width="1" height="121" fill="#c9d6d1"/>
+<text x="854.0" y="802" text-anchor="middle" font-size="19" fill="#435b58" font-weight="400">0.6</text>
+<text x="39" y="693" text-anchor="start" font-size="22" fill="#103e33" font-weight="400">Weed count</text>
+<rect x="425.279" y="684" width="385.686" height="4" fill="#a24a18"/>
+<rect x="423.679" y="677" width="3.2" height="18" fill="#a24a18"/>
+<rect x="809.365" y="677" width="3.2" height="18" fill="#a24a18"/>
+<circle cx="610.743" cy="686" r="8" fill="#a24a18" stroke="#fbfcf8" stroke-width="2"/>
+<text x="963" y="693" text-anchor="end" font-size="22" fill="#a24a18" font-weight="700">+0.25</text>
+<text x="1159" y="693" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">[−0.01, +0.54]</text>
+<text x="39" y="748" text-anchor="start" font-size="22" fill="#103e33" font-weight="400">Crop count</text>
+<rect x="403.059" y="739" width="55.506" height="4" fill="#a24a18"/>
+<rect x="401.459" y="732" width="3.2" height="18" fill="#a24a18"/>
+<rect x="456.965" y="732" width="3.2" height="18" fill="#a24a18"/>
+<circle cx="431.6" cy="741" r="8" fill="#a24a18" stroke="#fbfcf8" stroke-width="2"/>
+<text x="963" y="748" text-anchor="end" font-size="22" fill="#a24a18" font-weight="700">0.00</text>
+<text x="1159" y="748" text-anchor="end" font-size="21" fill="#435b58" font-weight="400">[−0.04, +0.04]</text>
+</svg>

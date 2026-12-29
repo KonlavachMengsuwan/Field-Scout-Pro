@@ -74,3 +74,47 @@ python analysis/bootstrap.py
 ```
 
 Each of 5,000 draws resamples entire recording sessions with replacement within two strata of 19 and 39 sessions (`stratum` 1 and 2, respectively). Overlap photos stay in their original sessions. Stratum 3 contains two additional sessions outside the primary set. Both editions use identical weights in every draw. The random seed is 6259. The 2.5th and 97.5th percentiles of Detail minus Multi-Crop give the paired 95% interval. The script prints rate changes in percentage points and crop count MAE changes in plants per photo. JSON stores rates as fractions. These intervals describe variation among the sampled sessions and cannot capture differences in new growing conditions.
+
+## Results and Discussion
+
+The [results article](../docs/results-and-discussion.md) uses three distinct sources of evidence. The paired field data record final detections after matching. Component summaries describe individual checkpoints and earlier releases. The two compact networks and the green filter have their own pixel-level evaluations.
+
+### Recreate the paired analysis and plots
+
+Use NumPy 1.26.4 as above. The first command prints JSON with paired changes, named cases and exploratory intervals. It checks all eight original bootstrap outcomes before reporting additional estimates. The second command regenerates Figures 1 and 3 from the counts and confusion matrices. The third rebuilds Figure 2.
+
+```sh
+python analysis/paired_changes.py
+python analysis/results_figures.py
+python analysis/plot.py
+```
+
+Signed error is the predicted count minus the reference count. We compared absolute errors within photographs, counting ties separately. For weed F1, each draw used twice the weighted number of matches divided by the weighted total of references and predictions. We retained the original session strata, seed and 5,000 draws for the new intervals. The case listing contains all potato-positive photographs and the primary photographs with a change in crop count.
+
+### Compare PhenoBench on the same images
+
+Obtain the original [PhenoBench 1.1 labels](https://www.phenobench.org/dataset.html) and the two [semantic segmentation validation ZIPs](https://github.com/PRBonn/phenobench-baselines#predictions) for ERFNet and DeepLabV3+. Use NumPy 1.26.4 and OpenCV 4.11.0. Replace the three paths with your local copies.
+
+```sh
+python analysis/rescore_phenobench.py /data/PhenoBench.zip /data/erfnet-val.zip /data/deeplab-val.zip
+```
+
+The script checks the prediction archives, decoded label digest and all 772 names before reporting the 771-image comparison. It prints [aggregate results](../data/phenobench-baselines.json) for the three-class task at 512 pixels and the vegetation task at 1,024 pixels. The two resolutions use separate confusion matrices. Reference classes are rows. The script reads only local files and writes no images. [Browser evaluation commands](../scout/README.md#training-and-verification) give the Field Scout Pro measurements.
+
+### Rebuild the maize error examples
+
+With the original WeedsGalore archive, Node.js 24, Matplotlib 3.10.7, NumPy and OpenCV, run the following command. The source loader verifies the archive hash.
+
+```sh
+python analysis/maize_examples.py /data/weedsgalore-dataset.zip
+```
+
+The script uses the published WebAssembly engine, compares its pooled confusion matrix against the [maize report](../scout/maize-metrics.json) and ranks the 26 images by total errors, breaking ties in test-list order. It writes [Figure 4](../figures/maize-errors.png). See [image credits](../docs/rights.md) for attribution and changes. The two prior-study maize baselines in Table 7 come from [Celikkan et al., Table 3](https://arxiv.org/pdf/2502.13103#page=6).
+
+### Interpret the archived component records
+
+[Component results](../data/component_results.json) contains aggregate extracts. Its `sources` field lists the original kit paths. The two `offline` summaries distinguish joint matching for crop identification from crop-only matching for localization. For each crop, `reference` counts labels, `detected` counts localized crops, `issued` counts predictions carrying that name, `named` counts references jointly matched to a named crop, and `right` counts correct first choices. The all-crop 10% overlap analysis uses 224 photographs. The potato 25% sensitivity analysis uses the expanded 231.
+
+The `initial_pro` records use the original class-aware configuration and its class-agnostic variant at thresholds of 0.40, including all 772 official validation tiles. Scores use true-positive, false-positive and false-negative counts (`tp`, `fp` and `fn`). The plant panoptic quality scalar also depends on the sum of IoUs of the matched masks. The weed-leaf and identification records retain their original test denominators. In `field_weed_id`, `prior` and `field` refer to the two heads applied to identical annotated regions. The `eligible_small` subset required a longer side of 30–159 pixels, a short side ≥ 20 pixels, an aspect ratio ≤ 3 and a two-pixel image margin.
+
+The public extracts support recalculation of rates. Reconstructing the original matches or the summed mask IoUs requires the licensed inputs and archived predictions.
