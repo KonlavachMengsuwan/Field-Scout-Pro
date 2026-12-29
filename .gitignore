@@ -1,0 +1,26 @@
+# Generated artifacts and separately licensed inputs
+*.onnx
+*.pt
+*.pth
+*.wasm
+*.engine
+*.safetensors
+*.zip
+*.tar*
+*.7z
+*.npz
+*.npy
+Field-Scout-Pro*.html
+local/
+datasets/
+runs/
+weights/
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
