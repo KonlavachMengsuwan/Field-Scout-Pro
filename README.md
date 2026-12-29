@@ -1,9 +1,11 @@
-# Field Scout Pro
+# [![Field Scout Pro — Try the live demo. Sugar beet detection and a separate weed close-up with 12 predicted leaf masks.](figures/field-scout-pro.jpg)](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)
 
-**Crop and weed detection, plant counting and leaf segmentation from field photographs**  
-Research prototype · v1.0 Detail Edition · Konlavach Mengsuwan
+**[Try the live demo ↗](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)** &nbsp; · &nbsp; [Illustrated guide](https://konlavachmengsuwan.github.io/Field-Scout-Pro/guide.html) &nbsp; · &nbsp; [Research poster (PDF)](docs/poster.pdf) &nbsp; · &nbsp; [Download ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip)
 
-[Download the project](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip) · [Research poster (PDF)](docs/poster.pdf) · [Methods](docs/methods.md) · [Training guide](docs/training.md) · [Reproduce the results](analysis/README.md)
+**Field Scout Pro** detects crops and weeds, counts plants and segments individual leaves in field photographs. Explore eight interactive views and 231 test cases in your browser. The demo uses saved predictions and needs no installation.
+
+Research prototype · v1.0 Detail Edition · Konlavach Mengsuwan  
+[Methods](docs/methods.md) · [Training guide](docs/training.md) · [Reproduce the results](analysis/README.md) · [Banner credits](docs/rights.md)
 
 A small weed can disappear when a field photo is resized. Two potato plants can look like one canopy. Field Scout Pro takes a second look at those difficult parts of a photograph, then lets a scout inspect the plants, check suggested names and export the results.
 
@@ -15,9 +17,11 @@ A small weed can disappear when a field photo is resized. Two potato plants can 
 
 ## Try it in a browser
 
-1. Download the project ZIP above, extract it and open **[index.html](index.html)** in desktop Chrome or Edge. GitHub’s file viewer displays the source. Open the extracted file to run the page. For the complete illustrated guide, open [guide.html](guide.html) from the same folder.
-2. Drag the divider to compare a field photo with seven saved outputs. Choose **Weed close-up** for an individual plant. In **Check the counts**, compare photos **088** and **197** to see why a closer count can still include incorrect detections.
-3. **To analyze your own photos**, choose **Run locally → Choose local model kit** and select `Field-Scout-Detail-Models-and-Tests.zip` from an existing v1.0 Training folder. After verification, choose **Open Field Scout Pro → Open photos**. You can also save a private offline copy.
+1. **[Open the live demo](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)** and drag the divider across the sugar beet row. Switch between plant detection, leaf masks and the other field views. Select **Weed close-up** for an individual plant.
+2. **[Check the counts](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#evidence)** and compare photos **088** and **197**. Look at how many potato suggestions matched the labels. A closer count can still include incorrect detections.
+3. **[Analyze your own photos](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#load)** if you have the separate v1.0 Training folder. In desktop Chrome or Edge, choose **Your photos → Choose local model kit** and select `Field-Scout-Detail-Models-and-Tests.zip`. After verification, choose **Open Field Scout Pro → Open photos**. The browser processes your files on your device.
+
+For offline use, extract the [project ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip) and open `index.html` or `guide.html` from the extracted folder.
 
 The public download includes the interactive examples, anonymized measurements, application source, training scripts and analysis code. **The trained models and training datasets are separate.** Without the kit, the examples and quantitative analysis work offline. For independently trained compatible models, see the [local build and tensor specifications](app/README.md). [Why the models are separate](docs/rights.md).
 
