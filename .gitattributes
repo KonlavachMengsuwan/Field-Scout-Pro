@@ -2,3 +2,5 @@
 *.jpg binary
 *.pdf binary
 *.png binary
+*.wasm binary
+*.f16 binary

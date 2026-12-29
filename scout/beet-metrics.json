@@ -1,0 +1,48 @@
+{
+  "crop": "beet",
+  "split": "val.npy",
+  "images": 771,
+  "pixels": 202113024,
+  "model_sha256": "3e688706a2bc453164329ea7bdbeda38729be837554d69df7ad815e16a814f97",
+  "engine_sha256": "ffef291080a98edfa0bc44adc9d046e8aaf49f90870c23514716a939e96885f5",
+  "classes": {
+    "background": {
+      "iou": 0.9933873947054103,
+      "precision": 0.9975162988187657,
+      "recall": 0.9958505520585732,
+      "cover_mae_percentage_points": 0.18231036907349424,
+      "signed_cover_error_percentage_points": -0.15014717705673436
+    },
+    "beet": {
+      "iou": 0.9444225207670598,
+      "precision": 0.9637843060009447,
+      "recall": 0.9791715007815864,
+      "cover_mae_percentage_points": 0.1833266321323261,
+      "signed_cover_error_percentage_points": 0.15258046903498906
+    },
+    "weed": {
+      "iou": 0.647787207249663,
+      "precision": 0.7880681545837238,
+      "recall": 0.7844422968797216,
+      "cover_mae_percentage_points": 0.09576621841054637,
+      "signed_cover_error_percentage_points": -0.002433291978254702
+    }
+  },
+  "confusion_reference_rows_prediction_columns": [
+    [
+      180974199,
+      605576,
+      148496
+    ],
+    [
+      325322,
+      18913522,
+      76998
+    ],
+    [
+      125283,
+      105129,
+      838499
+    ]
+  ]
+}

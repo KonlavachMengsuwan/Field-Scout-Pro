@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; worker-src 'self'; img-src 'self' blob: data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#103e33">
+<title>Analyze a field photo · Field Scout Pro</title>
+<meta name="description" content="Measure green cover or map sugar beet, maize and possible weeds in your own overhead photos. Processing happens on your device.">
+<link rel="canonical" href="https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html">
+<link rel="stylesheet" href="scout/photo.css">
+<script src="scout/photo.js" defer></script>
+</head>
+<body>
+<header><nav><a href="index.html" class="brand">Field Scout Pro</a><div class="links"><a href="index.html#views">Examples</a><a href="guide.html#browser">Methods &amp; tests</a><a href="index.html#load">Full kit</a></div></nav></header>
+<main>
+<section class="head">
+<div><p class="eyebrow">On-device analysis</p><h1>Analyze a field photo</h1>
+<p>Choose a mode and open an overhead photo. Your image stays in this browser.</p></div>
+<div class="upload"><label for="file" class="primary" id="open"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Open field photo<input type="file" id="file" accept="image/jpeg,image/png,image/webp,image/bmp,image/avif"></label><small>JPG, PNG, WebP, BMP or AVIF · Up to 32 MB</small></div>
+</section>
+<noscript>This tool needs JavaScript. Enable it and open the page again.</noscript>
+<section class="layout" aria-label="Image analysis">
+<aside>
+<fieldset id="mode"><legend>Analysis mode</legend>
+<label><input type="radio" name="mode" value="green" checked><span><b>Green cover</b><small>Any crop · visible green pixels</small></span></label>
+<label><input type="radio" name="mode" value="beet"><span><b>Sugar beet &amp; weeds</b><small>Overhead beet rows · research use</small></span></label>
+<label><input type="radio" name="mode" value="maize"><span><b>Maize &amp; weeds</b><small>Close, overhead views of maize</small></span></label>
+</fieldset>
+<p id="advice"></p>
+<div id="filter"><label for="cut" class="flex"><b>Green threshold</b><span><output id="cutN">25</output> <button type="button" class="link" id="reset">Reset</button></span></label>
+<input id="cut" type="range" min="5" max="90" value="25"><small>Raise the threshold to select stronger greens.</small></div>
+<div class="divider"></div>
+<h2>Visible area</h2>
+<div id="numbers" aria-live="polite"></div>
+<p class="fine" id="limits">Coverage is a share of image pixels. Check the original before using the results.</p>
+<div id="exports">
+<button id="overlay" type="button" disabled>Overlay PNG</button><button id="mask" type="button" disabled>Mask PNG</button>
+<button type="button" id="csv" disabled>Download measurements CSV</button></div>
+</aside>
+<div id="workspace">
+<div class="info flex"><div><b id="name">Preparing example…</b><small id="size"></small></div><button id="sample" class="link">Load beet example</button></div>
+<div id="drop">
+<canvas id="canvas" width="770" height="770" role="img" aria-label="Current photograph and prediction"></canvas>
+<div id="waiting" hidden>Analyzing…</div>
+</div>
+<p role="status" id="progress"></p>
+<div class="controls"><div id="view" role="group" aria-label="Display"><button type="button" data-view="original" aria-pressed="false">Original</button><button type="button" data-view="overlay" aria-pressed="true">Overlay</button><button type="button" data-view="mask" aria-pressed="false">Mask</button></div>
+<label for="opacity">Opacity <input id="opacity" type="range" min="10" max="100" step="5" value="65"><output id="opacityN">65%</output></label></div>
+<small class="fine">Drop a photo on the image to replace it. Loading the example clears your photo. Save any results before leaving this page.</small>
+</div>
+</section>
+<section class="notes">
+<h2>How to read the map</h2>
+<div class="explain"><div><h3>Choose the crop you know</h3><p>The two small neural networks were trained separately on sugar beet or maize. Each colors likely crop and weed pixels. Other crops, mixed fields, oblique views and poor light can produce misleading results.</p></div>
+<div><h3>Inspect the outlines</h3><p>Switch between the original and the mask. Touching leaves can form one patch. The map measures visible area. It cannot count individual plants, identify weed species or prescribe treatment.</p></div>
+<div><h3>Keep the photo private</h3><p>The browser loads the selected model automatically. All analysis and exports run in your tab. The app does not send or store your photo. GitHub Pages serves the public files and receives ordinary web requests.</p></div></div>
+<p class="credits">Research preview · <a href="guide.html#browser">Validation results, limits and model licenses</a>. The sugar beet model uses <a href="https://www.phenobench.org/dataset.html">PhenoBench</a> (Weyler et al.) under the archive’s <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> terms. The maize model uses RGB bands from <a href="https://github.com/GFZ/weedsgalore">WeedsGalore</a> (Celikkan et al., <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). The beet example is from PhenoBench. The maize example combines three WeedsGalore RGB bands. <a href="guide.html#credits">Photo credits</a>.</p>
+</section>
+</main>
+<footer><div><strong>Field Scout Pro</strong><a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro">GitHub repository ↗</a></div></footer>
+</body></html>

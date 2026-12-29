@@ -1,11 +1,21 @@
 # [![Field Scout Pro — Try the live demo. Sugar beet detection and a separate weed close-up with 12 predicted leaf masks.](figures/field-scout-pro.jpg)](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)
 
-**[Try the live demo ↗](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)** &nbsp; · &nbsp; [Illustrated guide](https://konlavachmengsuwan.github.io/Field-Scout-Pro/guide.html) &nbsp; · &nbsp; [Research poster (PDF)](docs/poster.pdf) &nbsp; · &nbsp; [Download ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip)
+**[Analyze your photo ↗](https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html)** &nbsp; · &nbsp; [Live demo](https://konlavachmengsuwan.github.io/Field-Scout-Pro/) &nbsp; · &nbsp; [Guide](https://konlavachmengsuwan.github.io/Field-Scout-Pro/guide.html) &nbsp; · &nbsp; [Research poster (PDF)](docs/poster.pdf) &nbsp; · &nbsp; [Download ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip)
 
-**Field Scout Pro** detects crops and weeds, counts plants and segments individual leaves in field photographs. Explore eight interactive views and 231 test cases in your browser. The demo uses saved predictions and needs no installation.
+**Field Scout Pro** detects crops and weeds, counts plants and segments individual leaves in field photographs. Explore eight interactive views and 231 test cases in your browser. The public analyzer maps your own images in the browser. The original seven field views and the close-up example show saved predictions.
 
 Research prototype · v1.0 Detail Edition · Konlavach Mengsuwan  
 [Methods](docs/methods.md) · [Training guide](docs/training.md) · [Reproduce the results](analysis/README.md) · [Banner credits](docs/rights.md)
+
+## Bring your own field photo
+
+1. **[Open the analyzer](https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html)** and select a mode. Choose **Green cover** for any crop, **Sugar beet & weeds** for beet rows, or **Maize & weeds** for close overhead maize images.
+2. Select **Open field photo** or drop a photo onto the example. Your photo stays on your device. Each crop model loads automatically in your browser, with no separate kit or account.
+3. Switch between the original and the predicted mask. Check the visible cover estimates and save an overlay, a color mask or a CSV.
+
+The two compact networks were trained from scratch. On 771 PhenoBench validation photos, pixel overlap (IoU) was **94.4% for sugar beet** and **64.8% for weeds**. On 26 WeedsGalore test images it was **58.3% for maize** and **65.6% for weeds**. These measurements concern pixel classes, not plant counts. The maize test comes from one drone survey field. Phone camera performance is unknown. The beet model is for noncommercial evaluation. [Training, measurements and terms](scout/README.md).
+
+## Research question for the full v1.0 kit
 
 A small weed can disappear when a field photo is resized. Two potato plants can look like one canopy. Field Scout Pro takes a second look at those difficult parts of a photograph, then lets a scout inspect the plants, check suggested names and export the results.
 
@@ -15,17 +25,17 @@ A small weed can disappear when a field photo is resized. Two potato plants can 
 
 *Figure 1. The offline application on a PhenoBench validation image. The colored leaves belong to one selected sugar beet. The right panel reports model predictions for the whole photo. [Image credits and terms](docs/rights.md).*
 
-## Try it in a browser
+## Explore the original seven views
 
 1. **[Open the live demo](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)** and drag the divider across the sugar beet row. Switch between plant detection, leaf masks and the other field views. Select **Weed close-up** for an individual plant.
 2. **[Check the counts](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#evidence)** and compare photos **088** and **197**. Look at how many potato suggestions matched the labels. A closer count can still include incorrect detections.
-3. **[Analyze your own photos](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#load)** if you have the separate v1.0 Training folder. In desktop Chrome or Edge, choose **Your photos → Choose local model kit** and select `Field-Scout-Detail-Models-and-Tests.zip`. After verification, choose **Open Field Scout Pro → Open photos**. The browser processes your files on your device.
+3. **[Run all seven views on your own photos](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#load)** if you have the separate v1.0 Training folder. In desktop Chrome or Edge, choose **Choose local model kit** and select `Field-Scout-Detail-Models-and-Tests.zip`. After verification, choose **Open Field Scout Pro → Open photos**. The browser processes your files on your device.
 
 For offline use, extract the [project ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip) and open `index.html` or `guide.html` from the extracted folder.
 
-The public download includes the interactive examples, anonymized measurements, application source, training scripts and analysis code. **The trained models and training datasets are separate.** Without the kit, the examples and quantitative analysis work offline. For independently trained compatible models, see the [local build and tensor specifications](app/README.md). [Why the models are separate](docs/rights.md).
+The public download includes the interactive examples, anonymized measurements, application source, training scripts and analysis code. **The two compact model files are included.** The original 11-model kit and training datasets are separate. The examples and quantitative analysis also work offline. For independently trained compatible models, see the [local build and tensor specifications](app/README.md). [Why the original kit is separate](docs/rights.md).
 
-## What can I do with it?
+## What can I do with the full kit?
 
 | Field question | Suggested workflow | What to check |
 |---|---|---|
@@ -179,5 +189,6 @@ Use the outputs to prioritize field inspection. Verify uncertain plants and coun
 - [CropAndWeed](https://github.com/cropandweed/cropandweed-dataset) by Steininger et al., WACV 2023, supplied the field evaluation data.
 - [PhenoBench](https://www.phenobench.org/dataset.html) by Weyler et al. supplied the beet imagery and leaf annotations.
 - [CropAndWeedAndLeaf](https://doi.org/10.5281/zenodo.20116408) by Martinko et al., © AIT 2026, supplied the weed close-up and leaf supervision.
+- [WeedsGalore](https://github.com/GFZ/weedsgalore) by Celikkan et al., WACV 2025, supplied the maize training images and maize example under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The example images are resized browser captures with original or predicted views. They follow [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) as described in the [image credits, licensing notes and dependency references](docs/rights.md). Those terms apply to the credited illustrations. This project has no blanket software license.
+The sugar beet and amaranth illustrations are resized browser captures with original or predicted views. They follow [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) as described in the [image credits, licensing notes and dependency references](docs/rights.md). Those terms apply to the credited illustrations. This project has no blanket software license.

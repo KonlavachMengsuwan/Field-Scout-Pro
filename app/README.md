@@ -1,6 +1,6 @@
 # Build the offline browser app
 
-This folder contains the Field Scout Pro v1.0 browser interface, preprocessing, model orchestration, mask decoding and export code. **The public source alone cannot run inference.** You need eleven compatible ONNX files, ONNX Runtime Web and component notices. Supply them locally using either option below. No example photos, training data, Python packages or web server are needed.
+This folder contains the Field Scout Pro v1.0 browser interface, preprocessing, model orchestration, mask decoding and export code. **The v1.0 pipeline needs separate assets.** The [compact public analyzer](../analyze.html) runs independently with its included models. You need eleven compatible ONNX files, ONNX Runtime Web and component notices. Supply them locally using either option below. No example photos, training data, Python packages or web server are needed.
 
 ## Build from the original Detail kit in a browser
 

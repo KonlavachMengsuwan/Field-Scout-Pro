@@ -44,6 +44,7 @@ def make():
             ref = {"guide.html#credits": "docs/rights.md", "guide.html#methods": "docs/methods.md",
                    "guide.html#app": "app/README.md"}.get(name, name)
             page = page.replace('href="' + name + '"', 'href="' + REMOTE + ref + '"')
+        page = page.replace('href="analyze.html"', 'href="https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html"')
         for name in ("review-data.js", "kit.js", "review.js"):
             body = script(data) if name == "review-data.js" else content(HERE / name)
             if "</script" in body.lower():

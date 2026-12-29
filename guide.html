@@ -1,20 +1,28 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Field Scout Pro · Project guide</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{font:17px/1.6 "Segoe UI",Arial,sans-serif;max-width:980px;color:#213b33;margin:0 auto 80px;padding:0 20px}a{color:#006750;text-underline-offset:3px}h1,h2,h3{font:normal 34px/1.15 Georgia,serif;color:#103e33;margin:40px 0 12px;letter-spacing:-.7px}h3{font-size:26px}h1{font-size:53px;margin-bottom:12px}h1+p{font-size:20px;margin-top:8px}article+article{border-top:5px solid #18523e;margin-top:44px}img{width:100%;border-radius:8px;display:block}table{border-collapse:collapse;font-size:16px;width:100%;display:block;overflow:auto}td,th{border:1px solid #ccd9d0;text-align:left;padding:9px 13px}th{background:#e8f0e2}tr:nth-child(even){background:#f7f9f4}summary{cursor:pointer}pre,code{font:14px/1.55 Consolas,monospace;background:#eff3ee;padding:2px;overflow-wrap:anywhere}pre{padding:9px;overflow:auto}figcaption,p em{color:#4b6759}nav{background:#103e33;padding:12px 20px;display:flex;flex-wrap:wrap;gap:21px}nav a{color:white;text-decoration:none;font-size:15px}svg{display:block;margin:auto}strong{font-weight:600}li{margin:8px 0}#overview h1{margin-top:22px}#overview h1+p{font-size:17px}@media(max-width:440px){svg{max-width:100% !important} h1{font-size:38px;overflow-wrap:anywhere} p,li,a{overflow-wrap:anywhere}}</style></head><body><nav><a href="#overview">Overview</a><a href="index.html">Interactive examples</a><a href="docs/poster.pdf">Poster</a><a href="#methods">Methods</a><a href="#training">Training</a><a href="#app">Setup</a><a href="#analysis">Analysis</a><a href="#credits">Image credits</a></nav><article id="overview"><h1><a href="index.html"><img src="figures/field-scout-pro.jpg" alt="Field Scout Pro — Try the live demo. Sugar beet detection and a separate weed close-up with 12 predicted leaf masks."></a></h1>
-<p><strong><a href="index.html">Try the live demo ↗</a></strong> &nbsp; · &nbsp; <a href="#overview">Illustrated guide</a> &nbsp; · &nbsp; <a href="docs/poster.pdf">Research poster (PDF)</a> &nbsp; · &nbsp; <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip">Download ZIP</a></p>
-<p><strong>Field Scout Pro</strong> detects crops and weeds, counts plants and segments individual leaves in field photographs. Explore eight interactive views and 231 test cases in your browser. The demo uses saved predictions and needs no installation.</p>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Field Scout Pro · Project guide</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{font:17px/1.6 "Segoe UI",Arial,sans-serif;max-width:980px;color:#213b33;margin:0 auto 80px;padding:0 20px}a{color:#006750;text-underline-offset:3px}h1,h2,h3{font:normal 34px/1.15 Georgia,serif;color:#103e33;margin:40px 0 12px;letter-spacing:-.7px}h3{font-size:26px}h1{font-size:53px;margin-bottom:12px}h1+p{font-size:20px;margin-top:8px}article+article{border-top:5px solid #18523e;margin-top:44px}img{width:100%;border-radius:8px;display:block}table{border-collapse:collapse;font-size:16px;width:100%;display:block;overflow:auto}td,th{border:1px solid #ccd9d0;text-align:left;padding:9px 13px}th{background:#e8f0e2}tr:nth-child(even){background:#f7f9f4}summary{cursor:pointer}pre,code{font:14px/1.55 Consolas,monospace;background:#eff3ee;padding:2px;overflow-wrap:anywhere}pre{padding:9px;overflow:auto}figcaption,p em{color:#4b6759}nav{background:#103e33;padding:12px 20px;display:flex;flex-wrap:wrap;gap:21px}nav a{color:white;text-decoration:none;font-size:15px}svg{display:block;margin:auto}strong{font-weight:600}li{margin:8px 0}#overview h1{margin-top:22px}#overview h1+p{font-size:17px}@media(max-width:440px){svg{max-width:100% !important} h1{font-size:38px;overflow-wrap:anywhere} p,li,a{overflow-wrap:anywhere}}</style></head><body><nav><a href="#overview">Overview</a><a href="analyze.html">Analyze a photo</a><a href="index.html">Interactive examples</a><a href="docs/poster.pdf">Poster</a><a href="#methods">Methods</a><a href="#training">Training</a><a href="#app">Setup</a><a href="#analysis">Analysis</a><a href="#credits">Image credits</a></nav><article id="overview"><h1><a href="index.html"><img src="figures/field-scout-pro.jpg" alt="Field Scout Pro — Try the live demo. Sugar beet detection and a separate weed close-up with 12 predicted leaf masks."></a></h1>
+<p><strong><a href="analyze.html">Analyze your photo ↗</a></strong> &nbsp; · &nbsp; <a href="index.html">Live demo</a> &nbsp; · &nbsp; <a href="#overview">Guide</a> &nbsp; · &nbsp; <a href="docs/poster.pdf">Research poster (PDF)</a> &nbsp; · &nbsp; <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip">Download ZIP</a></p>
+<p><strong>Field Scout Pro</strong> detects crops and weeds, counts plants and segments individual leaves in field photographs. Explore eight interactive views and 231 test cases in your browser. The public analyzer maps your own images in the browser. The original seven field views and the close-up example show saved predictions.</p>
 <p>Research prototype · v1.0 Detail Edition · Konlavach Mengsuwan<br><a href="#methods">Methods</a> · <a href="#training">Training guide</a> · <a href="#analysis">Reproduce the results</a> · <a href="#credits">Banner credits</a></p>
+<h2>Bring your own field photo</h2>
+<ol>
+<li><strong><a href="analyze.html">Open the analyzer</a></strong> and select a mode. Choose <strong>Green cover</strong> for any crop, <strong>Sugar beet &amp; weeds</strong> for beet rows, or <strong>Maize &amp; weeds</strong> for close overhead maize images.</li>
+<li>Select <strong>Open field photo</strong> or drop a photo onto the example. Your photo stays on your device. Each crop model loads automatically in your browser, with no separate kit or account.</li>
+<li>Switch between the original and the predicted mask. Check the visible cover estimates and save an overlay, a color mask or a CSV.</li>
+</ol>
+<p>The two compact networks were trained from scratch. On 771 PhenoBench validation photos, pixel overlap (IoU) was <strong>94.4% for sugar beet</strong> and <strong>64.8% for weeds</strong>. On 26 WeedsGalore test images it was <strong>58.3% for maize</strong> and <strong>65.6% for weeds</strong>. These measurements concern pixel classes, not plant counts. The maize test comes from one drone survey field. Phone camera performance is unknown. The beet model is for noncommercial evaluation. <a href="#browser">Training, measurements and terms</a>.</p>
+<h2>Research question for the full v1.0 kit</h2>
 <p>A small weed can disappear when a field photo is resized. Two potato plants can look like one canopy. Field Scout Pro takes a second look at those difficult parts of a photograph, then lets a scout inspect the plants, check suggested names and export the results.</p>
 <p><strong>What did the second look change?</strong> On 224 held-out field photos, the Detail scan found <strong>261 of 432 tiny weeds</strong>, up from 200. It also produced <strong>72 more unmatched tiny predictions</strong>. The extra detections give a scout more places to inspect. They also made automatic weed counts less accurate on average.</p>
 <p><img src="figures/workspace.jpg" alt="The Field Scout Pro interface with seven selectable views, a sugar beet's individual leaves highlighted in the center and plant counts on the right"></p>
 <p><em>Figure 1. The offline application on a PhenoBench validation image. The colored leaves belong to one selected sugar beet. The right panel reports model predictions for the whole photo. <a href="#credits">Image credits and terms</a>.</em></p>
-<h2>Try it in a browser</h2>
+<h2>Explore the original seven views</h2>
 <ol>
 <li><strong><a href="index.html">Open the live demo</a></strong> and drag the divider across the sugar beet row. Switch between plant detection, leaf masks and the other field views. Select <strong>Weed close-up</strong> for an individual plant.</li>
 <li><strong><a href="index.html#evidence">Check the counts</a></strong> and compare photos <strong>088</strong> and <strong>197</strong>. Look at how many potato suggestions matched the labels. A closer count can still include incorrect detections.</li>
-<li><strong><a href="index.html#load">Analyze your own photos</a></strong> if you have the separate v1.0 Training folder. In desktop Chrome or Edge, choose <strong>Your photos → Choose local model kit</strong> and select <code>Field-Scout-Detail-Models-and-Tests.zip</code>. After verification, choose <strong>Open Field Scout Pro → Open photos</strong>. The browser processes your files on your device.</li>
+<li><strong><a href="index.html#load">Run all seven views on your own photos</a></strong> if you have the separate v1.0 Training folder. In desktop Chrome or Edge, choose <strong>Choose local model kit</strong> and select <code>Field-Scout-Detail-Models-and-Tests.zip</code>. After verification, choose <strong>Open Field Scout Pro → Open photos</strong>. The browser processes your files on your device.</li>
 </ol>
 <p>For offline use, extract the <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip">project ZIP</a> and open <code>index.html</code> or <code>guide.html</code> from the extracted folder.</p>
-<p>The public download includes the interactive examples, anonymized measurements, application source, training scripts and analysis code. <strong>The trained models and training datasets are separate.</strong> Without the kit, the examples and quantitative analysis work offline. For independently trained compatible models, see the <a href="#app">local build and tensor specifications</a>. <a href="#credits">Why the models are separate</a>.</p>
-<h2>What can I do with it?</h2>
+<p>The public download includes the interactive examples, anonymized measurements, application source, training scripts and analysis code. <strong>The two compact model files are included.</strong> The original 11-model kit and training datasets are separate. The examples and quantitative analysis also work offline. For independently trained compatible models, see the <a href="#app">local build and tensor specifications</a>. <a href="#credits">Why the original kit is separate</a>.</p>
+<h2>What can I do with the full kit?</h2>
 <table>
 <thead>
 <tr>
@@ -281,8 +289,203 @@ python training/check_records.py
 <li><a href="https://github.com/cropandweed/cropandweed-dataset">CropAndWeed</a> by Steininger et al., WACV 2023, supplied the field evaluation data.</li>
 <li><a href="https://www.phenobench.org/dataset.html">PhenoBench</a> by Weyler et al. supplied the beet imagery and leaf annotations.</li>
 <li><a href="https://doi.org/10.5281/zenodo.20116408">CropAndWeedAndLeaf</a> by Martinko et al., © AIT 2026, supplied the weed close-up and leaf supervision.</li>
+<li><a href="https://github.com/GFZ/weedsgalore">WeedsGalore</a> by Celikkan et al., WACV 2025, supplied the maize training images and maize example under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
 </ul>
-<p>The example images are resized browser captures with original or predicted views. They follow <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> as described in the <a href="#credits">image credits, licensing notes and dependency references</a>. Those terms apply to the credited illustrations. This project has no blanket software license.</p>
+<p>The sugar beet and amaranth illustrations are resized browser captures with original or predicted views. They follow <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> as described in the <a href="#credits">image credits, licensing notes and dependency references</a>. Those terms apply to the credited illustrations. This project has no blanket software license.</p>
+</article><article id="browser"><h1>Analyze your own photo</h1>
+<p><a href="analyze.html">Open the photo analyzer</a> in a recent browser. Select <strong>Green cover</strong>, <strong>Sugar beet &amp; weeds</strong> or <strong>Maize &amp; weeds</strong>. Then choose <strong>Open field photo</strong>. Switching crop modes runs a different neural network. Choose the crop you actually planted.</p>
+<p><strong>Which view should I trust?</strong> Compare the mask with the original. Teal shows the selected crop. Orange marks possible weed pixels. Green cover measures all visible green areas together. Shadows, soil color, stress, plant residue and unrepresented crops can change the results. Always check suspected weeds on site before making management decisions.</p>
+<h2>What runs in your browser</h2>
+<ul>
+<li><strong>Green cover</strong> scores pixels by <code>2 × green − red − blue</code>. The default score cutoff is 25 with green at least 16 on an 8-bit scale. It works across crops without trying to distinguish weeds. <a href="#cover">Filter evaluation</a>.</li>
+<li><strong>Sugar beet &amp; weeds</strong> uses a separate research model trained only on PhenoBench RGB and semantic labels. Use an overhead photograph of a sugar beet row. This model is for noncommercial evaluation.</li>
+<li><strong>Maize &amp; weeds</strong> uses a model trained on the RGB channels of WeedsGalore. Use a straight-down view spanning roughly 1.5 m. The data came from a multispectral drone over one field. An ordinary phone can capture different colors. Its accuracy on phone photos is unknown.</li>
+</ul>
+<p>Each model loads automatically on selection. A browser with WebAssembly SIMD support runs the model on the device. Each model is 775,190 bytes plus a shared 8,007-byte engine. No account, server inference or separate model kit is required. GitHub Pages serves static files and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs normal site requests</a>. The analyzer does not send photos, names or predictions to the site. Loading an example replaces the current image. Save the results before leaving.</p>
+<p>The input limit is 32 MB and 50 megapixels. The display and green cover calculation keep at most 2,048 pixels along the long edge. The network input uses 512 pixels for beet and 600 for maize. Aspect ratio is preserved. Reflected padding extends the input to a square with sides divisible by 32. The result is cropped back to the analysis area.</p>
+<p><strong>Exports.</strong> The CSV gives the original dimensions, analysis grid dimensions, class IDs, pixel counts and cover percentages. Cover is a fraction of image area. Converting that fraction to square meters requires independent scale calibration. The overlay and color mask PNGs use display resolution. The browser enlarges masks by nearest neighbor. The colors in a mask PNG are black for background, teal for the selected crop, orange for possible weeds and light green for visible vegetation in the general mode.</p>
+<p>These models estimate semantic masks only. Separate plant counts, individual leaf masks and species suggestions remain features of the <a href="#app">full offline app</a>.</p>
+<h2>How well did it work?</h2>
+<p>We evaluated the exported half-precision parameters with the same WebAssembly engine used by the website. Intersection over union (IoU) divides correctly overlapping pixels by all pixels in either the prediction or the reference for that class. Scores pool pixels over the indicated split. Coverage error is the average absolute error per photograph, in percentage points.</p>
+<table>
+<thead>
+<tr>
+<th>Mode and evaluation set</th>
+<th>Class</th>
+<th align="right">Pixel IoU</th>
+<th align="right">Precision</th>
+<th align="right">Recall</th>
+<th align="right">Cover error</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PhenoBench validation, 771 images</td>
+<td>Sugar beet</td>
+<td align="right">94.44%</td>
+<td align="right">96.38%</td>
+<td align="right">97.92%</td>
+<td align="right">0.18</td>
+</tr>
+<tr>
+<td>Same photos</td>
+<td>Weed</td>
+<td align="right">64.78%</td>
+<td align="right">78.81%</td>
+<td align="right">78.44%</td>
+<td align="right">0.10</td>
+</tr>
+<tr>
+<td>WeedsGalore test, 26 images</td>
+<td>Maize</td>
+<td align="right">58.32%</td>
+<td align="right">63.78%</td>
+<td align="right">87.21%</td>
+<td align="right">0.75</td>
+</tr>
+<tr>
+<td>Same photos</td>
+<td>Weed</td>
+<td align="right">65.65%</td>
+<td align="right">77.13%</td>
+<td align="right">81.51%</td>
+<td align="right">0.73</td>
+</tr>
+<tr>
+<td>PhenoBench validation, 771 images</td>
+<td>All vegetation, green rule</td>
+<td align="right">92.68%</td>
+<td align="right">96.42%</td>
+<td align="right">95.98%</td>
+<td align="right">0.24</td>
+</tr>
+</tbody></table>
+<p>The maize model found many labeled maize pixels but also colored too much of the scene as maize. Its average signed maize cover error was +0.73 points. The small test split cannot establish performance at other farms. The green comparison uses native 1,024 × 1,024 images. Beet evaluation uses 512 × 512 area-averaged RGB data with one semantic label sampled at each 2 × 2 block's lower right pixel. Different browser decoders and resize filters may change individual results.</p>
+<p>The sugar beet field example is excluded from all 771-photo evaluations. The maize example is from the separate validation split. We chose the training schedules in advance and used the final epoch for both models. The 231-case Multi-Crop comparison concerns the older full kit. None of its scores measure these new networks.</p>
+<p><a href="scout/beet-metrics.json">Beet measurements</a> · <a href="scout/maize-metrics.json">Maize measurements</a> · <a href="scout/green_cover.json">Green cover measurements</a></p>
+<h2>Training and verification</h2>
+<p>The two networks started from independent random initialization without any transferred parameters. Neither uses the YOLO or DINOv2 checkpoints, CropAndWeed data or vendor inference code. Each six-level encoder–decoder has 388,515 trainable parameters. Channel widths are 8, 16, 24, 40, 64 and 80. Blocks use 3 × 3 convolutions, batch normalization and ReLU. The decoder uses skip connections and nearest-neighbor upsampling.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th align="right">Sugar beet</th>
+<th align="right">Maize</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Training images</td>
+<td align="right">1,407</td>
+<td align="right">104</td>
+</tr>
+<tr>
+<td>Epochs</td>
+<td align="right">36</td>
+<td align="right">150</td>
+</tr>
+<tr>
+<td>Random crop</td>
+<td align="right">320 × 320</td>
+<td align="right">320 × 320</td>
+</tr>
+<tr>
+<td>Batch size</td>
+<td align="right">16</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td>Peak learning rate</td>
+<td align="right">0.003</td>
+<td align="right">0.003</td>
+</tr>
+<tr>
+<td>Seed</td>
+<td align="right">5289</td>
+<td align="right">5289</td>
+</tr>
+</tbody></table>
+<p>Both runs used AdamW, one-cycle scheduling, mixed precision, random crops, flips, transposition, brightness, gamma and color adjustments. The loss combines weighted cross-entropy and a foreground Dice term. <a href="scout/beet-curve.csv">Sugar beet training log</a> · <a href="scout/maize-curve.csv">Maize training log</a>.</p>
+<p>Training used Python 3.12, PyTorch 2.8.0 with CUDA 12.8, NumPy 1.26.4 and OpenCV 4.11.0. Use a separate working directory and independently obtained datasets. GPU results can vary. From the <code>scout</code> directory, replace the example paths below with writable paths and the two licensed archives.</p>
+<pre><code class="language-sh">python make_beet.py /data/PhenoBench.zip /work/beet
+python make_maize.py /data/weedsgalore-dataset.zip --out /work/maize
+python train.py beet /work/beet
+python train.py maize /work/maize
+python export.py /work/beet/model.pt /work/beet.f16
+python export.py /work/maize/model.pt /work/maize.f16
+</code></pre>
+<p>The following Node.js 24 commands evaluate the published weights on the prepared arrays. To evaluate new exports, put the new weights in a separate copy of the <code>scout</code> folder next to <code>runner.js</code>. No image identifiers or original labels are included here.</p>
+<pre><code class="language-sh">node evaluate.cjs beet /work/beet/val.npy 4
+node evaluate.cjs maize /work/maize/test.npy 4
+</code></pre>
+<p>The exporter folds batch normalization into the convolution kernels, then packs the parameters as little-endian binary16. The worker expands them to float32 and uses a small custom WebAssembly implementation. To rebuild with Zig 0.13.0 in a POSIX shell, run the following command.</p>
+<pre><code class="language-sh">zig cc -target wasm32-freestanding -O3 -msimd128 -ffp-contract=off -fno-builtin -nostdlib -Wl,--no-entry -Wl,--export-memory -Wl,--strip-all engine.c -o engine.wasm
+</code></pre>
+<p>To test the models locally, serve the repository root over HTTP, for example with <code>python -m http.server 8000 --bind 127.0.0.1</code>. Open <code>http://127.0.0.1:8000/analyze.html</code>. Direct file opening can block workers and local model requests.</p>
+<h2>Data and terms</h2>
+<ul>
+<li><a href="https://www.phenobench.org/dataset.html">PhenoBench 1.1</a>, Weyler et al., IEEE T-PAMI 2024. The archived training copy specifies <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The archived terms apply to the beet model offered here for noncommercial research. The current website lists different terms. See the <a href="#credits">rights notes</a>.</li>
+<li><a href="https://doidata.gfz.de/weedsgalore_e_celikkan_2024/README.md">WeedsGalore</a>, Ekin Celikkan, Timo Kunzmann, Yertay Yeskaliyev, Sibylle Itzerott, Nadja Klein and Martin Herold, WACV 2025, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We converted the RGB bands to 8 bits, merged weed classes and used the <a href="https://github.com/GFZ/weedsgalore">official split</a>.</li>
+</ul>
+<p>These terms and acknowledgments cover the indicated material. The project claims no rights over photographs you select.</p>
+</article><article id="cover"><h1>Green cover on sugar beet field photos</h1>
+<p>For a field scout, visible green cover answers a narrow question. How much of this photograph looks like green foliage? A patch of weeds and a sugar beet can both add to this number. Shadows, yellowing leaves, warm soil, and green nonplant objects can bias the estimate.</p>
+<h2>How the filter works</h2>
+<p>Use each pixel's original 8-bit RGB channels. Compute the excess green score <code>2 × G − R − B</code>. Mark a pixel if <code>G ≥ 16</code> and its score is at least 25. Cover is the percentage of pixels marked. The calculation uses no neural network. Testing at a different threshold, changing exposure or resampling the image can change the result.</p>
+<h2>How we chose the default</h2>
+<p>We explored simple color rules using 120 training photos from <a href="https://www.phenobench.org/dataset.html">PhenoBench 1.1</a> (Weyler et al.). The final search used 210 training photos, including those 120. We sorted the 1,407 original training image names, shuffled them with Python seed 6108 and used the first 210. We compared nine score cutoffs, each with three channel gates. All gates required <code>G ≥ 16</code>. Two also required <code>G &gt; B</code> and either <code>10G ≥ 8R</code> or <code>10G ≥ 9R</code>. The unmodified score cutoff of 25 with the brightness floor gave the highest pooled intersection over union (IoU) on this training sample. We froze the rule before measuring its validation performance.</p>
+<h2>What we measured</h2>
+<p>The PhenoBench validation split contains 772 photographs. We excluded the field example shown in the demo. The remaining 771 photographs each contain 1,024 × 1,024 pixels. The evaluation uses native PNGs with no resizing. All labeled crop and weed pixels, including partially visible plants (semantic IDs 1–4), count as foreground. The software computes a binary mask on each image independently.</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th align="right">Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pooled pixel IoU</td>
+<td align="right">92.68%</td>
+</tr>
+<tr>
+<td>Mean per-photo IoU</td>
+<td align="right">85.43%</td>
+</tr>
+<tr>
+<td>Pooled pixel precision</td>
+<td align="right">96.42%</td>
+</tr>
+<tr>
+<td>Pooled pixel recall</td>
+<td align="right">95.98%</td>
+</tr>
+<tr>
+<td>Mean labeled cover</td>
+<td align="right">10.085%</td>
+</tr>
+<tr>
+<td>Mean estimated cover</td>
+<td align="right">10.039%</td>
+</tr>
+<tr>
+<td>Mean absolute cover error</td>
+<td align="right">0.236 percentage points</td>
+</tr>
+<tr>
+<td>Mean signed error (estimate minus label)</td>
+<td align="right">−0.046 percentage points</td>
+</tr>
+<tr>
+<td>95th percentile of absolute cover error</td>
+<td align="right">0.766 percentage points</td>
+</tr>
+</tbody></table>
+<p>Pooled IoU divides the total overlap by the total union across photos. It gives more weight to scenes with more plant pixels. Mean per-photo IoU weights each photograph equally. The difference matters here. Pooled IoU for the three collection dates in order was 85.87%, 89.76% and 95.60%. Average labeled cover increased from 3.16% to 23.60% across these dates.</p>
+<p>These results describe a single dataset and only the default color filter. They do not measure species identification, plant counts, individual leaf masks or performance on another farm. The reference implementation reads PNGs with OpenCV. Browser decoding and color management may differ.</p>
+<h2>Repeat the check</h2>
+<p>The reference run used Python 3.12, NumPy 1.26.4 and OpenCV 4.11.0. Obtain a licensed PhenoBench 1.1 ZIP with the original split structure. Run the following in the directory containing <code>green_cover.py</code>. Each command prints aggregate JSON and leaves the archive intact.</p>
+<pre><code class="language-sh">python green_cover.py /path/to/PhenoBench.zip --tuning
+python green_cover.py /path/to/PhenoBench.zip
+</code></pre>
+<p>The first command checks the final training-only threshold sweep. The second evaluates the fixed rule on the validation photographs.</p>
 </article><article id="methods"><h1>How Field Scout Pro counts plants</h1>
 <p><strong>What changes when the camera sees a whole row?</strong> A small weed may occupy only a few pixels after resizing. Two neighboring potato plants can look like one connected canopy. Field Scout Pro tests whether a second look at selected scales helps resolve both problems. Each photograph is one observation. The app does not track plants between photographs.</p>
 <h2>From pixels to individual plants</h2>
@@ -405,7 +608,7 @@ python Run.py work/detail/train_detail.py --only qa
 </code></pre>
 <p>For provenance, inspect <code>stage_tiny.py</code>, <code>stage_potato.py</code>, <code>train.py</code>, <code>trained/*.csv</code> and <code>calibrate.cjs</code> under <code>work/detail/</code> in the restored copy. The kit's <code>Reproduction.txt</code> records the release procedure.</p>
 </article><article id="app"><h1>Build the offline browser app</h1>
-<p>This folder contains the Field Scout Pro v1.0 browser interface, preprocessing, model orchestration, mask decoding and export code. <strong>The public source alone cannot run inference.</strong> You need eleven compatible ONNX files, ONNX Runtime Web and component notices. Supply them locally using either option below. No example photos, training data, Python packages or web server are needed.</p>
+<p>This folder contains the Field Scout Pro v1.0 browser interface, preprocessing, model orchestration, mask decoding and export code. <strong>The v1.0 pipeline needs separate assets.</strong> The <a href="analyze.html">compact public analyzer</a> runs independently with its included models. You need eleven compatible ONNX files, ONNX Runtime Web and component notices. Supply them locally using either option below. No example photos, training data, Python packages or web server are needed.</p>
 <h2>Build from the original Detail kit in a browser</h2>
 <p>Open the project's <a href="index.html">HTML page</a> locally in desktop Chrome or Edge. Choose the original <code>Field-Scout-Detail-Models-and-Tests.zip</code> from the v1.0 Training folder. Save the resulting HTML file outside the repository. This route needs no Python installation. The <a href="app/kit.js">browser builder</a> checks the original archive's size and SHA-256 before reading the ZIP directory, then verifies each selected asset. A repacked archive will fail the first check.</p>
 <h2>Build from the original Detail kit with Python</h2>
@@ -745,6 +948,11 @@ python Run.py work/detail/train_detail.py --only qa
 <p>The training imagery comes from <a href="https://github.com/cropandweed/cropandweed-dataset">Steininger et al., CropAndWeed, WACV 2023</a> via <a href="https://huggingface.co/datasets/Voxel51/CropAndWeed">Voxel51</a>. Review the <a href="https://raw.githubusercontent.com/cropandweed/cropandweed-dataset/main/LICENCE">dataset terms</a> for noncommercial use and restrictions on redistribution. The earlier models use <a href="https://www.ultralytics.com/license">Ultralytics YOLO</a> and <a href="https://github.com/facebookresearch/dinov2#license">DINOv2</a>. Browser evaluation uses <a href="https://github.com/microsoft/onnxruntime/blob/main/LICENSE">ONNX Runtime</a>. Obtain these dependencies separately under their respective terms.</p>
 </article><article id="credits"><h1>Sources, image credits and reuse</h1>
 <p>Field Scout Pro is a research project by Konlavach Mengsuwan. This public companion contains application code, the two Detail training pipelines, analysis scripts, anonymized counts, visual examples and documentation. No general license has been assigned to the original project material here. Public access alone does not grant permission to redistribute that material. The specific licenses below continue to apply to third-party material.</p>
+<h2>Browser photo analyzer</h2>
+<p><a href="analyze.html">The analyzer</a> runs on the visitor's device. The two small, independently trained segmenters use no earlier checkpoints, third-party model code, CropAndWeed data or weights from the v1.0 kit. Training used PyTorch. The project implements the WebAssembly inference engine directly. <a href="#browser">Methods, complete training recipe and limitations</a>.</p>
+<p><strong>Sugar beet model.</strong> The training copy of <a href="https://www.phenobench.org/dataset.html">PhenoBench 1.1</a> states CC BY-NC-SA 4.0. We used the RGB images and semantic labels, merged partially visible plants into the corresponding crop or weed class, resized the samples and trained a network from scratch. The resulting beet model, <code>scout/beet.f16</code>, is offered under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> for noncommercial research and evaluation. Attribute Field Scout Pro and the PhenoBench authors, note changes and preserve share-alike terms for adaptations. The <a href="https://www.phenobench.org/dataset.html">current website</a> and <a href="https://github.com/PRBonn/phenobench#frequently-asked-questions">authors' FAQ</a> list CC BY-SA 4.0. Given the difference, this publication relies on the terms provided with the archive. It makes no claim of commercial clearance. The source authors are credited in full below.</p>
+<p><strong>Maize model and example.</strong> Ekin Celikkan, Timo Kunzmann, Yertay Yeskaliyev, Sibylle Itzerott, Nadja Klein and Martin Herold. <a href="https://github.com/GFZ/weedsgalore">WeedsGalore</a>, WACV 2025, <a href="https://doidata.gfz.de/weedsgalore_e_celikkan_2024/README.md">dataset and terms</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We selected the RGB bands, converted the 16-bit pixel values to 8 bits, and merged four weed labels before training a new model. The file <code>scout/maize.f16</code> contains the resulting inference parameters. The <a href="figures/maize.png">maize illustration</a> combines those RGB bands from validation image <code>2023-06-15_0956</code> into one 8-bit PNG. Preserve attribution and identify changes to the credited material.</p>
+<p>The two networks operate independently. The green cover mode uses a fixed color rule. The original kit remains a separate option. None of the underlying research groups endorses these models. The app does not upload the photographs a visitor chooses. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> receives normal web requests for public assets, including IP addresses. The project claims no rights over visitor images.</p>
 <h2>Images included in this repository</h2>
 <p><strong>README banner.</strong> <a href="figures/field-scout-pro.jpg">Field Scout Pro</a> places a cropped PhenoBench plant detection view beside a circular CropAndWeedAndLeaf close-up with 12 predicted leaf masks. These are two different photographs. The banner adds typography, a botanical symbol and a link to the demo. This composition and the photo adaptations follow <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The credits for each photograph follow below.</p>
 <p><strong>Field example.</strong> The photo comes from the PhenoBench v1.1 validation split, <code>05-15_00114_P0030943.png</code>. The app displayed a resized original, plant and leaf boxes, semantic and instance masks, and parent links. We captured those displays as JPEGs. This credit covers <code>figures/field.jpg</code>, <code>plants.jpg</code>, <code>leaves.jpg</code>, <code>sem.jpg</code>, <code>pan.jpg</code>, <code>leaf.jpg</code>, <code>hier.jpg</code>, <code>agn.jpg</code> and the image in <code>workspace.jpg</code>. It also covers the field panels in the poster and interactive page.</p>
@@ -753,12 +961,12 @@ python Run.py work/detail/train_detail.py --only qa
 <p>The overlays are model outputs. Neither dataset provider endorses these results. Reusers of the illustrated photographs must preserve the credits, indicate changes and follow the relevant license terms. The photo credits do not apply to unrelated program code.</p>
 <h2>Field measurements</h2>
 <p>Daniel Steininger, Andreas Trondl, Gerardus Croonen, Julia Simon and Verena Widhalm. <a href="https://github.com/cropandweed/cropandweed-dataset">The CropAndWeed Dataset, A Multi-Modal Learning Approach for Efficient Crop and Weed Manipulation</a>, WACV 2023. AIT's <a href="https://raw.githubusercontent.com/cropandweed/cropandweed-dataset/main/LICENCE">dataset agreement</a> references the Apron Dataset. It restricts commercial uses, including derivative works, and prohibits redistribution of the data and modified data. It permits abstract derivatives that do not allow reconstruction of the source dataset.</p>
-<p>The released comparison uses anonymous photo and session numbers, counts and summary statistics. It omits the original CropAndWeed photographs, boxes, masks, filenames, capture metadata and model predictions with coordinates. The two licensed example photos above come from separate releases. They are outside the paired field comparison.</p>
-<h2>Models and dependencies</h2>
+<p>The released comparison uses anonymous photo and session numbers, counts and summary statistics. It omits the original CropAndWeed photographs, boxes, masks, filenames, capture metadata and model predictions with coordinates. The example photos above come from other releases. They are outside the paired field comparison.</p>
+<h2>Original v1.0 kit and dependencies</h2>
 <ul>
 <li><a href="https://www.ultralytics.com/license">Ultralytics YOLO</a> describes AGPL-3.0 and enterprise licensing for its software and trained models. See the <a href="https://github.com/ultralytics/ultralytics/blob/v8.3.228/LICENSE">license for version 8.3.228</a>, especially sections 10 and 12 on additional restrictions and conflicting obligations.</li>
 <li><a href="https://github.com/facebookresearch/dinov2#license">DINOv2</a> provides the original ViT-S/14 features under Apache-2.0. Trained classifiers also depend on their training data.</li>
 <li><a href="https://github.com/microsoft/onnxruntime/blob/main/LICENSE">ONNX Runtime</a> uses the MIT license. The local builders retain license texts from the supplied kit.</li>
 </ul>
-<p>The public files contain no vendor runtime binaries, checkpoints, ONNX models or all-in-one inference build. Compatibility between the noncommercial conditions on data derivatives and the licensing terms for distributing trained YOLO models has not been established. The kit loader runs locally and expects the user's own authorized copy. Review the applicable terms before redistributing models, publishing a built application, hosting inference or using the system commercially.</p>
+<p>The original kit’s runtime, training checkpoints, ONNX models and all-in-one inference build remain outside the repository. Compatibility between the noncommercial conditions on data derivatives and the licensing terms for distributing trained YOLO models has not been established. The kit loader runs locally and expects the user's own authorized copy. Review the applicable terms before redistributing models, publishing a built application, hosting inference or using the system commercially.</p>
 </article></body></html>

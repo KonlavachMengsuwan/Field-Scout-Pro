@@ -3,6 +3,10 @@
 *.pt
 *.pth
 *.wasm
+!scout/engine.wasm
+*.f16
+!scout/beet.f16
+!scout/maize.f16
 *.engine
 *.safetensors
 *.zip
