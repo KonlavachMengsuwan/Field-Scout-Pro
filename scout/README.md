@@ -1,5 +1,7 @@
 # Analyze your own photo
 
+For individual plants, leaf masks and plant–leaf links, [open the seven-view tool](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html). It uses [independently trained models](../seven/README.md). This page describes the cover analyzer.
+
 [Open the photo analyzer](https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html) in a recent browser. Select **Green cover**, **Sugar beet & weeds** or **Maize & weeds**. Then choose **Open field photo**. Switching crop modes runs a different neural network. Choose the crop you actually planted.
 
 **Which view should I trust?** Compare the mask with the original. Teal shows the selected crop. Orange marks possible weed pixels. Green cover measures all visible green areas together. Shadows, soil color, stress, plant residue and unrepresented crops can change the results. Always check suspected weeds on site before making management decisions.

@@ -52,8 +52,8 @@ def make():
         if 'src="figures/scouting.jpg"' in page:
             cover = base64.b64encode((ROOT / "figures/scouting.jpg").read_bytes()).decode()
             page = page.replace('src="figures/scouting.jpg"', 'src="data:image/jpeg;base64,' + cover + '"')
-        # Keep links to the guide, analyzer and downloadable data usable outside the repository.
-        page = re.sub(r'href="((?:(?:guide|analyze)\.html|data/v11/paired\.csv)(?:[#?][^"]*)?)"',
+        # Keep links to the guide, analyzers and downloadable data usable outside the repository.
+        page = re.sub(r'href="((?:(?:guide|analyze|field)\.html|data/v11/paired\.csv)(?:[#?][^"]*)?)"',
                       lambda m: 'href="' + SITE + m.group(1) + '"', page)
         page = page.replace('href="docs/poster.pdf"', 'href="' + REMOTE + 'docs/poster.pdf"')
         for name in ("app/review-data.js", "app/kit.js", "app/review.js", "v11/data.js", "v11/explore.js"):

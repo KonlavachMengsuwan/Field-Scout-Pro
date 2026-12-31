@@ -4,9 +4,13 @@
 *.pth
 *.wasm
 !scout/engine.wasm
+!seven/engine.wasm
 *.f16
 !scout/beet.f16
 !scout/maize.f16
+!seven/field.f16
+!seven/soy.f16
+!seven/blade.f16
 *.engine
 *.safetensors
 *.zip
@@ -18,6 +22,7 @@ Field-Scout-Pro*.html
 local/
 datasets/
 runs/
+/run/
 weights/
 .env
 .env.*

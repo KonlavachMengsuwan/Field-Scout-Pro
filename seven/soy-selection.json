@@ -1,0 +1,273 @@
+{
+  "kind": "soy",
+  "split": "val",
+  "photos": 80,
+  "best": {
+    "config": {
+      "prob": 0.64,
+      "min": 60,
+      "center": 0.49,
+      "radius": 10,
+      "shift": 0.9,
+      "factor": 0.24
+    },
+    "box_f1": 0.5383734249713631,
+    "mask_f1": 0.5528827796869034,
+    "foreground_miou": 0.7759965107841164,
+    "objective": 0.6224175718141276
+  },
+  "trials": [
+    {
+      "config": {
+        "prob": 0.45,
+        "min": 28,
+        "center": 0.49,
+        "radius": 10,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.5185185185185185,
+      "mask_f1": 0.5400934915498022,
+      "foreground_miou": 0.7705445764683718,
+      "objective": 0.6097188621788975
+    },
+    {
+      "config": {
+        "prob": 0.45,
+        "min": 60,
+        "center": 0.49,
+        "radius": 10,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.5328898743532889,
+      "mask_f1": 0.5550628233555063,
+      "foreground_miou": 0.7705445764683718,
+      "objective": 0.619499091392389
+    },
+    {
+      "config": {
+        "prob": 0.45,
+        "min": 28,
+        "center": 0.37,
+        "radius": 8,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.5171503957783641,
+      "mask_f1": 0.533641160949868,
+      "foreground_miou": 0.7705445764683718,
+      "objective": 0.607112044398868
+    },
+    {
+      "config": {
+        "prob": 0.45,
+        "min": 28,
+        "center": 0.68,
+        "radius": 15,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.3849648905410987,
+      "mask_f1": 0.41966129698471705,
+      "foreground_miou": 0.7705445764683718,
+      "objective": 0.5250569213313959
+    },
+    {
+      "config": {
+        "prob": 0.45,
+        "min": 28,
+        "center": 0.41,
+        "radius": 10,
+        "shift": 1.04,
+        "factor": 0.07
+      },
+      "box_f1": 0.5173370319001387,
+      "mask_f1": 0.542995839112344,
+      "foreground_miou": 0.7705445764683718,
+      "objective": 0.6102924824936181
+    },
+    {
+      "config": {
+        "prob": 0.45,
+        "min": 28,
+        "center": 0.56,
+        "radius": 10,
+        "shift": 1.08,
+        "factor": 0.08
+      },
+      "box_f1": 0.49251497005988026,
+      "mask_f1": 0.5194610778443114,
+      "foreground_miou": 0.7705445764683718,
+      "objective": 0.5941735414575212
+    },
+    {
+      "config": {
+        "prob": 0.55,
+        "min": 28,
+        "center": 0.49,
+        "radius": 10,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.5208103130755064,
+      "mask_f1": 0.5421731123388582,
+      "foreground_miou": 0.7743212381256606,
+      "objective": 0.6124348878466751
+    },
+    {
+      "config": {
+        "prob": 0.55,
+        "min": 60,
+        "center": 0.49,
+        "radius": 10,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.5311795642374155,
+      "mask_f1": 0.5529676934635612,
+      "foreground_miou": 0.7743212381256606,
+      "objective": 0.6194894986088791
+    },
+    {
+      "config": {
+        "prob": 0.55,
+        "min": 28,
+        "center": 0.37,
+        "radius": 8,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.5157147685028726,
+      "mask_f1": 0.5359918891517405,
+      "foreground_miou": 0.7743212381256606,
+      "objective": 0.6086759652600912
+    },
+    {
+      "config": {
+        "prob": 0.55,
+        "min": 28,
+        "center": 0.68,
+        "radius": 15,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.3841283241874209,
+      "mask_f1": 0.42127479949345714,
+      "foreground_miou": 0.7743212381256606,
+      "objective": 0.5265747872688462
+    },
+    {
+      "config": {
+        "prob": 0.55,
+        "min": 28,
+        "center": 0.41,
+        "radius": 10,
+        "shift": 1.04,
+        "factor": 0.07
+      },
+      "box_f1": 0.5204117855875044,
+      "mask_f1": 0.5459708910188144,
+      "foreground_miou": 0.7743212381256606,
+      "objective": 0.6135679715773265
+    },
+    {
+      "config": {
+        "prob": 0.55,
+        "min": 28,
+        "center": 0.56,
+        "radius": 10,
+        "shift": 1.08,
+        "factor": 0.08
+      },
+      "box_f1": 0.49750862399386736,
+      "mask_f1": 0.5205059409735531,
+      "foreground_miou": 0.7743212381256606,
+      "objective": 0.5974452676976937
+    },
+    {
+      "config": {
+        "prob": 0.64,
+        "min": 28,
+        "center": 0.49,
+        "radius": 10,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.5278504672897196,
+      "mask_f1": 0.5420560747663551,
+      "foreground_miou": 0.7759965107841164,
+      "objective": 0.6153010176133971
+    },
+    {
+      "config": {
+        "prob": 0.64,
+        "min": 60,
+        "center": 0.49,
+        "radius": 10,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.5383734249713631,
+      "mask_f1": 0.5528827796869034,
+      "foreground_miou": 0.7759965107841164,
+      "objective": 0.6224175718141276
+    },
+    {
+      "config": {
+        "prob": 0.64,
+        "min": 28,
+        "center": 0.37,
+        "radius": 8,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.518213058419244,
+      "mask_f1": 0.5333333333333333,
+      "foreground_miou": 0.7759965107841164,
+      "objective": 0.6091809675122312
+    },
+    {
+      "config": {
+        "prob": 0.64,
+        "min": 28,
+        "center": 0.68,
+        "radius": 15,
+        "shift": 0.9,
+        "factor": 0.24
+      },
+      "box_f1": 0.39658848614072495,
+      "mask_f1": 0.4230277185501066,
+      "foreground_miou": 0.7759965107841164,
+      "objective": 0.5318709051583159
+    },
+    {
+      "config": {
+        "prob": 0.64,
+        "min": 28,
+        "center": 0.41,
+        "radius": 10,
+        "shift": 1.04,
+        "factor": 0.07
+      },
+      "box_f1": 0.524873828406633,
+      "mask_f1": 0.5443403028118241,
+      "foreground_miou": 0.7759965107841164,
+      "objective": 0.6150702140008578
+    },
+    {
+      "config": {
+        "prob": 0.64,
+        "min": 28,
+        "center": 0.56,
+        "radius": 10,
+        "shift": 1.08,
+        "factor": 0.08
+      },
+      "box_f1": 0.5068013991449669,
+      "mask_f1": 0.5246793626117373,
+      "foreground_miou": 0.7759965107841164,
+      "objective": 0.6024924241802735
+    }
+  ]
+}

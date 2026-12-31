@@ -1,0 +1,22 @@
+{
+  "source": "WeedsGalore test split by Ekin Celikkan, Timo Kunzmann, Yertay Yeskaliyev, Sibylle Itzerott, Nadja Klein and Martin Herold (WACV 2025). https://github.com/GFZ/weedsgalore",
+  "license": "CC BY 4.0",
+  "description": "AI-selected visual landmarks for a qualitative check of leaf-to-plant links. An AI assistant inspected five June 6 field images and the reference plant masks without viewing model predictions. Each [x, y] marks a different apparent leaf on the same plant, measured from the top left of a 600 by 600 RGB image in zero-based pixels. The id is the reference plant instance within that image. Class 1 denotes maize and class 2 combines weeds. Each point and its surrounding 5 by 5 pixels agree with the recorded plant and class. These sparse points favor clear plants. Leaf identities are visual judgments without expert confirmation. The source labels identify plants and their classes. The assistant added the leaf points. This sample cannot establish accuracy. https://creativecommons.org/licenses/by/4.0/",
+  "plants": [
+    {"file": "2023-06-06_0736", "id": 40, "class": 1, "points": [[276, 462], [317, 455], [366, 439]]},
+    {"file": "2023-06-06_0736", "id": 39, "class": 1, "points": [[409, 415], [440, 442], [465, 465]]},
+    {"file": "2023-06-06_0770", "id": 18, "class": 1, "points": [[167, 264], [161, 335], [129, 336]]},
+    {"file": "2023-06-06_0770", "id": 34, "class": 1, "points": [[396, 325], [313, 287], [346, 296]]},
+    {"file": "2023-06-06_0670", "id": 68, "class": 1, "points": [[67, 401], [58, 490], [37, 403]]},
+    {"file": "2023-06-06_0670", "id": 69, "class": 1, "points": [[125, 505], [141, 408], [111, 443]]},
+    {"file": "2023-06-06_0670", "id": 24, "class": 1, "points": [[426, 467], [417, 436], [384, 456]]},
+    {"file": "2023-06-06_0667", "id": 91, "class": 1, "points": [[380, 136], [461, 116], [381, 107]]},
+    {"file": "2023-06-06_0667", "id": 88, "class": 1, "points": [[133, 132], [106, 75], [117, 45]]},
+    {"file": "2023-06-06_0667", "id": 89, "class": 1, "points": [[249, 116], [196, 54], [204, 89]]},
+    {"file": "2023-06-06_0231", "id": 61, "class": 1, "points": [[221, 487], [256, 533]]},
+    {"file": "2023-06-06_0231", "id": 62, "class": 1, "points": [[145, 554], [158, 527], [134, 500]]},
+    {"file": "2023-06-06_0770", "id": 1, "class": 2, "points": [[74, 41], [96, 58], [71, 57]]},
+    {"file": "2023-06-06_0670", "id": 41, "class": 2, "points": [[409, 85], [420, 53], [448, 69], [455, 94], [433, 94]]},
+    {"file": "2023-06-06_0667", "id": 44, "class": 2, "points": [[53, 34], [39, 49], [58, 56], [80, 50]]}
+  ]
+}

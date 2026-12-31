@@ -1,5 +1,7 @@
 # Build the offline browser app
 
+For seven views of maize and weeds without a kit, [open the field tool](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html). Its [models and benchmarks](../seven/README.md) are independent of this offline application.
+
 **Field Scout Pro v1.1** replaces the tiny-weed detector with YOLO11s-seg and adds three review settings. The seven-view app still uses eleven ONNX models. The public source includes the interface, preprocessing, model orchestration, mask decoding and export code. The full model files remain separate under the [project’s distribution terms](../docs/rights.md). The [public photo analyzer](https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html) uses its own compact segmenters and works without a kit.
 
 Already have the v1.1 offline application? Open `Field-Scout-Pro-v1.1.html` directly in desktop Chrome or Edge. It contains the models, runtime and component notices. The instructions below are for rebuilding the page from your own authorized files.

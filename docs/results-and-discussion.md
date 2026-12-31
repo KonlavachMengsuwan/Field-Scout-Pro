@@ -2,6 +2,8 @@
 
 *Field Scout Pro v1.1 · Tiny weed detection, the v1.0 field study and the public browser analyzer*
 
+The [seven-view browser results](../seven/README.md) report plant and leaf performance on different test sets. The original v1.1 tiny weed results below do not describe the new networks.
+
 [v1.1 versus v1.0](#v11-compared-with-v10) · [Earlier field study](#field-detection-and-counts) · [Crop identification](#crop-identification) · [Potato overlap](#overlapping-potatoes) · [Earlier component tests](#earlier-component-tests) · [Browser models](#segmentation-and-cover-in-the-browser) · [Previous studies](#comparison-with-previous-studies) · [Discussion](#discussion) · [Reproduction](#evidence-and-reproduction)
 
 On 224 test photographs, **v1.1 Standard produced 49 fewer unmatched tiny weed detections and found seven fewer labeled tiny weeds** than v1.0 Detail. Precision increased from 40.41% to 43.24%, while recall decreased from 60.42% to 58.80%. Mean absolute error in tiny weed counts fell from 1.804 to 1.554 weeds per photograph. The data support a reduction in counting error. They leave the change in recall uncertain.

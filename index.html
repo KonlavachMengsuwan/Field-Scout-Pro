@@ -11,7 +11,7 @@
 <meta property="og:image:width" content="1800"><meta property="og:image:height" content="600">
 <meta name="twitter:card" content="summary_large_image">
 <title>Field Scout Pro v1.1 · Spotting tiny weeds</title>
-<meta name="description" content="Explore tiny weed predictions from Field Scout Pro v1.1, compare five models on 224 photos or map visible crop and weed cover in your own images.">
+<meta name="description" content="Use seven plant and leaf views on your own maize photos, compare v1.1 tiny weed predictions and map crop cover in your browser.">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;background:#f8f8f0;color:#153e34;font:16px/1.53 "Segoe UI",Arial,sans-serif}
 header,footer{background:#103e33;color:#fbfbef}main,nav,.foot{width:min(1150px,93%);margin:auto}nav,.flex,.switch,.actions{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
@@ -75,7 +75,7 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
  .scout-photo .photo-badge{font-size:12px;padding:5px 10px;left:10px;top:10px}.learn11{font-size:14px}#study td,#study th{padding:7px 2px;font-size:13px}#study h2{font-size:30px}.lead{font-size:16px}}
 </style></head>
 <body><header><nav><div><strong>Field Scout Pro</strong><span>v1.1 &nbsp; / &nbsp; Research</span></div>
-<div class="flex"><a href="#study">Compare models</a><a href="#views">Seven views</a><a href="#load">Full kit</a><a href="analyze.html"><b>Analyze a photo</b></a><a href="guide.html">Guide</a><a href="docs/poster.pdf">Poster ↗</a></div></nav></header>
+<div class="flex"><a href="field.html"><b>Analyze a field ↗</b></a><a href="analyze.html">Cover</a><a href="#study">Compare</a><a href="#views">Gallery</a><a href="#load">Full kit</a><a href="guide.html">Guide</a><a href="docs/poster.pdf">Poster ↗</a></div></nav></header>
 <main>
 <section id="v11" aria-labelledby="mainTitle">
 <div class="words">
@@ -97,6 +97,9 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 <p class="note" id="sampleNote" aria-live="polite">Standard marked one tiny weed. Select Wider search to see which additional location it marked.</p>
 <div class="tool11"><button id="sampleZoom">Inspect a weed ↗</button><button id="sampleReset" disabled>Full photo</button></div>
 <div class="learn11" style="margin-top:16px"><a href="#study">Compare 224 test photos ↓</a><a href="#load">Run v1.1 locally</a></div>
+<div style="margin-top:18px;border-top:1px solid #ccd9cb;padding-top:16px">
+<a class="button primary" href="field.html">Try seven views on your own photo ↗</a>
+<p class="note" style="margin:8px 0 0">Maize, weeds and individual leaves · Separate browser models · No kit needed</p></div>
 </div></div>
 <figure><div class="scout-photo">
 <img id="sampleRGB" src="figures/scouting.jpg" alt="Overhead PhenoBench image with sugar beets growing on both sides of a bare strip of soil" width="1024" height="1024">
@@ -132,8 +135,8 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 <div class="learn11"><a href="guide.html#materials-v11-tiny-weed-study">Materials and Methods</a><a href="guide.html#results-v11-compared-with-v10">Results and Discussion</a><a href="data/v11/paired.csv" download>Anonymous counts ↓</a></div>
 </section>
 <section id="views"><div class="intro"><div class="sup">v1.0 gallery &nbsp; / &nbsp; Saved predictions</div><h2>From a field row to a single leaf</h2>
-<p>Drag the divider to reveal saved predictions, or use your own photo to measure green cover and map sugar beet, maize or possible weeds.</p>
-<div class="start"><a class="button primary" href="analyze.html">Analyze your own photo ↗</a><span>Separate browser models · Photos stay on your device</span></div></div>
+<p>Drag the divider to reveal saved predictions. For your own images, inspect individual plants and leaves in maize or estimate visible cover in other crops.</p>
+<div class="start"><a class="button primary" href="field.html">Inspect plants and leaves ↗</a><a href="analyze.html">Measure cover ↗</a></div></div>
 <noscript>Enable JavaScript for the comparison and local model loader.</noscript>
 <div class="board"><figure><div class="photo">
 <img id="before" src="figures/field.jpg" alt="Sugar beet row from PhenoBench"><img id="after" src="figures/hier.jpg" alt="Predicted leaf links on a beet">
@@ -142,7 +145,7 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 <div class="box"><div class="sup" id="source">01 &nbsp; / &nbsp; Sugar beet row</div><h2 id="viewTitle">Linked leaves</h2>
 <div class="tabs" id="tabs" role="group" aria-label="Saved model outputs"></div>
 <div aria-live="polite"><p id="legend"></p><div class="stats" id="stats"></div><p class="note" id="reference"></p></div>
-<p class="note" id="help">These are saved predictions. <a href="analyze.html">Analyze a photo</a> with the smaller browser models or <a href="#load">load the full kit</a> for all seven views.</p></div></div></section>
+<p class="note" id="help">These are saved predictions. <a href="field.html">Try all seven views on maize and weeds</a> with independent browser models, or <a href="#load">load the original kit</a>.</p></div></div></section>
 <section id="evidence"><div><div class="sup">Earlier study &nbsp; / &nbsp; Multi-Crop vs v1.0 Detail</div><h2>Which weeds did a second scan find?</h2>
 <p>This earlier comparison tested adding the Detail scan to Multi-Crop on the same 224 photos. A tiny weed’s box measures under 30 pixels along its longer side.</p>
 <div class="metrics"><div><small>Tiny weed recall</small><b>46.3 → 60.4%</b><p>61 more labels matched</p></div><div><small>Tiny weed precision</small><b>39.3 → 40.4%</b><p>72 more unmatched boxes</p></div></div>
@@ -153,13 +156,13 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 <p class="muted">Inspect the anonymized records. Seven extra photos extend the potato evaluation.</p>
 <div class="switch"><button id="prev" aria-label="Previous photo">←</button><select id="photo" aria-label="Select a photo"></select><button id="next" aria-label="Next photo">→</button></div>
 <div id="case" aria-live="polite"></div></div></section>
-<section id="load"><div><div class="sup">Optional local kit &nbsp; / &nbsp; v1.0 and v1.1</div><h2>Run all seven field views</h2>
+<section id="load"><div><div class="sup">Optional local kit &nbsp; / &nbsp; v1.0 and v1.1</div><h2>Run the original models locally</h2>
 <p>In desktop Chrome or Edge, select <code>Field-Scout-Detail-Models-and-Tests.zip</code> from your v1.0 Training folder. To run <b>v1.1</b>, choose <b>Add v1.1 detector</b> and select <code>Training/trained/B.onnx</code> from your v1.1 folder.</p>
 <p>The browser checks both files on this device. Choose <b>Open Field Scout Pro</b>, then <b>Open photos</b>. Keep Detail scan on to switch between the three tiny weed settings.</p></div>
 <div><div class="actions"><input id="kit" type="file" accept=".zip" hidden><button class="primary" id="pick">Choose v1.0 kit</button>
 <input id="detector11" type="file" accept=".onnx" hidden><button id="pick11" hidden>Add v1.1 detector</button>
 <a class="button primary" href="#" id="open" target="_blank" rel="noopener" hidden>Open Field Scout Pro ↗</a>
-<a class="button" id="save" download="Field-Scout-Pro-local.html" hidden>Save offline app</a></div><p id="status" role="status" class="note"><a href="analyze.html">Map visible cover</a> without a kit. The full detector needs separately supplied model files. <a href="guide.html#app">Build from source</a>.</p></div></section></main>
+<a class="button" id="save" download="Field-Scout-Pro-local.html" hidden>Save offline app</a></div><p id="status" role="status" class="note"><a href="field.html">Analyze maize and weeds</a> or <a href="analyze.html">map visible cover</a> without a kit. The v1.1 detector needs separately supplied files. <a href="guide.html#app">Build from source</a>.</p></div></section></main>
 <footer><div class="foot"><p><b>Field Scout Pro</b> &nbsp; · &nbsp; Konlavach Mengsuwan &nbsp; / &nbsp; <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro">GitHub</a> &nbsp; / &nbsp; <a href="guide.html#credits">Image credits and terms</a></p>
 <p>Illustrations from <a href="https://www.phenobench.org/dataset.html">PhenoBench</a> (Weyler et al., 2023, 06-05_00026_P0037822 and 05-15_00114_P0030943) and <a href="https://doi.org/10.5281/zenodo.20116408">CropAndWeedAndLeaf</a> (Martinko et al., © AIT 2026, vwg-0055-0023-007). Web images, reference boxes and predicted overlays under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Field comparison from <a href="https://github.com/cropandweed/cropandweed-dataset">CropAndWeed</a> (Steininger et al., 2023).</p></div></footer>
 <script src="v11/data.js?v=11"></script><script src="v11/explore.js?v=11"></script>

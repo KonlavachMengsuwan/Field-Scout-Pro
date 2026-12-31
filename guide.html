@@ -76,7 +76,9 @@ ul,ol{padding-inline-start:1.45em}
 </style></head><body>
 <nav id="contents" aria-label="Project guide"><a href="#overview">Overview</a>
 <a href="index.html#study">Compare v1.1 and v1.0</a>
-<a href="analyze.html">Analyze a photo</a>
+<a href="field.html">Try seven views</a>
+<a href="#seven">Field model study</a>
+<a href="analyze.html">Measure cover</a>
 <a href="index.html">Interactive examples</a>
 <a href="docs/poster.pdf">Poster</a>
 <a href="#methods">Counting methods</a>
@@ -88,8 +90,15 @@ ul,ol{padding-inline-start:1.45em}
 <a href="#analysis">Analysis</a>
 <a href="#credits">Image credits</a></nav>
 <main><article id="overview"><h1 id="overview-title"><a href="index.html"><img src="figures/field-scout-pro.jpg" alt="Field Scout Pro — Try the live demo. Sugar beet detection and a separate weed close-up with 12 predicted leaf masks."></a></h1>
-<p><strong><a href="index.html">Try the v1.1 demo ↗</a></strong> &nbsp; · &nbsp; <a href="analyze.html">Analyze your photo</a> &nbsp; · &nbsp; <a href="#overview">Guide</a> &nbsp; · &nbsp; <a href="docs/poster.pdf">Research poster (PDF)</a> &nbsp; · &nbsp; <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip">Download ZIP</a></p>
+<p><strong><a href="field.html">Run seven views on your own photo ↗</a></strong> · <a href="index.html">v1.1 study</a> · <a href="analyze.html">Measure cover</a> &nbsp; · &nbsp; <a href="#overview">Guide</a> &nbsp; · &nbsp; <a href="docs/poster.pdf">Research poster (PDF)</a> &nbsp; · &nbsp; <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip">Download ZIP</a></p>
+<h2 id="overview-seven-live-views-of-your-field">Seven live views of your field</h2>
+<p><strong>Which leaves belong to which plant?</strong> <a href="field.html">Open the field tool</a> and choose <strong>Open field photo</strong>. Use a straight-down view of young maize and weeds, or try the included field examples. Inspect the plant boxes and masks, then select a plant to check its leaves. Save an overlay, an ID map, measurements as CSV or the full hierarchy as JSON.</p>
+<p>The seven views cover plant and leaf detection, semantic segmentation, plant panoptic segmentation, leaf instance segmentation and two ways to link leaves to plants, with and without class labels. <strong>Soybean and cotton</strong> have a separate mode for leaf boxes and leaf masks only.</p>
+<p>Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. We trained two networks from scratch on WeedsGalore and SoyCotton v3 and adapted our own leaf network to maize and weeds. Both source datasets and the three new weight files use <a href="#seven-sources">CC BY 4.0</a>.</p>
+<p>On 26 held-out field images, maize and weed pixel IoU reached <strong>66.4% and 71.1%</strong>. Individual plant mask F1 was <strong>49.7%</strong> at IoU 0.50. <strong>Leaf links are experimental.</strong> Just 29 of 47 selected leaf points were assigned to the correct plant. Check the outlines before relying on counts.</p>
+<p><a href="#seven">Study design, training and results</a> · <a href="#seven-sources">Sources, credits and reuse</a> · <a href="#seven-engine">Browser engine</a></p>
 <h2 id="overview-field-scout-pro-v11">Field Scout Pro v1.1</h2>
+<p>The original v1.1 detector and its tiny weed study are separate from the seven-view browser models. The following comparison applies only to the original detector.</p>
 <p><strong>Can we reduce false alarms without missing more tiny weeds?</strong> We tested five alternatives on field photographs. The selected detector produced <strong>49 fewer false alarms</strong> for tiny weeds than v1.0, but found <strong>seven fewer labeled tiny weeds</strong>. The average absolute error in the count fell by a quarter of a weed per photo.</p>
 <p>Field Scout Pro detects crops and weeds, counts plants and segments individual leaves. In v1.1 you can change how many possible weeds to inspect while keeping the same model. A tiny weed has a box measuring <strong>less than 30 pixels on its longer side</strong> at the analyzed resolution.</p>
 <div class="table-view" tabindex="0" role="region" aria-label="What would you like to try?, Where to start"><table style="--table-width: 300px;">
@@ -112,7 +121,11 @@ ul,ol{padding-inline-start:1.45em}
 <td><a href="analyze.html">Open the public analyzer</a>. It uses the two compact segmenters or a green pixel rule, without a separate kit.</td>
 </tr>
 <tr>
-<td>Count individual plants in your own photo</td>
+<td>Inspect maize and weed plants in your own photo</td>
+<td><a href="field.html">Run seven views</a> with the independent browser models.</td>
+</tr>
+<tr>
+<td>Use the original detector and tiny weed settings</td>
 <td><a href="index.html#load">Load the full kit</a>. The v1.0 ZIP runs Detail. Add the v1.1 detector to use the three new settings.</td>
 </tr>
 </tbody></table></div>
@@ -166,13 +179,13 @@ ul,ol{padding-inline-start:1.45em}
 <p>Start with <strong>Standard</strong> for routine review. Choose <strong>Fewer alerts</strong> to reduce the number of boxes you need to inspect. Choose <strong>Wider search</strong> when a missed plant matters more. Even with Fewer alerts, over half of tiny predictions lacked a match. Check each suggestion against the photo.</p>
 <p><img src="figures/v11-comparison.svg" alt="Paired changes from v1.0 to v1.1 with 95% intervals. Tiny weed precision increased and count error fell. The intervals for recall and F1 include zero."></p>
 <p><em>Tiny weed outcomes on the 224 CropAndWeed test photographs. Count MAE is the mean absolute difference between predicted and labeled counts per photo. Boxes were matched before applying the size cutoff. Recall uses label size and precision uses prediction size. The intervals reflect 5,000 paired resamples of recording sessions.</em> <a href="analysis/v11_figure.py">Recreate the figure</a> · <a href="#results-v11-compared-with-v10">Compare all five candidates</a></p>
-<h2 id="overview-bring-your-own-field-photo">Bring your own field photo</h2>
+<h2 id="overview-measure-visible-cover-in-a-field-photo">Measure visible cover in a field photo</h2>
 <ol>
 <li><strong><a href="analyze.html">Open the analyzer</a></strong> and select a mode. Choose <strong>Green cover</strong> for any crop, <strong>Sugar beet &amp; weeds</strong> for beet rows, or <strong>Maize &amp; weeds</strong> for close overhead maize images.</li>
 <li>Select <strong>Open field photo</strong> or drop a photo onto the example. Your photo stays on your device. Each crop model loads automatically in your browser, with no separate kit or account.</li>
 <li>Switch between the original and the predicted mask. Check the visible cover estimates and save an overlay, a color mask or a CSV.</li>
 </ol>
-<p>The two compact networks were trained from scratch. On 771 PhenoBench validation photos, pixel overlap (IoU) was <strong>94.4% for sugar beet</strong> and <strong>64.8% for weeds</strong>. On 26 WeedsGalore test images it was <strong>58.3% for maize</strong> and <strong>65.6% for weeds</strong>. These measurements concern pixel classes, not plant counts. The maize test comes from one drone survey field. Phone camera performance is unknown. The beet model is for noncommercial evaluation. <a href="#browser">Training, measurements and terms</a>.</p>
+<p>The two compact networks were trained from scratch. On 771 PhenoBench validation photos, pixel overlap (IoU) was <strong>94.4% for sugar beet</strong> and <strong>64.8% for weeds</strong>. On 26 WeedsGalore test images it was <strong>58.3% for maize</strong> and <strong>65.6% for weeds</strong>. These measurements describe pixel classes in the cover analyzer. The maize test comes from one drone survey field. Phone camera performance is unknown. The beet model is for noncommercial evaluation. <a href="#browser">Training, measurements and terms</a>.</p>
 <h2 id="overview-explore-the-seven-field-views">Explore the seven field views</h2>
 <p>The full application combines whole-photo detection, closer scans of small plants and a review of overlapping crops. The gallery below preserves the v1.0 examples. The <a href="index.html#v11">v1.1 comparison</a> uses a second sugar beet photo so you can switch between actual outputs on the same image.</p>
 <p><img src="figures/workspace.jpg" alt="The Field Scout Pro interface with seven selectable views, a sugar beet's individual leaves highlighted in the center and plant counts on the right"></p>
@@ -180,9 +193,9 @@ ul,ol{padding-inline-start:1.45em}
 <ol>
 <li><strong><a href="index.html#views">Open the gallery</a></strong> and drag the divider across the sugar beet row. Switch between plant detection, leaf masks and the other field views. Select <strong>Weed close-up</strong> for an individual plant.</li>
 <li><strong><a href="index.html#evidence">Check the counts</a></strong> and compare photos <strong>088</strong> and <strong>197</strong>. Look at how many potato suggestions matched the labels. A closer count can still include incorrect detections.</li>
-<li><strong><a href="index.html#load">Run all seven views on your own photos</a></strong> in desktop Chrome or Edge. Click <strong>Choose v1.0 kit</strong> and select <code>Training/Field-Scout-Detail-Models-and-Tests.zip</code> from v1.0. Choose <strong>Add v1.1 detector</strong> and select <code>Training/trained/B.onnx</code> from v1.1. Open Field Scout Pro and select <strong>Open photos</strong>. Keep <strong>Detail scan</strong> enabled to switch tiny weed settings.</li>
+<li><strong><a href="index.html#load">Run the original kit on your own photos</a></strong> in desktop Chrome or Edge. Click <strong>Choose v1.0 kit</strong> and select <code>Training/Field-Scout-Detail-Models-and-Tests.zip</code> from v1.0. Choose <strong>Add v1.1 detector</strong> and select <code>Training/trained/B.onnx</code> from v1.1. Open Field Scout Pro and select <strong>Open photos</strong>. Keep <strong>Detail scan</strong> enabled to switch tiny weed settings.</li>
 </ol>
-<p>For offline examples and documentation, extract the <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip">project ZIP</a> and open <code>index.html</code> or <code>guide.html</code>. The download includes the compact segmenters, interactive examples, anonymized counts, application source, training scripts and analysis code. The full inference kit, v1.1 detector weights and training datasets are separate. <a href="#app">Local build and tensor specifications</a> · <a href="#credits">Distribution and image credits</a></p>
+<p>For offline examples and documentation, extract the <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip">project ZIP</a> and open <code>index.html</code> or <code>guide.html</code>. To run the new field tool locally, serve the extracted project with <code>python -m http.server 8000 --bind 127.0.0.1</code> and open <code>http://127.0.0.1:8000/field.html</code>. The download includes the compact networks, interactive examples, anonymized counts, application source, training scripts and analysis code. The full inference kit, v1.1 detector weights and training datasets are separate. <a href="#app">Local build and tensor specifications</a> · <a href="#credits">Distribution and image credits</a></p>
 <h2 id="overview-what-can-i-do-with-the-full-kit">What can I do with the full kit?</h2>
 <div class="table-view" tabindex="0" role="region" aria-label="Field question, Suggested workflow, What to check"><table style="--table-width: 384px;">
 <thead>
@@ -295,11 +308,11 @@ ul,ol{padding-inline-start:1.45em}
 <h2 id="overview-materials-and-methods">Materials and Methods</h2>
 <p>We retained ten of the eleven v1.0 models and varied the tiny weed component. We compared a retrained small detector, a larger YOLO11s-seg detector, a finer prediction grid, additional training on false detections and a patch classifier. We also recalibrated v1.0 to measure the effect of changing decision rules alone.</p>
 <p>We selected <strong>candidate B</strong> on 204 validation photographs from 53 sessions. The selection rule prioritized settings meeting the accuracy and false alarm criteria, then ranked them by F<sub>1.25</sub>, which gives more weight to recall than precision. We froze the settings before comparing all candidates on 224 test photographs from 58 sessions. The same test panel had been used during earlier development. Performance on new farms remains uncertain.</p>
-<p>We evaluated the public photo analyzer separately. Two compact networks estimated crop and weed cover using PhenoBench and WeedsGalore. We compared predicted and labeled pixels and measured the absolute error in visible cover per photograph.</p>
+<p>We evaluated the cover analyzer separately. Two compact networks estimated crop and weed cover using PhenoBench and WeedsGalore. We compared predicted and labeled pixels and measured the absolute error in visible cover per photograph.</p>
 <p><strong><a href="#materials">Read the full Materials and Methods</a></strong> · <a href="#specifications">Model training and decision rules</a> · <a href="#materials">Read in the browser</a></p>
 <h3 id="overview-field-analysis-workflow">Field analysis workflow</h3>
 <svg id="fieldFlow" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 993.5px;" viewBox="0 0 993.5 775" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#fieldFlow{font-family:Segoe UI,Arial;font-size:18px;fill:#103e33;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#fieldFlow .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#fieldFlow .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#fieldFlow .error-icon{fill:hsl(272.7272727273, 29.7297297297%, 97.7450980392%);}#fieldFlow .error-text{fill:rgb(5.5945945946, 7.4594594595, 4.0405405406);stroke:rgb(5.5945945946, 7.4594594595, 4.0405405406);}#fieldFlow .edge-thickness-normal{stroke-width:1px;}#fieldFlow .edge-thickness-thick{stroke-width:3.5px;}#fieldFlow .edge-pattern-solid{stroke-dasharray:0;}#fieldFlow .edge-thickness-invisible{stroke-width:0;fill:none;}#fieldFlow .edge-pattern-dashed{stroke-dasharray:3;}#fieldFlow .edge-pattern-dotted{stroke-dasharray:2;}#fieldFlow .marker{fill:#416d60;stroke:#416d60;}#fieldFlow .marker.cross{stroke:#416d60;}#fieldFlow svg{font-family:Segoe UI,Arial;font-size:18px;}#fieldFlow p{margin:0;}#fieldFlow .label{font-family:Segoe UI,Arial;color:#103e33;}#fieldFlow .cluster-label text{fill:rgb(5.5945945946, 7.4594594595, 4.0405405406);}#fieldFlow .cluster-label span{color:rgb(5.5945945946, 7.4594594595, 4.0405405406);}#fieldFlow .cluster-label span p{background-color:transparent;}#fieldFlow .label text,#fieldFlow span{fill:#103e33;color:#103e33;}#fieldFlow .node rect,#fieldFlow .node circle,#fieldFlow .node ellipse,#fieldFlow .node polygon,#fieldFlow .node path{fill:#ecf2e7;stroke:#407562;stroke-width:1px;}#fieldFlow .rough-node .label text,#fieldFlow .node .label text,#fieldFlow .image-shape .label,#fieldFlow .icon-shape .label{text-anchor:middle;}#fieldFlow .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#fieldFlow .rough-node .label,#fieldFlow .node .label,#fieldFlow .image-shape .label,#fieldFlow .icon-shape .label{text-align:center;}#fieldFlow .node.clickable{cursor:pointer;}#fieldFlow .root .anchor path{fill:#416d60!important;stroke-width:0;stroke:#416d60;}#fieldFlow .arrowheadPath{fill:#0b0b0b;}#fieldFlow .edgePath .path{stroke:#416d60;stroke-width:2.0px;}#fieldFlow .flowchart-link{stroke:#416d60;fill:none;}#fieldFlow .edgeLabel{background-color:hsl(-27.2727272727, 29.7297297297%, 92.7450980392%);text-align:center;}#fieldFlow .edgeLabel p{background-color:hsl(-27.2727272727, 29.7297297297%, 92.7450980392%);}#fieldFlow .edgeLabel rect{opacity:0.5;background-color:hsl(-27.2727272727, 29.7297297297%, 92.7450980392%);fill:hsl(-27.2727272727, 29.7297297297%, 92.7450980392%);}#fieldFlow .labelBkg{background-color:rgba(242, 231, 236, 0.5);}#fieldFlow .cluster rect{fill:hsl(272.7272727273, 29.7297297297%, 97.7450980392%);stroke:hsl(272.7272727273, 0%, 87.7450980392%);stroke-width:1px;}#fieldFlow .cluster text{fill:rgb(5.5945945946, 7.4594594595, 4.0405405406);}#fieldFlow .cluster span{color:rgb(5.5945945946, 7.4594594595, 4.0405405406);}#fieldFlow div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Segoe UI,Arial;font-size:12px;background:hsl(272.7272727273, 29.7297297297%, 97.7450980392%);border:1px solid hsl(272.7272727273, 0%, 87.7450980392%);border-radius:2px;pointer-events:none;z-index:100;}#fieldFlow .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#103e33;}#fieldFlow rect.text{fill:none;stroke-width:0;}#fieldFlow .icon-shape,#fieldFlow .image-shape{background-color:hsl(-27.2727272727, 29.7297297297%, 92.7450980392%);text-align:center;}#fieldFlow .icon-shape p,#fieldFlow .image-shape p{background-color:hsl(-27.2727272727, 29.7297297297%, 92.7450980392%);padding:2px;}#fieldFlow .icon-shape rect,#fieldFlow .image-shape rect{opacity:0.5;background-color:hsl(-27.2727272727, 29.7297297297%, 92.7450980392%);fill:hsl(-27.2727272727, 29.7297297297%, 92.7450980392%);}#fieldFlow .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#fieldFlow .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#fieldFlow :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#fieldFlow .special rect{fill:#e3efd3!important;stroke:#307356!important;color:#153e34!important;}#fieldFlow .special polygon{fill:#e3efd3!important;stroke:#307356!important;color:#153e34!important;}#fieldFlow .special ellipse{fill:#e3efd3!important;stroke:#307356!important;color:#153e34!important;}#fieldFlow .special circle{fill:#e3efd3!important;stroke:#307356!important;color:#153e34!important;}#fieldFlow .special path{fill:#e3efd3!important;stroke:#307356!important;color:#153e34!important;}#fieldFlow .special tspan{fill:#153e34!important;}</style><g><marker id="fieldFlow_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="fieldFlow_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="fieldFlow_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="fieldFlow_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="fieldFlow_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="fieldFlow_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edgePaths"><path d="M398.148,48.868L354.79,54.307C311.432,59.745,224.716,70.623,181.358,85.811C138,101,138,120.5,138,140C138,159.5,138,179,138,190.833C138,202.667,138,206.833,138,208.917L138,211" id="L_A_B_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_A_B_0" data-points="W3sieCI6Mzk4LjE0ODQzNzUsInkiOjQ4Ljg2ODE0MDI0MzkwMjQ0fSx7IngiOjEzOCwieSI6ODEuNX0seyJ4IjoxMzgsInkiOjE0MH0seyJ4IjoxMzgsInkiOjE5OC41fSx7IngiOjEzOCwieSI6MjE1fV0=" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M448.775,65L444.146,67.75C439.517,70.5,430.258,76,425.629,80.833C421,85.667,421,89.833,421,91.917L421,94" id="L_A_C_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_A_C_0" data-points="W3sieCI6NDQ4Ljc3NSwieSI6NjV9LHsieCI6NDIxLCJ5Ijo4MS41fSx7IngiOjQyMSwieSI6OTh9XQ==" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M595.352,57.909L613.46,61.841C631.568,65.773,667.784,73.636,685.892,87.318C704,101,704,120.5,704,140C704,159.5,704,179,704,190.833C704,202.667,704,206.833,704,208.917L704,211" id="L_A_D_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_A_D_0" data-points="W3sieCI6NTk1LjM1MTU2MjUsInkiOjU3LjkwOTI2NTY4MTU0NDAzfSx7IngiOjcwNCwieSI6ODEuNX0seyJ4Ijo3MDQsInkiOjE0MH0seyJ4Ijo3MDQsInkiOjE5OC41fSx7IngiOjcwNCwieSI6MjE1fV0=" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M138,299L138,301.75C138,304.5,138,310,162.847,317.886C187.694,325.772,237.389,336.045,262.236,341.181L287.083,346.317" id="L_B_E_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_B_E_0" data-points="W3sieCI6MTM4LCJ5IjoyOTl9LHsieCI6MTM4LCJ5IjozMTUuNX0seyJ4IjoyOTEsInkiOjM0Ny4xMjcyMDg0ODA1NjU0fV0=" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M421,182L421,184.75C421,187.5,421,193,421,197.833C421,202.667,421,206.833,421,208.917L421,211" id="L_C_L_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_C_L_0" data-points="W3sieCI6NDIxLCJ5IjoxODJ9LHsieCI6NDIxLCJ5IjoxOTguNX0seyJ4Ijo0MjEsInkiOjIxNX1d" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M421,299L421,301.75C421,304.5,421,310,421,314.833C421,319.667,421,323.833,421,325.917L421,328" id="L_L_E_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_L_E_0" data-points="W3sieCI6NDIxLCJ5IjoyOTl9LHsieCI6NDIxLCJ5IjozMTUuNX0seyJ4Ijo0MjEsInkiOjMzMn1d" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M704,299L704,301.75C704,304.5,704,310,679.153,317.886C654.306,325.772,604.611,336.045,579.764,341.181L554.917,346.317" id="L_D_E_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_D_E_0" data-points="W3sieCI6NzA0LCJ5IjoyOTl9LHsieCI6NzA0LCJ5IjozMTUuNX0seyJ4Ijo1NTEsInkiOjM0Ny4xMjcyMDg0ODA1NjU0fV0=" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M291,410.695L278.125,414.329C265.25,417.963,239.5,425.232,226.625,430.949C213.75,436.667,213.75,440.833,213.75,442.917L213.75,445" id="L_E_F_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_E_F_0" data-points="W3sieCI6MjkxLCJ5Ijo0MTAuNjk0ODEzMDI3NzQ0MjZ9LHsieCI6MjEzLjc1LCJ5Ijo0MzIuNX0seyJ4IjoyMTMuNzUsInkiOjQ0OX1d" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M529.769,416L536.891,418.75C544.013,421.5,558.256,427,565.378,431.833C572.5,436.667,572.5,440.833,572.5,442.917L572.5,445" id="L_E_G_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_E_G_0" data-points="W3sieCI6NTI5Ljc2OTIzMDc2OTIzMDcsInkiOjQxNn0seyJ4Ijo1NzIuNSwieSI6NDMyLjV9LHsieCI6NTcyLjUsInkiOjQ0OX1d" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M213.75,533L213.75,535.75C213.75,538.5,213.75,544,225.983,550.203C238.217,556.406,262.684,563.312,274.917,566.765L287.15,570.219" id="L_F_H_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_F_H_0" data-points="W3sieCI6MjEzLjc1LCJ5Ijo1MzN9LHsieCI6MjEzLjc1LCJ5Ijo1NDkuNX0seyJ4IjoyOTEsInkiOjU3MS4zMDUxODY5NzIyNTU3fV0=" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M572.5,533L572.5,535.75C572.5,538.5,572.5,544,566,549.26C559.5,554.52,546.5,559.539,540.001,562.049L533.501,564.559" id="L_G_H_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_G_H_0" data-points="W3sieCI6NTcyLjUsInkiOjUzM30seyJ4Ijo1NzIuNSwieSI6NTQ5LjV9LHsieCI6NTI5Ljc2OTIzMDc2OTIzMDcsInkiOjU2Nn1d" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M595.352,48.868L638.71,54.307C682.068,59.745,768.784,70.623,812.142,85.811C855.5,101,855.5,120.5,855.5,140C855.5,159.5,855.5,179,855.5,198.5C855.5,218,855.5,237.5,855.5,257C855.5,276.5,855.5,296,855.5,315.5C855.5,335,855.5,354.5,855.5,374C855.5,393.5,855.5,413,855.5,424.833C855.5,436.667,855.5,440.833,855.5,442.917L855.5,445" id="L_A_I_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_A_I_0" data-points="W3sieCI6NTk1LjM1MTU2MjUsInkiOjQ4Ljg2ODE0MDI0MzkwMjQ0fSx7IngiOjg1NS41LCJ5Ijo4MS41fSx7IngiOjg1NS41LCJ5IjoxNDB9LHsieCI6ODU1LjUsInkiOjE5OC41fSx7IngiOjg1NS41LCJ5IjoyNTd9LHsieCI6ODU1LjUsInkiOjMxNS41fSx7IngiOjg1NS41LCJ5IjozNzR9LHsieCI6ODU1LjUsInkiOjQzMi41fSx7IngiOjg1NS41LCJ5Ijo0NDl9XQ==" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M855.5,533L855.5,535.75C855.5,538.5,855.5,544,855.5,548.833C855.5,553.667,855.5,557.833,855.5,559.917L855.5,562" id="L_I_J_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_I_J_0" data-points="W3sieCI6ODU1LjUsInkiOjUzM30seyJ4Ijo4NTUuNSwieSI6NTQ5LjV9LHsieCI6ODU1LjUsInkiOjU2Nn1d" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M421,650L421,652.75C421,655.5,421,661,434.898,667.492C448.796,673.985,476.592,681.469,490.49,685.212L504.388,688.954" id="L_H_K_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_H_K_0" data-points="W3sieCI6NDIxLCJ5Ijo2NTB9LHsieCI6NDIxLCJ5Ijo2NjYuNX0seyJ4Ijo1MDguMjUsInkiOjY4OS45OTQyNDYyNjAwNjkxfV0=" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path><path d="M855.5,650L855.5,652.75C855.5,655.5,855.5,661,841.602,667.492C827.704,673.985,799.908,681.469,786.01,685.212L772.112,688.954" id="L_J_K_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_J_K_0" data-points="W3sieCI6ODU1LjUsInkiOjY1MH0seyJ4Ijo4NTUuNSwieSI6NjY2LjV9LHsieCI6NzY4LjI1LCJ5Ijo2ODkuOTk0MjQ2MjYwMDY5MX1d" marker-end="url(#fieldFlow_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g><rect class="background" style="stroke: none"></rect></g><g class="edgeLabel"><g class="label" data-id="L_A_B_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_A_C_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_A_D_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_B_E_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_C_L_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_L_E_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_D_E_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_E_F_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_E_G_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_F_H_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_G_H_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_A_I_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_I_J_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_H_K_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g><g class="edgeLabel"><g class="label" data-id="L_J_K_0" transform="translate(0, 0)"><text y="-10.1"><tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"></tspan></text></g></g></g><g class="nodes"><g class="node default" id="flowchart-A-0" transform="translate(496.75, 36.5)"><rect class="basic label-container" style="" x="-98.6015625" y="-28.5" width="197.203125" height="57"></rect><g class="label" style="" transform="translate(-68.6015625, -13.5)"><rect></rect><foreignObject width="137.203125" height="27"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel"><p>Field photograph</p></span></div></foreignObject></g></g><g class="node default" id="flowchart-B-1" transform="translate(138, 257)"><rect class="basic label-container" style="" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Whole-scene crop and weed detection</p></span></div></foreignObject></g></g><g class="node default special" id="flowchart-C-3" transform="translate(421, 140)"><rect class="basic label-container" style="fill:#e3efd3 !important;stroke:#307356 !important" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="color:#153e34 !important" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div style="color: rgb(21, 62, 52) !important; display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;" xmlns="http://www.w3.org/1999/xhtml"><span style="color:#153e34 !important" class="nodeLabel"><p>YOLO11s-seg windows for tiny weeds</p></span></div></foreignObject></g></g><g class="node default special" id="flowchart-D-5" transform="translate(704, 257)"><rect class="basic label-container" style="fill:#e3efd3 !important;stroke:#307356 !important" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="color:#153e34 !important" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div style="color: rgb(21, 62, 52) !important; display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;" xmlns="http://www.w3.org/1999/xhtml"><span style="color:#153e34 !important" class="nodeLabel"><p>Potato and neighboring crop checks</p></span></div></foreignObject></g></g><g class="node default" id="flowchart-E-7" transform="translate(421, 374)"><rect class="basic label-container" style="" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Merge candidate boxes and masks</p></span></div></foreignObject></g></g><g class="node default" id="flowchart-L-9" transform="translate(421, 257)"><rect class="basic label-container" style="" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Fewer alerts, Standard or Wider search</p></span></div></foreignObject></g></g><g class="node default" id="flowchart-F-15" transform="translate(213.75, 491)"><rect class="basic label-container" style="" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Check identities with DINOv2 features</p></span></div></foreignObject></g></g><g class="node default" id="flowchart-G-17" transform="translate(572.5, 491)"><rect class="basic label-container" style="" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Resolve shared pixels and link beet leaves</p></span></div></foreignObject></g></g><g class="node default" id="flowchart-H-19" transform="translate(421, 608)"><rect class="basic label-container" style="" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Seven field views and per-photo counts</p></span></div></foreignObject></g></g><g class="node default" id="flowchart-I-23" transform="translate(855.5, 491)"><rect class="basic label-container" style="" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Select one weed or open a close-up</p></span></div></foreignObject></g></g><g class="node default special" id="flowchart-J-25" transform="translate(855.5, 608)"><rect class="basic label-container" style="fill:#e3efd3 !important;stroke:#307356 !important" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="color:#153e34 !important" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div style="color: rgb(21, 62, 52) !important; display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;" xmlns="http://www.w3.org/1999/xhtml"><span style="color:#153e34 !important" class="nodeLabel"><p>Rank 12 species and segment weed leaves</p></span></div></foreignObject></g></g><g class="node default" id="flowchart-K-27" transform="translate(638.25, 725)"><rect class="basic label-container" style="" x="-130" y="-42" width="260" height="84"></rect><g class="label" style="" transform="translate(-100, -27)"><rect></rect><foreignObject width="200" height="54"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Human review and CSV or PNG export</p></span></div></foreignObject></g></g></g></g></g></svg>
-<p>The browser coordinates <strong>11 ONNX models</strong>. Eight YOLO11n-seg models and one YOLO11s-seg model cover plant and leaf tasks at different scales. A refinement model and a multi-output identity model complete the pipeline. The same predictions support several views. Identity scores also help reject conflicting proposals during processing. See the <a href="#specifications-d-inference-and-instance-assembly">inference rules</a> and <a href="#app">model inventory</a>.</p>
+<p>The original offline kit coordinates <strong>11 ONNX models</strong>. Eight YOLO11n-seg models and one YOLO11s-seg model cover plant and leaf tasks at different scales. A refinement model and a multi-output identity model complete the pipeline. The same predictions support several views. Identity scores also help reject conflicting proposals during processing. See the <a href="#specifications-d-inference-and-instance-assembly">inference rules</a> and <a href="#app">model inventory</a>.</p>
 <h2 id="overview-results-on-held-out-field-photographs">Results on held-out field photographs</h2>
 <p><a href="#results">Full results, figures and study comparisons</a> · <a href="#results-field-detection-and-counts">Paired uncertainty estimates</a></p>
 <p>The main comparison covers <strong>224 CropAndWeed photos from 58 recording sessions</strong>, with <strong>2,128 labeled weeds</strong> and <strong>1,013 labeled crops</strong>. We matched predicted boxes to reference boxes once within each plant group at intersection over union (IoU) ≥ 0.50. Recall measures the fraction of labels found. Precision measures the fraction of predictions that matched.</p>
@@ -391,7 +404,7 @@ ul,ol{padding-inline-start:1.45em}
 <h2 id="overview-discussion">Discussion</h2>
 <p>The v1.1 detector found 17 tiny weeds missed by v1.0 and lost 24 earlier matches. Precision improved by 2.82 percentage points (95% interval +0.34 to +5.07), while the interval for the recall change included both a loss and a gain (−4.26 to +1.66 points). Standard reduced both the number of unmatched boxes and the average count error.</p>
 <p>In the earlier comparison with Multi-Crop, the Detail scan helped most with weeds below 30 pixels. It found 61 more labeled weeds in that size group and produced 72 more unmatched tiny predictions. Across all weed sizes, the absolute count error fell on 32 photographs, rose on 60 and stayed the same on 132. A scout looking for missed weeds may benefit from the extra locations. A stand count still requires checking individual plants.</p>
-<p>The browser models illustrate a related distinction between finding plants and measuring cover. On 771 sugar beet validation images, the compact network estimated total weed cover more closely than ERFNet and DeepLabV3+ on average, while both reference models located a larger fraction of the weed pixels. An accurate total can hide mistakes in the map.</p>
+<p>The cover models illustrate a related distinction between finding plants and measuring cover. On 771 sugar beet validation images, the compact network estimated total weed cover more closely than ERFNet and DeepLabV3+ on average, while both reference models located a larger fraction of the weed pixels. An accurate total can hide mistakes in the map.</p>
 <p><strong><a href="#results">Read Results and Discussion</a></strong> · <a href="#results-comparison-with-previous-studies">Compare with previous studies</a> · <a href="#results">View the illustrated article online</a></p>
 <h2 id="overview-technical-setup-and-training">Technical setup and training</h2>
 <h3 id="overview-check-the-published-numbers">Check the published numbers</h3>
@@ -466,10 +479,428 @@ python training/v11/run_study.py
 <li><a href="https://github.com/cropandweed/cropandweed-dataset">CropAndWeed</a> by Steininger et al., WACV 2023, supplied the field evaluation data.</li>
 <li><a href="https://www.phenobench.org/dataset.html">PhenoBench</a> by Weyler et al. supplied the beet imagery and leaf annotations.</li>
 <li><a href="https://doi.org/10.5281/zenodo.20116408">CropAndWeedAndLeaf</a> by Martinko et al., © AIT 2026, supplied the weed close-up and leaf supervision.</li>
+<li><a href="https://doi.org/10.6084/m9.figshare.28466636.v3">SoyCotton v3</a> by Thiago Henrique Segreto Silva supplied leaf masks and a cotton example under <a href="#seven-sources">CC BY 4.0</a>.</li>
 <li><a href="https://github.com/GFZ/weedsgalore">WeedsGalore</a> by Celikkan et al., WACV 2025, supplied the maize training images and maize example under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
 </ul>
 <p>The sugar beet and amaranth illustrations include browser captures, a converted field photograph, reference boxes and predicted views. They follow <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> as described in the <a href="#credits">image credits, licensing notes and dependency references</a>. Those terms apply to the credited illustrations. This project has no blanket software license.</p>
+<p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="seven"><h1 id="seven-field-scout-pro--seven-views">Field Scout Pro · Seven views</h1>
+<p><a href="field.html">Open the browser tool</a> · <a href="field.html">Page source</a> · <a href="seven/train.py">Training code</a> · <a href="seven/evaluate.cjs">Evaluation code</a> · <a href="#seven-sources">Credits and reuse</a></p>
+<p><strong>How many plants are visible, and which leaves belong to each plant?</strong> The maize and weed tool combines two compact networks to answer those questions from an RGB photograph. A separate mode outlines individual soybean and cotton leaves. The browser runs inference on the visitor’s device.</p>
+<p>This is an independent research pipeline. It uses no checkpoints from the full Field Scout Pro v1.1 detector. Its training data, labels and evaluation differ from the <a href="#materials-v11-tiny-weed-study">v1.1 tiny weed study</a>. The accuracy estimates from that study do not transfer to these models.</p>
+<h2 id="seven-reading-the-seven-field-views">Reading the seven field views</h2>
+<div class="table-view" tabindex="0" role="region" aria-label="View, What to inspect"><table style="--table-width: 300px;">
+<thead>
+<tr>
+<th>View</th>
+<th>What to inspect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Semantic segmentation</td>
+<td>Which pixels represent maize, weeds or background?</td>
+</tr>
+<tr>
+<td>Plant detection</td>
+<td>Does each visible plant have one box?</td>
+</tr>
+<tr>
+<td>Panoptic segmentation</td>
+<td>Do neighboring plants have distinct masks and the correct class?</td>
+</tr>
+<tr>
+<td>Leaf detection</td>
+<td>Which visible leaves have a box?</td>
+</tr>
+<tr>
+<td>Leaf instance segmentation</td>
+<td>Does each leaf have its own mask?</td>
+</tr>
+<tr>
+<td>Hierarchical class-agnostic plant–leaf segmentation</td>
+<td>Which leaves belong to the same plant, regardless of category?</td>
+</tr>
+<tr>
+<td>Hierarchical panoptic segmentation</td>
+<td>Which plant owns each leaf, and is that plant maize or a weed?</td>
+</tr>
+</tbody></table></div>
+<p>The views share predictions. A missed plant can remove all its leaves from the display. Two plants merged into one mask can appear to share leaves. Check the plant outlines before interpreting the leaf count. <strong>Soybean and cotton mode</strong> supports leaf boxes and leaf masks only. Several leaves may come from one plant.</p>
+<h2 id="seven-data-and-study-design">Data and study design</h2>
+<div class="table-view" tabindex="0" role="region" aria-label="Data source, Supervision, Image size, width × height, Training, Validation, Test"><table style="--table-width: 768px;">
+<thead>
+<tr>
+<th>Data source</th>
+<th>Supervision</th>
+<th>Image size, width × height</th>
+<th align="right">Training</th>
+<th align="right">Validation</th>
+<th align="right">Test</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://github.com/GFZ/weedsgalore">WeedsGalore</a>, Celikkan et al. (2025)</td>
+<td>Maize and weed plant instances, semantic labels</td>
+<td>600 × 600</td>
+<td align="right">104</td>
+<td align="right">26</td>
+<td align="right">26</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.6084/m9.figshare.28466636.v3">SoyCotton v3</a>, Segreto et al. (2026)</td>
+<td>Soybean and cotton leaf instances</td>
+<td>544 × 408</td>
+<td align="right">480</td>
+<td align="right">80</td>
+<td align="right">80</td>
+</tr>
+</tbody></table></div>
+<p>Both datasets use <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The counts refer to images. See <a href="#seven-sources">data sources and model provenance</a> for the original citations and archive checksums.</p>
+<p><strong>Plant labels.</strong> We retained the <a href="https://openaccess.thecvf.com/content/WACV2025/papers/Celikkan_WeedsGalore_A_Multispectral_and_Multitemporal_UAV-Based_Dataset_for_Crop_and_WACV_2025_paper.pdf#page=5">WeedsGalore authors’ spatial splits</a>, selected the RGB bands, rounded 16-bit values to 8 bits and merged four weed labels. <a href="seven/prepare.py">Preparation</a> preserves the supplied plant identifiers and reuses the <a href="scout/make_maize.py">RGB conversion</a>.</p>
+<p><strong>Leaf labels.</strong> The <a href="https://doi.org/10.1038/s41597-026-07092-8">SoyCotton study</a> supplied 12,411 annotated leaves in 640 photographs. <a href="seven/soy.py">Our preprocessing</a> rotates portrait images clockwise, resizes the full frame and samples masks at output pixel centers. Where masks overlap, the smaller original mask takes priority, with the larger annotation ID breaking equal-area ties. Separate visible pieces of one leaf retain a common ID.</p>
+<p>SoyCotton lacks predefined splits. We grouped similar photographs using a correlation threshold of 0.70 on grayscale thumbnails across rotations, reflections and small translations. We kept each group in one partition and balanced the assignment across soybean-only, cotton-only and mixed scenes. This screen reduces near-duplicate leakage. It cannot establish independence across farms or dates.</p>
+<p><strong>Field leaf adaptation.</strong> WeedsGalore supplies plant masks without individual leaf labels. An AI assistant traced <a href="seven/blades.json">120 maize blades</a> and <a href="seven/broad.json">83 weed leaves</a> in training photos. These sketches provide partial supervision and have no expert review. The <a href="seven/adapt.py">adaptation script</a> clips each sketch to its reference plant and discards regions smaller than 18 pixels. With seed 907, it samples three 352 × 352 windows per marked plant, adds 192 composites with rotated and scaled leaf cutouts, then includes 64 SoyCotton training windows. We masked unmarked vegetation out of the training loss in these field scenes.</p>
+<h2 id="seven-model-fitting-and-inference">Model fitting and inference</h2>
+<p>Each <a href="seven/train.py">network</a> is a six-level U-Net with 388,551 trainable parameters. Its seven output maps encode three class scores, a center score, two displacements toward an instance centroid and a boundary score. These maps support multiple views through a shared <a href="seven/decode.js">decoder</a>.</p>
+<div class="table-view" tabindex="0" role="region" aria-label="Export, Purpose, Initialization, Epochs, Peak learning rate, Seed, Class weights, background first"><table style="--table-width: 896px;">
+<thead>
+<tr>
+<th>Export</th>
+<th>Purpose</th>
+<th>Initialization</th>
+<th align="right">Epochs</th>
+<th align="right">Peak learning rate</th>
+<th align="right">Seed</th>
+<th>Class weights, background first</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>field.f16</code></td>
+<td>Maize and weed plants</td>
+<td>Random</td>
+<td align="right">192</td>
+<td align="right">0.003</td>
+<td align="right">7149</td>
+<td>0.45, 1, 1.35</td>
+</tr>
+<tr>
+<td><code>soy.f16</code></td>
+<td>Soybean and cotton leaves</td>
+<td>Random</td>
+<td align="right">48</td>
+<td align="right">0.003</td>
+<td align="right">5167</td>
+<td>0.55, 1, 1.10</td>
+</tr>
+<tr>
+<td><code>blade.f16</code></td>
+<td>Leaves within maize and weed plants</td>
+<td>Fitted SoyCotton network</td>
+<td align="right">32</td>
+<td align="right">0.001</td>
+<td align="right">7027</td>
+<td>0.55, 1, 1.10</td>
+</tr>
+</tbody></table></div>
+<p>We used 320 × 320 random crops, batches of up to 16, random flips and transposition, intensity and color variation, and occasional Gaussian noise. We trained with mixed precision, AdamW, weight decay 0.005, gradient norm clipping at 3 and a one-cycle schedule with a 10% rising phase. The objective adds weighted cross-entropy, foreground Dice loss, center error, displacement loss and contour loss with coefficients 1, 0.6, 3.8, 0.75 and 0.23, respectively.</p>
+<p>The <a href="seven/export.py">exporter</a> folds batch normalization into convolution weights and stores the final parameters in binary16. The <a href="seven/net.js">browser runtime</a> mirrors the image borders, computes in float32 and removes the padding. See the <a href="#seven-engine">WebAssembly build and numerical checks</a>.</p>
+<p>The decoder groups connected pixels, finds local center peaks and uses predicted displacements to separate touching objects. Boxes enclose the resulting masks. For field leaves, the decoder combines both leaf channels and restricts each component to one predicted parent. The association uses plant IDs alone. The hierarchical panoptic view then inherits the parent’s class. Class-agnostic grouping still depends on the original plant predictions.</p>
+<h2 id="seven-choosing-the-decoder-settings">Choosing the decoder settings</h2>
+<p>We compared 18 settings per model on validation images only. The <a href="seven/select.cjs">selection script</a> crosses three pixel probability thresholds with six grouping configurations. We chose the highest arithmetic mean of pooled box F1, pooled mask F1 and foreground mean IoU, keeping the first setting in a tie. The <a href="seven/field-selection.json">field trials</a> selected a probability threshold of 0.55 and a minimum area of 14 pixels. The <a href="seven/soy-selection.json">SoyCotton trials</a> selected 0.64 and 60 pixels. These cutoffs apply to predictions. We retained small reference objects in the evaluation.</p>
+<p>The separate field leaf decoder uses fixed settings, including a combined leaf probability threshold of 0.35 and a minimum area of 12 pixels. The field dataset lacks the leaf masks needed to optimize those settings.</p>
+<h2 id="seven-validation-and-test-results">Validation and test results</h2>
+<p>The tables report percentages except for counts and count MAE, which measures objects per image. The <a href="#seven-sources-weedsgalore">WeedsGalore</a> rows measure plants. The <a href="#seven-sources-soycotton-v3">SoyCotton</a> rows measure leaves. The links open the full reports, including per-image counts.</p>
+<div class="table-view" tabindex="0" role="region" aria-label="Dataset and split, Images, Mean IoU, Foreground mean IoU, Box F1, Mask F1, Mask PQ, Count MAE"><table style="--table-width: 960px;">
+<thead>
+<tr>
+<th>Dataset and split</th>
+<th align="right">Images</th>
+<th align="right">Mean IoU</th>
+<th align="right">Foreground mean IoU</th>
+<th align="right">Box F1</th>
+<th align="right">Mask F1</th>
+<th align="right">Mask PQ</th>
+<th align="right">Count MAE</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="seven/field-val.json">WeedsGalore validation</a></td>
+<td align="right">26</td>
+<td align="right">77.41</td>
+<td align="right">67.27</td>
+<td align="right">59.76</td>
+<td align="right">57.07</td>
+<td align="right">39.16</td>
+<td align="right">17.42</td>
+</tr>
+<tr>
+<td><a href="seven/field-test.json">WeedsGalore test</a></td>
+<td align="right">26</td>
+<td align="right">78.47</td>
+<td align="right">68.74</td>
+<td align="right">53.72</td>
+<td align="right">49.69</td>
+<td align="right">33.24</td>
+<td align="right">22.46</td>
+</tr>
+<tr>
+<td><a href="seven/soy-val.json">SoyCotton validation</a></td>
+<td align="right">80</td>
+<td align="right">84.37</td>
+<td align="right">77.60</td>
+<td align="right">53.84</td>
+<td align="right">55.29</td>
+<td align="right">44.40</td>
+<td align="right">5.41</td>
+</tr>
+<tr>
+<td><a href="seven/soy-test.json">SoyCotton test</a></td>
+<td align="right">80</td>
+<td align="right">79.79</td>
+<td align="right">70.90</td>
+<td align="right">47.44</td>
+<td align="right">48.74</td>
+<td align="right">39.02</td>
+<td align="right">8.28</td>
+</tr>
+</tbody></table></div>
+<h3 id="seven-test-results-by-class">Test results by class</h3>
+<div class="table-view" tabindex="0" role="region" aria-label="Object, Reference, Predicted, Mask matches, Mask precision, Mask recall, Mask F1, Box F1, Count MAE"><table style="--table-width: 960px;">
+<thead>
+<tr>
+<th>Object</th>
+<th align="right">Reference</th>
+<th align="right">Predicted</th>
+<th align="right">Mask matches</th>
+<th align="right">Mask precision</th>
+<th align="right">Mask recall</th>
+<th align="right">Mask F1</th>
+<th align="right">Box F1</th>
+<th align="right">Count MAE</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Maize plant</td>
+<td align="right">256</td>
+<td align="right">306</td>
+<td align="right">209</td>
+<td align="right">68.30</td>
+<td align="right">81.64</td>
+<td align="right">74.38</td>
+<td align="right">73.67</td>
+<td align="right">3.15</td>
+</tr>
+<tr>
+<td>Weed plant</td>
+<td align="right">1,712</td>
+<td align="right">1,646</td>
+<td align="right">765</td>
+<td align="right">46.48</td>
+<td align="right">44.68</td>
+<td align="right">45.56</td>
+<td align="right">50.39</td>
+<td align="right">20.46</td>
+</tr>
+<tr>
+<td>Soybean leaf</td>
+<td align="right">1,128</td>
+<td align="right">699</td>
+<td align="right">378</td>
+<td align="right">54.08</td>
+<td align="right">33.51</td>
+<td align="right">41.38</td>
+<td align="right">40.61</td>
+<td align="right">8.04</td>
+</tr>
+<tr>
+<td>Cotton leaf</td>
+<td align="right">733</td>
+<td align="right">682</td>
+<td align="right">412</td>
+<td align="right">60.41</td>
+<td align="right">56.21</td>
+<td align="right">58.23</td>
+<td align="right">56.25</td>
+<td align="right">3.79</td>
+</tr>
+</tbody></table></div>
+<p><strong>A close total can hide missed plants.</strong> Across 26 field images the model predicted 1,952 plants against 1,968 references, yet the absolute error averaged 22.46 plants per image. It recovered a larger fraction of maize masks than weed masks. In the separate leaf study, soybean leaves accounted for 429 of the 480 leaves missing from the aggregate count.</p>
+<p><strong>Tiny weeds.</strong> In an exploratory breakdown of the field test results, 554 of 1,321 weeds with a reference box shorter than 30 pixels on its longer side matched a predicted mask (41.94%). For larger weeds, 211 of 391 matched (53.96%). We grouped reference IDs after matching all sizes together, using the <a href="seven/evaluate.cjs">evaluator’s</a> mask matches and the visible mask extents at 600 × 600. This comparison describes one image scale and dataset. It cannot establish performance relative to the full v1.1 detector.</p>
+<p><strong>Leaf links.</strong> In the <a href="seven/field-test.json">qualitative check</a>, predicted leaves covered 46 of 47 points. Only 29 points also linked to the correct matched plant. Of 53 within-plant point pairs, 49 received distinct leaf IDs and 25 received distinct IDs with both leaves attached to the correct plant. The <a href="#seven-how-to-interpret-the-measurements">sampling limits</a> preclude an accuracy estimate for the hierarchy.</p>
+<h2 id="seven-reproduce-the-study">Reproduce the study</h2>
+<p>Run the following commands from the repository root in an isolated Python environment. The reference environment used Python 3.12, NumPy 1.26.4, OpenCV 4.11.0, PyTorch 2.8.0 with CUDA 12.8 and Node.js 24. Preparing arrays and scoring the released weights need no GPU. Retraining uses an NVIDIA GPU and loads each training array into GPU memory.</p>
+<p>Save the original <a href="https://doidata.gfz.de/weedsgalore_e_celikkan_2024/weedsgalore-dataset.zip">WeedsGalore ZIP</a> as <code>run/weedsgalore-dataset.zip</code> and the <a href="https://ndownloader.figshare.com/files/52692680">SoyCotton v3 ZIP</a> as <code>run/soy/SoyCotton.zip</code>. Create those directories first. Keep both archives intact for the checksum checks.</p>
+<pre><code class="language-sh">python -m pip install numpy==1.26.4 opencv-python==4.11.0.86
+python seven/prepare.py run/weedsgalore-dataset.zip run/field
+python seven/soy.py run/soy
+node seven/evaluate.cjs --self-test
+node seven/select.cjs field run/field seven run/field-selection.json
+node seven/select.cjs soy run/soy seven run/soy-selection.json
+node seven/evaluate.cjs field val run/field seven run/field-val.json
+node seven/evaluate.cjs soy val run/soy seven run/soy-val.json
+node seven/evaluate.cjs field test run/field seven run/field-test.json
+node seven/evaluate.cjs soy test run/soy seven run/soy-test.json
+</code></pre>
+<p>To refit the networks, prepare the arrays above, then run the following commands. Use a fresh output directory for each experiment because the training scripts replace checkpoints and curves. GPU results may vary across runs.</p>
+<pre><code class="language-sh">python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+python seven/targets.py run/soy
+python seven/train.py run/field field
+python seven/train.py run/soy soy
+python seven/adapt.py run/field run/soy run/blade
+python seven/train.py run/blade blade run/soy/model.pt
+python -c "from pathlib import Path; import shutil; d=Path('run/models'); d.mkdir(exist_ok=True); [shutil.copyfile(Path('run')/k/(k+'.f16'), d/(k+'.f16')) for k in ('field','soy','blade')]"
+</code></pre>
+<p>For the new models, replace the model directory argument <code>seven</code> with <code>run/models</code> in the four scoring commands and use new output names. Set any experimental thresholds on validation photos before inspecting test results.</p>
+<h2 id="seven-how-to-interpret-the-measurements">How to interpret the measurements</h2>
+<ul>
+<li><strong>Semantic intersection over union (IoU)</strong> pools pixels across photos. Each class receives its intersection divided by its union. Mean IoU averages classes equally. Foreground mean IoU excludes background.</li>
+<li><strong>Instance masks and boxes</strong> are evaluated separately. For each photo, the <a href="seven/evaluate.cjs">evaluator</a> ranks same-class pairs by decreasing IoU and accepts a pair at IoU ≥ 0.50 if neither object has a match. Ties use ascending reference ID, then prediction ID. We omit reference ID 255 pixels from both instance maps while retaining known semantic labels. Every remaining nonempty reference counts, including tiny objects.</li>
+<li><strong>Precision</strong> measures the fraction of predictions matched. <strong>Recall</strong> measures the fraction of references recovered. <strong>F1</strong> is their harmonic mean. The pooled foreground scores combine counts across classes. They describe a single operating point.</li>
+<li><strong>Mask panoptic quality (PQ)</strong> equals twice the sum of matched mask IoUs divided by the combined number of predictions and references. The pooled value weights classes by object counts and excludes background. The analogous box score uses box IoU. Neither measures the accuracy of the leaf hierarchy.</li>
+<li><strong>Count MAE</strong> averages the absolute difference between predicted and reference counts over photos. Errors in opposite directions can cancel in the total count, so inspect per-class errors too.</li>
+</ul>
+<p><strong>Evidence for leaf links is limited.</strong> An AI assistant selected <a href="seven/landmarks.json">47 points</a> on apparent leaves of 12 maize plants and three weeds in five June 6 test photos without viewing predictions. The supplied masks confirm the plant ID and class around each point. For each point, we checked whether a predicted leaf covered it and whether that leaf belonged to the prediction matched to the reference plant. Within each plant, we also checked whether points on different apparent leaves received distinct leaf IDs.</p>
+<p>The sample favors clear plants and lacks independent leaf outlines. It cannot establish field leaf accuracy. SoyCotton performance applies only to its own leaf task. Images taken at different heights, growth stages or sites may produce different results.</p>
+<p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="seven-sources"><h1 id="seven-sources-data-sources-model-provenance-and-reuse">Data sources, model provenance and reuse</h1>
+<p>Konlavach Mengsuwan releases the three Field Scout Pro models below, the accompanying sample photo adaptations, illustrated masks, blade and landmark annotations, and derived data for this experiment under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.</p>
+<div class="table-view" tabindex="0" role="region" aria-label="Model file, Training inputs, Intended interpretation"><table style="--table-width: 384px;">
+<thead>
+<tr>
+<th>Model file</th>
+<th>Training inputs</th>
+<th>Intended interpretation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>field.f16</code></td>
+<td>WeedsGalore training images, semantic classes and individual plant masks</td>
+<td>Maize and pooled weed instances</td>
+</tr>
+<tr>
+<td><code>soy.f16</code></td>
+<td>SoyCotton v3 training images and individual leaf masks</td>
+<td>Soybean and cotton leaf instances</td>
+</tr>
+<tr>
+<td><code>blade.f16</code></td>
+<td>The project’s SoyCotton leaf network, further trained with WeedsGalore training images, supplemental outlines, plant geometry, synthetic arrangements of leaf cutouts and additional SoyCotton training patches</td>
+<td>Experimental leaf separation within field plants</td>
+</tr>
+</tbody></table></div>
+<p>The <a href="#seven">training procedure</a> started the two base networks from independent random initializations. All three models use weights learned within this experiment. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.</p>
+<h2 id="seven-sources-weedsgalore">WeedsGalore</h2>
+<p>Ekin Celikkan, Timo Kunzmann, Yertay Yeskaliyev, Sibylle Itzerott, Nadja Klein and Martin Herold (2025). <a href="https://doi.org/10.1109/WACV61041.2025.00467">WeedsGalore: A Multispectral and Multitemporal UAV-Based Dataset for Crop and Weed Segmentation in Agricultural Maize Fields</a>. <em>Winter Conference on Applications of Computer Vision</em>, 4767–4777. <a href="https://doidata.gfz.de/weedsgalore_e_celikkan_2024/">GFZ data archive</a> · <a href="https://github.com/GFZ/weedsgalore#citation">Authors’ citation</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>The <a href="https://doidata.gfz.de/weedsgalore_e_celikkan_2024/weedsgalore-dataset.zip">original data ZIP</a> contains <code>weedsgalore-dataset/LICENSE.txt</code>, which identifies the data license as Attribution 4.0 International. We checked the file directly. Its SHA-256 digest is <code>9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411</code>. The authors’ software has its own license. We wrote our own training and inference code.</p>
+<p>The <a href="seven/prepare.py">field preparation script</a> preserves the supplied spatial split of 104 training, 26 validation and 26 test tiles at 600 × 600 pixels. We combined the RGB bands, rounded their 16-bit values to 8 bits and merged four weed categories. Plant masks supplied centers, displacement vectors and boundaries. On training tile <code>2023-06-15_0996</code>, ID 255 spans four weed categories. We excluded that ID from center and displacement targets while retaining its semantic labels.</p>
+<p><strong>Additional leaf labels.</strong> WeedsGalore provides whole-plant masks. On 11 training tiles an AI assistant traced <a href="seven/blades.json">120 maize blades</a> on 30 plants and <a href="seven/broad.json">83 broadleaf weed leaves</a> on 15 plants. For <a href="seven/adapt.py">leaf adaptation</a>, we clipped these outlines to their parent masks. The resulting material comprised 135 plant-centered windows, 192 synthetic scenes with rotated and scaled cutouts, and 64 additional SoyCotton training patches. The outlines lack expert verification. Unmarked plant pixels may contain leaves.</p>
+<p>Before viewing predictions, an AI assistant selected <a href="seven/landmarks.json">47 leaf landmarks</a> on 15 plants in five test tiles. These points were excluded from training. They favor conspicuous plants and support only a qualitative check of parent links.</p>
+<h2 id="seven-sources-soycotton-v3">SoyCotton v3</h2>
+<p>Thiago Henrique Segreto Silva (2025). <a href="https://doi.org/10.6084/m9.figshare.28466636.v3">A Leaf-Level Dataset for Soybean–Cotton Detection and Segmentation</a>. Figshare, version 3. <a href="https://api.datacite.org/dois/10.6084/m9.figshare.28466636.v3">Version-specific license record</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>Thiago H. Segreto, Juliano D. Negri, Paulo H. Polegato, João Manoel Herrera Pinheiro, Ricardo V. Godoy and Marcelo Becker (2026). <a href="https://doi.org/10.1038/s41597-026-07092-8">A Leaf-Level Dataset for Soybean-Cotton Detection and Segmentation</a>. <em>Scientific Data</em>, <strong>13</strong>, 872. The paper’s data availability statement confirms the dataset license. The license fields inside the annotation file are blank.</p>
+<p>The verified archive contains 640 JPEG photographs from São Paulo, Brazil, with 7,221 soybean and 5,190 cotton leaf masks. The <a href="seven/soy.py">preparation script</a> decodes each COCO run-length record as one leaf, including records marked <code>iscrowd=1</code>. We rotated portrait frames clockwise, resized full images to 544 × 408 pixels and sampled the corresponding masks at output pixel centers. Smaller masks took precedence at overlaps. All 12,411 leaf IDs remained represented.</p>
+<p>The archive supplies no fixed split or parent plant IDs. All 640 image hashes were distinct. Grayscale thumbnail correlation ≥ 0.70 across rotations, reflections and small translations linked 19 similar photos into eight groups. We kept each group intact and stratified by crop composition, yielding 480 training, 80 validation and 80 test photos. Independence across dates or farms remains unverified.</p>
+<h2 id="seven-sources-photographs-in-the-browser">Photographs in the browser</h2>
+<p>The three examples come from validation partitions. The <a href="seven/row.png">maize row</a> and <a href="figures/maize.png">dense weeds</a> use WeedsGalore tiles <code>2023-06-06_0463</code> and <code>2023-06-15_0956</code>. We combined the three RGB bands and rounded their values after dividing by 257. The <a href="seven/cotton.png">broad leaves</a> example uses SoyCotton photograph <code>134dc001-de71-456f-88e8-28f3a2de2382.jpg</code> resized to 544 × 408 pixels. We saved these adaptations as PNGs. The browser draws all overlays from the released models.</p>
+<h2 id="seven-sources-verify-the-source-archives">Verify the source archives</h2>
+<p>The preparation scripts check these SHA-256 digests before decoding the data.</p>
+<div class="table-view" tabindex="0" role="region" aria-label="Source ZIP, SHA-256"><table style="--table-width: 300px;">
+<thead>
+<tr>
+<th>Source ZIP</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://doidata.gfz.de/weedsgalore_e_celikkan_2024/weedsgalore-dataset.zip">weedsgalore-dataset.zip</a></td>
+<td><code>5d8395c274d990cd8fbfa728445f65c398be2b5d777bd5145eb9ae5ca4d9b68c</code></td>
+</tr>
+<tr>
+<td><a href="https://ndownloader.figshare.com/files/52692680">SoyCotton.zip</a></td>
+<td><code>77468a0f5ae6f1a8e21bb80242ddb5007c79e9062276b1358ae056ef359ec770</code></td>
+</tr>
+</tbody></table></div>
+<p>When sharing these materials, credit Konlavach Mengsuwan and the relevant source authors above, retain source links and modification notices, link to <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and describe any further changes. Avoid implying endorsement by either research group. The files are supplied without warranty.</p>
+<p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="seven-engine"><h1 id="seven-engine-dense-scout-inference">Dense Scout inference</h1>
+<p>The browser runs the six-level Scout U-Net on the CPU using WebAssembly SIMD.
+Each instance has its own weights and working memory. It returns one map per
+output channel. The task decoder interprets those maps as classes, boundaries
+or other learned quantities.</p>
+<h2 id="seven-engine-rebuild">Rebuild</h2>
+<p>Run this command from the directory containing <code>engine.c</code> using Zig 0.13.0.
+The quotes around the linker flags also work in PowerShell.</p>
+<pre><code class="language-sh">zig cc -target wasm32-freestanding -O3 -msimd128 -ffp-contract=off -fno-builtin -nostdlib "-Wl,--no-entry" "-Wl,--export-memory" "-Wl,--strip-all" engine.c -o engine.wasm
+</code></pre>
+<p>The reference build is 7,302 bytes. Its SHA-256 digest is
+<code>48592e2b861f28a670dd0949315a90199d537ea0d3761da6c27509f67dcf9950</code>.
+It has zero imports and uses 75,104,256 bytes of linear memory per network.</p>
+<h2 id="seven-engine-pack-a-trained-network">Pack a trained network</h2>
+<p>The model must have the Scout topology. The encoder has widths 8, 16, 24,
+40, 64 and 80. Each stage applies two 3×3 convolution, batch normalization
+and ReLU blocks. A 2×2 max pool precedes each stage after the first. Each
+decoder stage uses a 1×1 reduction block, nearest-neighbor upsampling,
+concatenation with the encoder skip in that order, then two 3×3 blocks.
+The final biased 1×1 convolution maps eight features to K outputs, where
+1 ≤ K ≤ 16. The head has no activation.</p>
+<pre><code class="language-python">from pathlib import Path
+from export import pack
+
+# model is a Scout network with its trained state dictionary already loaded.
+Path("model.f16").write_bytes(pack(model))
+</code></pre>
+<p>The exporter folds batch normalization into a copy of the network. The
+file contains little-endian binary16 coefficients in forward order. Each
+convolution stores its biases then filters arranged as
+<code>[output block, kernel row, kernel column, input, 8 lanes]</code>. The head
+stores K biases followed by K rows of eight weights. The exact byte count
+is <code>2 * (387568 + 9 * K)</code>. The caller must supply the matching channel
+count and model. The file has no header.</p>
+<h2 id="seven-engine-run-in-a-classic-worker">Run in a classic worker</h2>
+<pre><code class="language-js">importScripts('net.js');
+async function analyze(wasmBytes, weightsBytes, K, rgba, width, height) {
+  const net = await SevenNet.create(wasmBytes, weightsBytes, K);
+  return net.run(rgba, width, height);
+}
+</code></pre>
+<p>Use <code>const SevenNet = require('./net.js')</code> in Node.js. Initialize once
+per model and reuse the returned network for successive photos or tiles.
+Both model and engine may be supplied as ArrayBuffers or byte views.
+The caller supplies all data. The module performs no file or network requests.</p>
+<p>Input is interleaved RGB or RGBA in a Uint8Array or Uint8ClampedArray.
+Each side must be 1–608 pixels. Alpha is ignored. The runner centers the
+image inside a square whose side is the longer side rounded up to a multiple
+of 32. It mirrors the border including the edge pixel, as in NumPy
+<code>pad(mode="symmetric")</code>. For odd padding, the extra pixel goes on the
+right or bottom. Each RGB value is normalized as <code>(value / 255 − 0.40) × 4</code>.</p>
+<p>The runner expands coefficients to float32, computes raw logits, removes the
+padding and returns an array of K independent Float32Arrays. Access pixel
+(x, y) as <code>scores[channel][y * width + x]</code>. Subsequent runs reuse internal
+scratch memory and leave previously returned arrays unchanged.</p>
+<h2 id="seven-engine-numerical-checks">Numerical checks</h2>
+<p>Six seeded random models tested 1, 3, 6, 8, 10 and 16 output channels on
+images from 1×1 to 608×608, including odd rectangular sizes. The maximum
+absolute logit difference was 2.39 × 10⁻⁷ or less against PyTorch with
+folded binary16 parameters converted back to float32. Against the original
+float32 models it was below 2.5 × 10⁻⁴. These checks cover arithmetic and
+layout. They do not measure segmentation quality.</p>
+<p>This short Node.js check verifies the model layout, channel order, negative
+logits and output dimensions without any trained weights.</p>
+<pre><code class="language-js">const fs = require('node:fs');
+const assert = require('node:assert/strict');
+const SevenNet = require('./net.js');
+(async () =&gt; {
+  const weights = Buffer.alloc(2 * (387568 + 2 * 9));
+  weights.writeUInt16LE(0x3c00, 2 * 387568); // +1
+  weights.writeUInt16LE(0xbc00, 2 * 387569); // -1
+  const net = await SevenNet.create(fs.readFileSync('engine.wasm'), weights, 2);
+  const maps = net.run(new Uint8ClampedArray(13 * 39 * 4), 13, 39);
+  assert.equal(maps.length, 2);
+  maps.forEach((plane, c) =&gt; {
+    assert.equal(plane.length, 13 * 39);
+    assert(plane.every(x =&gt; x === (c ? -1 : 1)));
+  });
+})();
+</code></pre>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="browser"><h1 id="browser-analyze-your-own-photo">Analyze your own photo</h1>
+<p>For individual plants, leaf masks and plant–leaf links, <a href="field.html">open the seven-view tool</a>. It uses <a href="#seven">independently trained models</a>. This page describes the cover analyzer.</p>
 <p><a href="analyze.html">Open the photo analyzer</a> in a recent browser. Select <strong>Green cover</strong>, <strong>Sugar beet &amp; weeds</strong> or <strong>Maize &amp; weeds</strong>. Then choose <strong>Open field photo</strong>. Switching crop modes runs a different neural network. Choose the crop you actually planted.</p>
 <p><strong>Which view should I trust?</strong> Compare the mask with the original. Teal shows the selected crop. Orange marks possible weed pixels. Green cover measures all visible green areas together. Shadows, soil color, stress, plant residue and unrepresented crops can change the results. Always check suspected weeds on site before making management decisions.</p>
 <h2 id="browser-what-runs-in-your-browser">What runs in your browser</h2>
@@ -719,6 +1150,7 @@ python green_cover.py /path/to/PhenoBench.zip
 <p>For exact definitions, see <code>work/detail/eval/Protocol.txt</code> and <code>score.py</code> in the v1.0 training kit. See also <a href="#training">Training and reproducibility</a>.</p>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="materials"><h1 id="materials-materials-and-methods">Materials and Methods</h1>
 <p><em>Field Scout Pro v1.1 · Tiny weed detection, the v1.0 field study and the public browser analyzer</em></p>
+<p>The <a href="#seven">seven-view browser study</a> describes the separate networks trained on WeedsGalore and SoyCotton v3, the additional leaf outlines and the evaluation of parent links.</p>
 <p><a href="#materials-v11-tiny-weed-study">v1.1 study</a> · <a href="#materials-image-sources-and-annotations">Data</a> · <a href="#materials-plant-and-leaf-analysis">Field models</a> · <a href="#materials-paired-field-evaluation">Field evaluation</a> · <a href="#materials-semantic-segmentation-in-the-public-analyzer">Browser analysis</a> · <a href="#materials-reproducibility-and-data-access">Reproducibility</a> · <a href="#specifications">Technical supplement</a> · <a href="#results">Results and Discussion</a></p>
 <h2 id="materials-study-design">Study design</h2>
 <p>The v1.1 study asked whether replacing the tiny weed detector could increase the number of labeled weeds found while reducing unmatched detections. We defined a tiny weed by a bounding box with a longer side below 30 pixels in the analyzed image. We trained five candidate systems, chose a model and three review settings on validation photographs, then compared their final plant detections with those of the released v1.0 Detail Edition. We also retuned the original detector as a control for changes to the decision rules.</p>
@@ -1126,6 +1558,7 @@ python green_cover.py /path/to/PhenoBench.zip
 <p><a href="#materials-study-design">Back to the study design</a> · <a href="#specifications">Model training and decision rules</a> · <a href="#overview">Project overview</a></p>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="results"><h1 id="results-results-and-discussion">Results and Discussion</h1>
 <p><em>Field Scout Pro v1.1 · Tiny weed detection, the v1.0 field study and the public browser analyzer</em></p>
+<p>The <a href="#seven">seven-view browser results</a> report plant and leaf performance on different test sets. The original v1.1 tiny weed results below do not describe the new networks.</p>
 <p><a href="#results-v11-compared-with-v10">v1.1 versus v1.0</a> · <a href="#results-field-detection-and-counts">Earlier field study</a> · <a href="#results-crop-identification">Crop identification</a> · <a href="#results-overlapping-potatoes">Potato overlap</a> · <a href="#results-earlier-component-tests">Earlier component tests</a> · <a href="#results-segmentation-and-cover-in-the-browser">Browser models</a> · <a href="#results-comparison-with-previous-studies">Previous studies</a> · <a href="#results-discussion">Discussion</a> · <a href="#results-evidence-and-reproduction">Reproduction</a></p>
 <p>On 224 test photographs, <strong>v1.1 Standard produced 49 fewer unmatched tiny weed detections and found seven fewer labeled tiny weeds</strong> than v1.0 Detail. Precision increased from 40.41% to 43.24%, while recall decreased from 60.42% to 58.80%. Mean absolute error in tiny weed counts fell from 1.804 to 1.554 weeds per photograph. The data support a reduction in counting error. They leave the change in recall uncertain.</p>
 <p>These results describe the full field application. The public photo analyzer uses separately trained models to measure visible cover. Its <a href="#results-segmentation-and-cover-in-the-browser">pixel results</a> answer a different question.</p>
@@ -2576,6 +3009,7 @@ python Run.py work/detail/train_detail.py --only qa
 </code></pre>
 <p>For provenance, inspect <code>stage_tiny.py</code>, <code>stage_potato.py</code>, <code>train.py</code>, <code>trained/*.csv</code> and <code>calibrate.cjs</code> under <code>work/detail/</code> in the restored copy. The kit's <code>Reproduction.txt</code> records the release procedure.</p>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="app"><h1 id="app-build-the-offline-browser-app">Build the offline browser app</h1>
+<p>For seven views of maize and weeds without a kit, <a href="field.html">open the field tool</a>. Its <a href="#seven">models and benchmarks</a> are independent of this offline application.</p>
 <p><strong>Field Scout Pro v1.1</strong> replaces the tiny-weed detector with YOLO11s-seg and adds three review settings. The seven-view app still uses eleven ONNX models. The public source includes the interface, preprocessing, model orchestration, mask decoding and export code. The full model files remain separate under the <a href="#credits">project’s distribution terms</a>. The <a href="analyze.html">public photo analyzer</a> uses its own compact segmenters and works without a kit.</p>
 <p>Already have the v1.1 offline application? Open <code>Field-Scout-Pro-v1.1.html</code> directly in desktop Chrome or Edge. It contains the models, runtime and component notices. The instructions below are for rebuilding the page from your own authorized files.</p>
 <h2 id="app-build-v11-with-the-model-b-detector">Build v1.1 with the Model B detector</h2>
@@ -3161,6 +3595,7 @@ python Run.py work/detail/train_detail.py --only qa
 <p>For every photograph, count error equals the predicted total minus the reference total. Bias averages these signed errors. MAE averages their absolute values. All photos contribute, including those without a target. Intervals use 5,000 stratified, paired resamples of whole sessions, drawing 19 and 39 sessions respectively with replacement and seed 6259. The point estimate uses the original panel. The interval ends use the 2.5th and 97.5th percentiles of finite differences. Multiply a rate difference by 100 for percentage points.</p>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="credits"><h1 id="credits-sources-image-credits-and-reuse">Sources, image credits and reuse</h1>
 <p>Field Scout Pro is a research project by Konlavach Mengsuwan. This public companion contains application code, the v1.0 and v1.1 training pipelines, analysis scripts, anonymized counts, visual examples and documentation. No general license has been assigned to the original project material here. Public access alone does not grant permission to redistribute that material. The specific licenses below continue to apply to third-party material.</p>
+<p>The new <a href="field.html">seven-view tool</a> uses only WeedsGalore and SoyCotton v3. The three new model weight files, sample adaptations and derived data have <a href="#seven-sources">separate CC BY 4.0 terms and source credits</a>. This grant covers the specified new materials only.</p>
 <h2 id="credits-browser-photo-analyzer">Browser photo analyzer</h2>
 <p><a href="analyze.html">The analyzer</a> runs on the visitor's device. The two small, independently trained segmenters use no earlier checkpoints, third-party model code, CropAndWeed data or weights from the v1.0 kit. Training used PyTorch. The project implements the WebAssembly inference engine directly. <a href="#browser">Methods, complete training recipe and limitations</a>.</p>
 <p><strong>Sugar beet model.</strong> The training copy of <a href="https://www.phenobench.org/dataset.html">PhenoBench 1.1</a> states CC BY-NC-SA 4.0. We used the RGB images and semantic labels, merged partially visible plants into the corresponding crop or weed class, resized the samples and trained a network from scratch. The resulting beet model, <code>scout/beet.f16</code>, is offered under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> for noncommercial research and evaluation. Attribute Field Scout Pro and the PhenoBench authors, note changes and preserve share-alike terms for adaptations. The <a href="https://www.phenobench.org/dataset.html">current website</a> and <a href="https://github.com/PRBonn/phenobench#frequently-asked-questions">authors' FAQ</a> list CC BY-SA 4.0. Given the difference, this publication relies on the terms provided with the archive. It makes no claim of commercial clearance. The source authors are credited in full below.</p>

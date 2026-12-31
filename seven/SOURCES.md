@@ -1,0 +1,48 @@
+# Data sources, model provenance and reuse
+
+Konlavach Mengsuwan releases the three Field Scout Pro models below, the accompanying sample photo adaptations, illustrated masks, blade and landmark annotations, and derived data for this experiment under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
+
+| Model file | Training inputs | Intended interpretation |
+|---|---|---|
+| `field.f16` | WeedsGalore training images, semantic classes and individual plant masks | Maize and pooled weed instances |
+| `soy.f16` | SoyCotton v3 training images and individual leaf masks | Soybean and cotton leaf instances |
+| `blade.f16` | The project’s SoyCotton leaf network, further trained with WeedsGalore training images, supplemental outlines, plant geometry, synthetic arrangements of leaf cutouts and additional SoyCotton training patches | Experimental leaf separation within field plants |
+
+The [training procedure](README.md) started the two base networks from independent random initializations. All three models use weights learned within this experiment. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
+
+## WeedsGalore
+
+Ekin Celikkan, Timo Kunzmann, Yertay Yeskaliyev, Sibylle Itzerott, Nadja Klein and Martin Herold (2025). [WeedsGalore: A Multispectral and Multitemporal UAV-Based Dataset for Crop and Weed Segmentation in Agricultural Maize Fields](https://doi.org/10.1109/WACV61041.2025.00467). *Winter Conference on Applications of Computer Vision*, 4767–4777. [GFZ data archive](https://doidata.gfz.de/weedsgalore_e_celikkan_2024/) · [Authors’ citation](https://github.com/GFZ/weedsgalore#citation) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The [original data ZIP](https://doidata.gfz.de/weedsgalore_e_celikkan_2024/weedsgalore-dataset.zip) contains `weedsgalore-dataset/LICENSE.txt`, which identifies the data license as Attribution 4.0 International. We checked the file directly. Its SHA-256 digest is `9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411`. The authors’ software has its own license. We wrote our own training and inference code.
+
+The [field preparation script](prepare.py) preserves the supplied spatial split of 104 training, 26 validation and 26 test tiles at 600 × 600 pixels. We combined the RGB bands, rounded their 16-bit values to 8 bits and merged four weed categories. Plant masks supplied centers, displacement vectors and boundaries. On training tile `2023-06-15_0996`, ID 255 spans four weed categories. We excluded that ID from center and displacement targets while retaining its semantic labels.
+
+**Additional leaf labels.** WeedsGalore provides whole-plant masks. On 11 training tiles an AI assistant traced [120 maize blades](blades.json) on 30 plants and [83 broadleaf weed leaves](broad.json) on 15 plants. For [leaf adaptation](adapt.py), we clipped these outlines to their parent masks. The resulting material comprised 135 plant-centered windows, 192 synthetic scenes with rotated and scaled cutouts, and 64 additional SoyCotton training patches. The outlines lack expert verification. Unmarked plant pixels may contain leaves.
+
+Before viewing predictions, an AI assistant selected [47 leaf landmarks](landmarks.json) on 15 plants in five test tiles. These points were excluded from training. They favor conspicuous plants and support only a qualitative check of parent links.
+
+## SoyCotton v3
+
+Thiago Henrique Segreto Silva (2025). [A Leaf-Level Dataset for Soybean–Cotton Detection and Segmentation](https://doi.org/10.6084/m9.figshare.28466636.v3). Figshare, version 3. [Version-specific license record](https://api.datacite.org/dois/10.6084/m9.figshare.28466636.v3) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Thiago H. Segreto, Juliano D. Negri, Paulo H. Polegato, João Manoel Herrera Pinheiro, Ricardo V. Godoy and Marcelo Becker (2026). [A Leaf-Level Dataset for Soybean-Cotton Detection and Segmentation](https://doi.org/10.1038/s41597-026-07092-8). *Scientific Data*, **13**, 872. The paper’s data availability statement confirms the dataset license. The license fields inside the annotation file are blank.
+
+The verified archive contains 640 JPEG photographs from São Paulo, Brazil, with 7,221 soybean and 5,190 cotton leaf masks. The [preparation script](soy.py) decodes each COCO run-length record as one leaf, including records marked `iscrowd=1`. We rotated portrait frames clockwise, resized full images to 544 × 408 pixels and sampled the corresponding masks at output pixel centers. Smaller masks took precedence at overlaps. All 12,411 leaf IDs remained represented.
+
+The archive supplies no fixed split or parent plant IDs. All 640 image hashes were distinct. Grayscale thumbnail correlation ≥ 0.70 across rotations, reflections and small translations linked 19 similar photos into eight groups. We kept each group intact and stratified by crop composition, yielding 480 training, 80 validation and 80 test photos. Independence across dates or farms remains unverified.
+
+## Photographs in the browser
+
+The three examples come from validation partitions. The [maize row](row.png) and [dense weeds](../figures/maize.png) use WeedsGalore tiles `2023-06-06_0463` and `2023-06-15_0956`. We combined the three RGB bands and rounded their values after dividing by 257. The [broad leaves](cotton.png) example uses SoyCotton photograph `134dc001-de71-456f-88e8-28f3a2de2382.jpg` resized to 544 × 408 pixels. We saved these adaptations as PNGs. The browser draws all overlays from the released models.
+
+## Verify the source archives
+
+The preparation scripts check these SHA-256 digests before decoding the data.
+
+| Source ZIP | SHA-256 |
+|---|---|
+| [weedsgalore-dataset.zip](https://doidata.gfz.de/weedsgalore_e_celikkan_2024/weedsgalore-dataset.zip) | `5d8395c274d990cd8fbfa728445f65c398be2b5d777bd5145eb9ae5ca4d9b68c` |
+| [SoyCotton.zip](https://ndownloader.figshare.com/files/52692680) | `77468a0f5ae6f1a8e21bb80242ddb5007c79e9062276b1358ae056ef359ec770` |
+
+When sharing these materials, credit Konlavach Mengsuwan and the relevant source authors above, retain source links and modification notices, link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and describe any further changes. Avoid implying endorsement by either research group. The files are supplied without warranty.

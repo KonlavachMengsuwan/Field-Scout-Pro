@@ -2,6 +2,8 @@
 
 *Field Scout Pro v1.1 · Tiny weed detection, the v1.0 field study and the public browser analyzer*
 
+The [seven-view browser study](../seven/README.md) describes the separate networks trained on WeedsGalore and SoyCotton v3, the additional leaf outlines and the evaluation of parent links.
+
 [v1.1 study](#v11-tiny-weed-study) · [Data](#image-sources-and-annotations) · [Field models](#plant-and-leaf-analysis) · [Field evaluation](#paired-field-evaluation) · [Browser analysis](#semantic-segmentation-in-the-public-analyzer) · [Reproducibility](#reproducibility-and-data-access) · [Technical supplement](model-specifications.md) · [Results and Discussion](results-and-discussion.md)
 
 ## Study design

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#103e33">
+<title>Seven views · Field Scout Pro</title>
+<meta name="description" content="Detect maize and weeds, outline visible leaves and inspect parent plants in your own field photo. Seven views run in the browser with no separate model kit.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23103e33'/%3E%3Cpath fill='%23ddf49d' d='M18 29Q3 28 5 13Q21 13 18 29M20 24Q17 5 35 6Q36 24 20 24'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="seven/field.css">
+<script src="seven/ui.js" defer></script>
+</head>
+<body>
+<header><nav>
+<a class="brand" href="index.html"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#d9ef9a" d="M16 27Q2 26 3 12Q18 12 16 27M18 22Q15 4 33 4Q34 22 18 22"/><path stroke="#d9ef9a" fill="none" stroke-width="2" d="M16 32Q15 21 24 15"/></svg>Field Scout Pro</a>
+<div class="links"><a href="analyze.html">Cover analyzer</a><a href="index.html#study">v1.1 study</a><a href="#about">How it works</a><a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/tree/main/seven">GitHub ↗</a></div>
+</nav></header>
+<main>
+<section class="top">
+<div><div class="over">Live analysis &nbsp; / &nbsp; On this device</div>
+<h1>Seven views of your field</h1>
+<p>Choose an overhead photo of maize and weeds to inspect plants, trace leaves and see how they connect.</p></div>
+<div class="openPanel"><input id="file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+<button id="open" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M3 15v4a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-4"/></svg>Open field photo</button>
+<small>Your photo stays in this tab.</small></div>
+</section>
+<div class="sourceRow">
+<div><label for="domain">Field type</label>
+<select id="domain"><option value="field">Maize &amp; weeds · 7 views</option><option value="soy">Soybean &amp; cotton · leaves only</option></select></div>
+<div class="samples" aria-label="Sample photos"><span>Try a sample</span>
+<button data-photo="row">Maize row</button><button data-photo="dense">Dense weeds</button><button data-photo="cotton">Broad leaves</button></div>
+</div>
+<p id="error" role="alert" hidden></p>
+<section class="desk" aria-label="Image workspace">
+<div class="modes">
+<div class="over">View</div>
+<div id="views" role="group" aria-label="Analysis view">
+<button data-view="plants"><span>01</span>Plant detection</button>
+<button data-view="boxes"><span>02</span>Leaf detection</button>
+<button data-view="semantic"><span>03</span>Semantic mask</button>
+<button data-view="panoptic"><span>04</span>Plant instances</button>
+<button data-view="leaves"><span>05</span>Leaf instances</button>
+<button data-view="links"><span>06</span>Class-agnostic links</button>
+<button data-view="hier"><span>07</span>Plants &amp; leaves</button>
+</div>
+<div class="asideNote" id="scope"></div>
+</div>
+<div class="work">
+<div class="workHeading"><h2 id="viewTitle">Plants &amp; leaves</h2><button id="original" aria-pressed="false" disabled>Original</button></div>
+<div class="viewport" id="frame">
+<canvas id="photo" width="600" height="600" aria-label="Prediction overlay. Use the plant or leaf selector below to inspect an object."></canvas>
+<div class="loading" id="loading" role="status">Preparing the browser models…</div>
+</div>
+<div class="tools"><label>Opacity <input id="opacity" type="range" min="0" max="100" value="65" aria-label="Overlay opacity"></label>
+<div><button id="minus" aria-label="Zoom out" disabled>−</button><button id="fit" disabled>Fit</button><button id="plus" aria-label="Zoom in" disabled>+</button></div></div>
+<div id="caption" class="caption"></div>
+</div>
+<aside>
+<div class="over">Photo summary</div>
+<div id="summary" aria-live="polite"></div>
+<p id="key"></p>
+<div class="divider"></div>
+<label id="selectLabel" class="over" for="item">Inspect a plant</label>
+<div class="picker"><select id="item" disabled><option>All plants</option></select><button id="next" aria-label="Inspect next instance" disabled>→</button></div>
+<p id="detail" aria-live="polite">Select a plant in the photo or use this list.</p>
+<div class="divider"></div>
+<label class="over" for="output">Export</label>
+<select id="output">
+<option value="view">Current view · PNG</option>
+<option value="csv">Counts &amp; measurements · CSV</option>
+<option value="labels">Class &amp; instance IDs · PNG</option>
+<option value="json">Hierarchy &amp; geometry · JSON</option>
+</select>
+<button id="save" disabled>Save result ↓</button><small id="exportHelp"></small>
+</aside>
+</section>
+<div class="explain"><h3 id="whyTitle">Hierarchical panoptic segmentation</h3><p id="why"></p></div>
+<section id="about">
+<div class="over">Research notes &nbsp; / &nbsp; Seven views</div>
+<h2>What can this photo tell you?</h2>
+<div class="notes">
+<div><h3>Choose a comparable view</h3><p>For all seven tasks, use a close, straight-down view of young maize with weeds. The training images span roughly 1.5 m. Distant landscape photos and unfamiliar crops can give misleading results. The soybean and cotton option supports two leaf views only.</p></div>
+<div><h3>Check the outlines</h3><p>A plant can be split into several masks, or two plants can merge. Leaf links are experimental. Tiny leaves, overlapping plants and shaded areas are especially hard to resolve. These predictions are for field inspection and research.</p></div>
+<div><h3>Keep your photo local</h3><p>Drop a JPEG, PNG or WebP up to 32 MB and 50 megapixels. Your browser loads small model files automatically. It sends no photos, filenames or predictions to a server. Images are resized for analysis. Exports refer to that grid.</p></div>
+</div>
+<details><summary>How the seven views were trained and tested</summary>
+<p>We trained a plant network and a leaf network from scratch on openly licensed photos. We then adapted our own leaf network to maize and weeds using 203 AI-assisted leaf outlines. They are separate from the v1.1 YOLO detector. The seven-view tool estimates maize, weed and visible leaf instances. It does not identify the twelve weed species or reproduce the full model kit’s settings.</p>
+<p id="testNote">On 26 held-out maize field photos, predicted masks overlapped the labeled area by 66.4% for maize and 71.1% for weeds (intersection over union). Individual plants were harder to separate. Plant mask F1 was 49.7% at 0.50 IoU. In a separate exploratory check, 29 of 47 selected leaf points were assigned to the correct plant. These points favor conspicuous leaves and cannot establish accuracy for the whole field.</p>
+<p><a href="guide.html#seven">Training and test results</a> · <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/blob/main/seven/README.md">Reproduce the study ↗</a> · <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/blob/main/seven/SOURCES.md">Data sources, changes and terms ↗</a></p>
+</details>
+</section>
+</main>
+<footer><div><b>Field Scout Pro</b> · Konlavach Mengsuwan
+<p>Training data and validation examples from <a href="https://github.com/GFZ/weedsgalore">WeedsGalore</a> (Celikkan et al., 2025) and <a href="https://doi.org/10.6084/m9.figshare.28466636.v3">SoyCotton v3</a> (Segreto et al.). RGB conversions, resized sample photos and these new model weights under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/blob/main/seven/SOURCES.md">Full credits</a>.</p></div></footer>
+</body></html>
