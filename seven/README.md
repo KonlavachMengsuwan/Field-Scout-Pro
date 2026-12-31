@@ -2,6 +2,8 @@
 
 [Open the browser tool](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) · [Page source](../field.html) · [Training code](train.py) · [Evaluation code](evaluate.cjs) · [Credits and reuse](SOURCES.md)
 
+**Updated leaf matching.** [Open the paired comparison and experiment plan](association/README.md) for the new weights and field results. Choose **Original** in the field tool to reproduce the first release described below. The soybean and cotton mode is unchanged.
+
 **How many plants are visible, and which leaves belong to each plant?** The maize and weed tool combines two compact networks to answer those questions from an RGB photograph. A separate mode outlines individual soybean and cotton leaves. The browser runs inference on the visitor’s device.
 
 This is an independent research pipeline. It uses no checkpoints from the full Field Scout Pro v1.1 detector. Its training data, labels and evaluation differ from the [v1.1 tiny weed study](../docs/materials-and-methods.md#v11-tiny-weed-study). The accuracy estimates from that study do not transfer to these models.

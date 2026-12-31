@@ -2,7 +2,7 @@
 
 Field Scout Pro is a research project by Konlavach Mengsuwan. This public companion contains application code, the v1.0 and v1.1 training pipelines, analysis scripts, anonymized counts, visual examples and documentation. No general license has been assigned to the original project material here. Public access alone does not grant permission to redistribute that material. The specific licenses below continue to apply to third-party material.
 
-The new [seven-view tool](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) uses only WeedsGalore and SoyCotton v3. The three new model weight files, sample adaptations and derived data have [separate CC BY 4.0 terms and source credits](../seven/SOURCES.md). This grant covers the specified new materials only.
+The new [seven-view tool](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) uses only WeedsGalore and SoyCotton v3. The three original browser model weights, [four leaf-matching candidates](../seven/association/README.md), sample adaptations, additional landmark annotations and derived data have [separate CC BY 4.0 terms and source credits](../seven/SOURCES.md). This grant covers the specified new materials only.
 
 ## Browser photo analyzer
 

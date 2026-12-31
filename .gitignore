@@ -11,6 +11,10 @@
 !seven/field.f16
 !seven/soy.f16
 !seven/blade.f16
+!seven/association/A/parent.f16
+!seven/association/B/parent.f16
+!seven/association/C/parent.f16
+!seven/association/D/leaves.f16
 *.engine
 *.safetensors
 *.zip

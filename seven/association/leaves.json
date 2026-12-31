@@ -1,0 +1,227 @@
+{
+  "split": "leaves",
+  "photos": 26,
+  "selected": "B/4/broadJoin/D",
+  "scores": {
+    "field/1/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 15,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 106,
+        "success": 80
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 44,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 48
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399948,
+        "correct": 194534,
+        "tinyWeeds": 1494,
+        "tinyMatched": 756
+      },
+      "overlap": 0.3513537,
+      "pointRate": 0.5648855,
+      "pairRate": 0.4761905,
+      "mask": 0.5706989,
+      "box": 0.5976318,
+      "maskPQ": 0.3915997,
+      "maizeMask": 0.7028902,
+      "weedMask": 0.5374782,
+      "tinyRecall": 0.5060241,
+      "mae": 17.4230769,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.5011681
+    },
+    "field/1/original/D": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 128,
+        "noMatch": 17,
+        "correct": 105,
+        "pairs": 168,
+        "distinct": 149,
+        "success": 113
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 76,
+        "noMatch": 13,
+        "correct": 61,
+        "pairs": 87,
+        "distinct": 72,
+        "success": 52
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 52,
+        "noMatch": 4,
+        "correct": 44,
+        "pairs": 81,
+        "distinct": 77,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 661072,
+        "correct": 321639,
+        "tinyWeeds": 1494,
+        "tinyMatched": 756
+      },
+      "overlap": 0.470073,
+      "pointRate": 0.8015267,
+      "pairRate": 0.672619,
+      "mask": 0.5706989,
+      "box": 0.5976318,
+      "maskPQ": 0.3915997,
+      "maizeMask": 0.7028902,
+      "weedMask": 0.5374782,
+      "tinyRecall": 0.5060241,
+      "mae": 17.4230769,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.6568435
+    },
+    "B/4/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 84,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 93
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 43,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399360,
+        "correct": 243096,
+        "tinyWeeds": 1494,
+        "tinyMatched": 761
+      },
+      "overlap": 0.4392962,
+      "pointRate": 0.6412214,
+      "pairRate": 0.5535714,
+      "mask": 0.6183688,
+      "box": 0.6459453,
+      "maskPQ": 0.4278069,
+      "maizeMask": 0.7739802,
+      "weedMask": 0.5765125,
+      "tinyRecall": 0.5093708,
+      "mae": 17.6538462,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.5743533
+    },
+    "B/4/broadJoin/D": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 128,
+        "noMatch": 10,
+        "correct": 117,
+        "pairs": 168,
+        "distinct": 148,
+        "success": 132
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 76,
+        "noMatch": 10,
+        "correct": 65,
+        "pairs": 87,
+        "distinct": 72,
+        "success": 56
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 52,
+        "noMatch": 0,
+        "correct": 52,
+        "pairs": 81,
+        "distinct": 76,
+        "success": 76
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 662801,
+        "correct": 386984,
+        "tinyWeeds": 1494,
+        "tinyMatched": 761
+      },
+      "overlap": 0.5648606,
+      "pointRate": 0.8931298,
+      "pairRate": 0.7857143,
+      "mask": 0.6183688,
+      "box": 0.6459453,
+      "maskPQ": 0.4278069,
+      "maizeMask": 0.7739802,
+      "weedMask": 0.5765125,
+      "tinyRecall": 0.5093708,
+      "mae": 17.6538462,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.7456699
+    }
+  }
+}

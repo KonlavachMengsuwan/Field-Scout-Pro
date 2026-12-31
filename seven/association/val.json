@@ -1,0 +1,4627 @@
+{
+  "split": "val",
+  "photos": 26,
+  "selected": "B/4/broadJoin",
+  "scores": {
+    "field/1/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 15,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 106,
+        "success": 80
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 44,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 48
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399948,
+        "correct": 194534,
+        "tinyWeeds": 1494,
+        "tinyMatched": 756
+      },
+      "overlap": 0.3513537,
+      "pointRate": 0.5648855,
+      "pairRate": 0.4761905,
+      "mask": 0.5706989,
+      "box": 0.5976318,
+      "maskPQ": 0.3915997,
+      "maizeMask": 0.7028902,
+      "weedMask": 0.5374782,
+      "tinyRecall": 0.5060241,
+      "mae": 17.4230769,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.5011681
+    },
+    "field/1/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 15,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 106,
+        "success": 80
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 44,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 48
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399899,
+        "correct": 196459,
+        "tinyWeeds": 1494,
+        "tinyMatched": 755
+      },
+      "overlap": 0.3548462,
+      "pointRate": 0.5648855,
+      "pairRate": 0.4761905,
+      "mask": 0.5725581,
+      "box": 0.5986047,
+      "maskPQ": 0.392877,
+      "maizeMask": 0.7028902,
+      "weedMask": 0.539738,
+      "tinyRecall": 0.5053548,
+      "mae": 17.4615385,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.5022384
+    },
+    "field/1/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 25,
+        "correct": 61,
+        "pairs": 168,
+        "distinct": 107,
+        "success": 58
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 16,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 46,
+        "success": 27
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 27,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 31
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398729,
+        "correct": 164286,
+        "tinyWeeds": 1494,
+        "tinyMatched": 770
+      },
+      "overlap": 0.2970489,
+      "pointRate": 0.4656489,
+      "pairRate": 0.3452381,
+      "mask": 0.5058681,
+      "box": 0.5374342,
+      "maskPQ": 0.3406868,
+      "maizeMask": 0.5121528,
+      "weedMask": 0.5039578,
+      "tinyRecall": 0.5153949,
+      "mae": 33,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.40987
+    },
+    "field/1/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 17,
+        "correct": 75,
+        "pairs": 168,
+        "distinct": 106,
+        "success": 88
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 44,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 62
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400173,
+        "correct": 192479,
+        "tinyWeeds": 1494,
+        "tinyMatched": 727
+      },
+      "overlap": 0.3475715,
+      "pointRate": 0.5725191,
+      "pairRate": 0.5238095,
+      "mask": 0.563716,
+      "box": 0.5812257,
+      "maskPQ": 0.3871675,
+      "maizeMask": 0.6884481,
+      "weedMask": 0.5308756,
+      "tinyRecall": 0.4866131,
+      "mae": 19.8461538,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.5135915
+    },
+    "field/1/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 15,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 106,
+        "success": 85
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 44,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 53
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399913,
+        "correct": 196566,
+        "tinyWeeds": 1494,
+        "tinyMatched": 749
+      },
+      "overlap": 0.355035,
+      "pointRate": 0.5801527,
+      "pairRate": 0.5059524,
+      "mask": 0.573165,
+      "box": 0.5993455,
+      "maskPQ": 0.3934455,
+      "maizeMask": 0.7053364,
+      "weedMask": 0.5398126,
+      "tinyRecall": 0.5013387,
+      "mae": 17.5384615,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.5151815
+    },
+    "field/1/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 21,
+        "correct": 68,
+        "pairs": 168,
+        "distinct": 105,
+        "success": 70
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 12,
+        "correct": 37,
+        "pairs": 87,
+        "distinct": 44,
+        "success": 27
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 31,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 43
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398985,
+        "correct": 168959,
+        "tinyWeeds": 1494,
+        "tinyMatched": 775
+      },
+      "overlap": 0.3054275,
+      "pointRate": 0.519084,
+      "pairRate": 0.4166667,
+      "mask": 0.5234732,
+      "box": 0.5484005,
+      "maskPQ": 0.3549291,
+      "maizeMask": 0.5265957,
+      "weedMask": 0.5225176,
+      "tinyRecall": 0.5187416,
+      "mae": 28.7692308,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.4516262
+    },
+    "field/1/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 17,
+        "correct": 72,
+        "pairs": 168,
+        "distinct": 105,
+        "success": 76
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 12,
+        "correct": 37,
+        "pairs": 87,
+        "distinct": 44,
+        "success": 27
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 35,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 49
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399476,
+        "correct": 194870,
+        "tinyWeeds": 1494,
+        "tinyMatched": 744
+      },
+      "overlap": 0.3521106,
+      "pointRate": 0.5496183,
+      "pairRate": 0.452381,
+      "mask": 0.5475771,
+      "box": 0.5651982,
+      "maskPQ": 0.3731326,
+      "maizeMask": 0.5605214,
+      "weedMask": 0.5435661,
+      "tinyRecall": 0.497992,
+      "mae": 21.3076923,
+      "iou": {
+        "background": 0.9768537,
+        "maize": 0.6601412,
+        "weed": 0.685162
+      },
+      "objective": 0.4853992
+    },
+    "field/2/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 17,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 84
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 13,
+        "correct": 38,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398014,
+        "correct": 195317,
+        "tinyWeeds": 1494,
+        "tinyMatched": 760
+      },
+      "overlap": 0.3533851,
+      "pointRate": 0.5648855,
+      "pairRate": 0.5,
+      "mask": 0.5843287,
+      "box": 0.6063067,
+      "maskPQ": 0.4034581,
+      "maizeMask": 0.7001167,
+      "weedMask": 0.5545209,
+      "tinyRecall": 0.5087015,
+      "mae": 17.9230769,
+      "iou": {
+        "background": 0.9769272,
+        "maize": 0.6558976,
+        "weed": 0.6905712
+      },
+      "objective": 0.5102527
+    },
+    "field/2/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 17,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 84
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 13,
+        "correct": 38,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398026,
+        "correct": 195434,
+        "tinyWeeds": 1494,
+        "tinyMatched": 759
+      },
+      "overlap": 0.3535929,
+      "pointRate": 0.5648855,
+      "pairRate": 0.5,
+      "mask": 0.5844683,
+      "box": 0.6064516,
+      "maskPQ": 0.4036663,
+      "maizeMask": 0.7001167,
+      "weedMask": 0.5546875,
+      "tinyRecall": 0.5080321,
+      "mae": 17.9615385,
+      "iou": {
+        "background": 0.9769272,
+        "maize": 0.6558976,
+        "weed": 0.6905712
+      },
+      "objective": 0.5103222
+    },
+    "field/2/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 20,
+        "correct": 70,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 74
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 16,
+        "correct": 35,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 25
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 35,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 49
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397495,
+        "correct": 196448,
+        "tinyWeeds": 1494,
+        "tinyMatched": 794
+      },
+      "overlap": 0.3555984,
+      "pointRate": 0.5343511,
+      "pairRate": 0.4404762,
+      "mask": 0.5666739,
+      "box": 0.5917441,
+      "maskPQ": 0.387544,
+      "maizeMask": 0.6163022,
+      "weedMask": 0.5528859,
+      "tinyRecall": 0.5314592,
+      "mae": 21.5,
+      "iou": {
+        "background": 0.9769272,
+        "maize": 0.6558976,
+        "weed": 0.6905712
+      },
+      "objective": 0.4815964
+    },
+    "field/2/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 22,
+        "correct": 70,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 78
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398086,
+        "correct": 174730,
+        "tinyWeeds": 1494,
+        "tinyMatched": 740
+      },
+      "overlap": 0.3161166,
+      "pointRate": 0.5343511,
+      "pairRate": 0.4642857,
+      "mask": 0.5681485,
+      "box": 0.5832926,
+      "maskPQ": 0.3918537,
+      "maizeMask": 0.6962617,
+      "weedMask": 0.5342804,
+      "tinyRecall": 0.4953146,
+      "mae": 20.6153846,
+      "iou": {
+        "background": 0.9769272,
+        "maize": 0.6558976,
+        "weed": 0.6905712
+      },
+      "objective": 0.4799474
+    },
+    "field/2/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 17,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 84
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 13,
+        "correct": 38,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398026,
+        "correct": 195394,
+        "tinyWeeds": 1494,
+        "tinyMatched": 756
+      },
+      "overlap": 0.3535206,
+      "pointRate": 0.5648855,
+      "pairRate": 0.5,
+      "mask": 0.5849916,
+      "box": 0.6075282,
+      "maskPQ": 0.4040661,
+      "maizeMask": 0.7025761,
+      "weedMask": 0.5547181,
+      "tinyRecall": 0.5060241,
+      "mae": 17.9615385,
+      "iou": {
+        "background": 0.9769272,
+        "maize": 0.6558976,
+        "weed": 0.6905712
+      },
+      "objective": 0.5104124
+    },
+    "field/2/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 20,
+        "correct": 70,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 74
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 16,
+        "correct": 35,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 25
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 35,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 49
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397520,
+        "correct": 197357,
+        "tinyWeeds": 1494,
+        "tinyMatched": 796
+      },
+      "overlap": 0.3572357,
+      "pointRate": 0.5343511,
+      "pairRate": 0.4404762,
+      "mask": 0.5765687,
+      "box": 0.5998245,
+      "maskPQ": 0.3955377,
+      "maizeMask": 0.622,
+      "weedMask": 0.5637999,
+      "tinyRecall": 0.5327979,
+      "mae": 21.1538462,
+      "iou": {
+        "background": 0.9769272,
+        "maize": 0.6558976,
+        "weed": 0.6905712
+      },
+      "objective": 0.4839028
+    },
+    "field/2/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 16,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 80
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 16,
+        "correct": 35,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 25
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 39,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 55
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397697,
+        "correct": 206909,
+        "tinyWeeds": 1494,
+        "tinyMatched": 758
+      },
+      "overlap": 0.3744658,
+      "pointRate": 0.5648855,
+      "pairRate": 0.4761905,
+      "mask": 0.5830864,
+      "box": 0.6040574,
+      "maskPQ": 0.4014371,
+      "maizeMask": 0.6541667,
+      "weedMask": 0.5631748,
+      "tinyRecall": 0.5073628,
+      "mae": 19.2692308,
+      "iou": {
+        "background": 0.9769272,
+        "maize": 0.6558976,
+        "weed": 0.6905712
+      },
+      "objective": 0.508268
+    },
+    "field/4/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 21,
+        "correct": 71,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 82
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 37,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398424,
+        "correct": 192471,
+        "tinyWeeds": 1494,
+        "tinyMatched": 748
+      },
+      "overlap": 0.3481067,
+      "pointRate": 0.5419847,
+      "pairRate": 0.4880952,
+      "mask": 0.5781626,
+      "box": 0.6022126,
+      "maskPQ": 0.4004806,
+      "maizeMask": 0.6901408,
+      "weedMask": 0.5493043,
+      "tinyRecall": 0.5006693,
+      "mae": 18.5384615,
+      "iou": {
+        "background": 0.9769855,
+        "maize": 0.6565409,
+        "weed": 0.6922304
+      },
+      "objective": 0.4969723
+    },
+    "field/4/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 21,
+        "correct": 71,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 82
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 37,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398450,
+        "correct": 193595,
+        "tinyWeeds": 1494,
+        "tinyMatched": 748
+      },
+      "overlap": 0.3501314,
+      "pointRate": 0.5419847,
+      "pairRate": 0.4880952,
+      "mask": 0.5791246,
+      "box": 0.6036556,
+      "maskPQ": 0.4011859,
+      "maizeMask": 0.6901408,
+      "weedMask": 0.5505142,
+      "tinyRecall": 0.5006693,
+      "mae": 18.5384615,
+      "iou": {
+        "background": 0.9769855,
+        "maize": 0.6565409,
+        "weed": 0.6922304
+      },
+      "objective": 0.4975697
+    },
+    "field/4/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 13,
+        "correct": 78,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 85
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 50
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398081,
+        "correct": 201397,
+        "tinyWeeds": 1494,
+        "tinyMatched": 789
+      },
+      "overlap": 0.3643635,
+      "pointRate": 0.5954198,
+      "pairRate": 0.5059524,
+      "mask": 0.5689844,
+      "box": 0.6027638,
+      "maskPQ": 0.3905107,
+      "maizeMask": 0.6364573,
+      "weedMask": 0.5507246,
+      "tinyRecall": 0.5281124,
+      "mae": 19.6538462,
+      "iou": {
+        "background": 0.9769855,
+        "maize": 0.6565409,
+        "weed": 0.6922304
+      },
+      "objective": 0.5215546
+    },
+    "field/4/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 22,
+        "correct": 70,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 78
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398513,
+        "correct": 175242,
+        "tinyWeeds": 1494,
+        "tinyMatched": 735
+      },
+      "overlap": 0.3169205,
+      "pointRate": 0.5343511,
+      "pairRate": 0.4642857,
+      "mask": 0.5656863,
+      "box": 0.5877451,
+      "maskPQ": 0.3919048,
+      "maizeMask": 0.6901408,
+      "weedMask": 0.5328377,
+      "tinyRecall": 0.4919679,
+      "mae": 20.7692308,
+      "iou": {
+        "background": 0.9769855,
+        "maize": 0.6565409,
+        "weed": 0.6922304
+      },
+      "objective": 0.4796157
+    },
+    "field/4/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 21,
+        "correct": 71,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 82
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 4,
+        "correct": 37,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398450,
+        "correct": 194014,
+        "tinyWeeds": 1494,
+        "tinyMatched": 747
+      },
+      "overlap": 0.3508892,
+      "pointRate": 0.5419847,
+      "pairRate": 0.4880952,
+      "mask": 0.5801012,
+      "box": 0.6041918,
+      "maskPQ": 0.4018565,
+      "maizeMask": 0.693302,
+      "weedMask": 0.5509091,
+      "tinyRecall": 0.5,
+      "mae": 18.6538462,
+      "iou": {
+        "background": 0.9769855,
+        "maize": 0.6565409,
+        "weed": 0.6922304
+      },
+      "objective": 0.4979165
+    },
+    "field/4/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 13,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 90
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 55
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398124,
+        "correct": 202231,
+        "tinyWeeds": 1494,
+        "tinyMatched": 790
+      },
+      "overlap": 0.3658581,
+      "pointRate": 0.610687,
+      "pairRate": 0.5357143,
+      "mask": 0.580429,
+      "box": 0.6121537,
+      "maskPQ": 0.400133,
+      "maizeMask": 0.6397516,
+      "weedMask": 0.5641026,
+      "tinyRecall": 0.5287818,
+      "mae": 18.9230769,
+      "iou": {
+        "background": 0.9769855,
+        "maize": 0.6565409,
+        "weed": 0.6922304
+      },
+      "objective": 0.5369264
+    },
+    "field/4/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 85,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 96
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398227,
+        "correct": 212629,
+        "tinyWeeds": 1494,
+        "tinyMatched": 745
+      },
+      "overlap": 0.3846334,
+      "pointRate": 0.648855,
+      "pairRate": 0.5714286,
+      "mask": 0.5818686,
+      "box": 0.6100833,
+      "maskPQ": 0.4017927,
+      "maizeMask": 0.6645435,
+      "weedMask": 0.5588409,
+      "tinyRecall": 0.4986613,
+      "mae": 18.0769231,
+      "iou": {
+        "background": 0.9769855,
+        "maize": 0.6565409,
+        "weed": 0.6922304
+      },
+      "objective": 0.5632568
+    },
+    "A/1/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 12,
+        "correct": 79,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 86
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 45,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 38
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 48
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400820,
+        "correct": 211835,
+        "tinyWeeds": 1494,
+        "tinyMatched": 753
+      },
+      "overlap": 0.3823005,
+      "pointRate": 0.6030534,
+      "pairRate": 0.5119048,
+      "mask": 0.5660546,
+      "box": 0.5965069,
+      "maskPQ": 0.3858379,
+      "maizeMask": 0.7062635,
+      "weedMask": 0.5293785,
+      "tinyRecall": 0.5040161,
+      "mae": 20.1538462,
+      "iou": {
+        "background": 0.9767139,
+        "maize": 0.6742073,
+        "weed": 0.6923593
+      },
+      "objective": 0.5287159
+    },
+    "A/1/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 82,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 89
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 45,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 38
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 37,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 51
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400655,
+        "correct": 224503,
+        "tinyWeeds": 1494,
+        "tinyMatched": 753
+      },
+      "overlap": 0.4052229,
+      "pointRate": 0.6259542,
+      "pairRate": 0.5297619,
+      "mask": 0.5745257,
+      "box": 0.6084011,
+      "maskPQ": 0.3925094,
+      "maizeMask": 0.720524,
+      "weedMask": 0.5364465,
+      "tinyRecall": 0.5040161,
+      "mae": 19.3846154,
+      "iou": {
+        "background": 0.9767139,
+        "maize": 0.6742073,
+        "weed": 0.6923593
+      },
+      "objective": 0.5474742
+    },
+    "A/1/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 25,
+        "correct": 61,
+        "pairs": 168,
+        "distinct": 111,
+        "success": 61
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 20,
+        "correct": 28,
+        "pairs": 87,
+        "distinct": 50,
+        "success": 17
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 33,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 44
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399513,
+        "correct": 197414,
+        "tinyWeeds": 1494,
+        "tinyMatched": 776
+      },
+      "overlap": 0.3566955,
+      "pointRate": 0.4656489,
+      "pairRate": 0.3630952,
+      "mask": 0.5170811,
+      "box": 0.5591267,
+      "maskPQ": 0.3506235,
+      "maizeMask": 0.539207,
+      "weedMask": 0.5104932,
+      "tinyRecall": 0.519411,
+      "mae": 33.7307692,
+      "iou": {
+        "background": 0.9767139,
+        "maize": 0.6742073,
+        "weed": 0.6923593
+      },
+      "objective": 0.4285062
+    },
+    "A/1/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 13,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 94
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 13,
+        "correct": 39,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 62
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 401357,
+        "correct": 203507,
+        "tinyWeeds": 1494,
+        "tinyMatched": 715
+      },
+      "overlap": 0.367093,
+      "pointRate": 0.610687,
+      "pairRate": 0.5595238,
+      "mask": 0.5658537,
+      "box": 0.5907317,
+      "maskPQ": 0.3885933,
+      "maizeMask": 0.7164887,
+      "weedMask": 0.5268652,
+      "tinyRecall": 0.478581,
+      "mae": 20.3846154,
+      "iou": {
+        "background": 0.9767139,
+        "maize": 0.6742073,
+        "weed": 0.6923593
+      },
+      "objective": 0.5402107
+    },
+    "A/1/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 83,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 92
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 45,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 38
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 38,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 54
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400744,
+        "correct": 226063,
+        "tinyWeeds": 1494,
+        "tinyMatched": 752
+      },
+      "overlap": 0.4080059,
+      "pointRate": 0.6335878,
+      "pairRate": 0.547619,
+      "mask": 0.5804244,
+      "box": 0.6128223,
+      "maskPQ": 0.3970487,
+      "maizeMask": 0.7258772,
+      "weedMask": 0.5422069,
+      "tinyRecall": 0.5033467,
+      "mae": 18.9615385,
+      "iou": {
+        "background": 0.9767139,
+        "maize": 0.6742073,
+        "weed": 0.6923593
+      },
+      "objective": 0.5563465
+    },
+    "A/1/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 21,
+        "correct": 67,
+        "pairs": 168,
+        "distinct": 110,
+        "success": 74
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 20,
+        "correct": 29,
+        "pairs": 87,
+        "distinct": 49,
+        "success": 20
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 38,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 54
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400030,
+        "correct": 208595,
+        "tinyWeeds": 1494,
+        "tinyMatched": 776
+      },
+      "overlap": 0.3767218,
+      "pointRate": 0.5114504,
+      "pairRate": 0.4404762,
+      "mask": 0.5429769,
+      "box": 0.5777778,
+      "maskPQ": 0.3703289,
+      "maizeMask": 0.5779398,
+      "weedMask": 0.5325347,
+      "tinyRecall": 0.519411,
+      "mae": 28.3076923,
+      "iou": {
+        "background": 0.9767139,
+        "maize": 0.6742073,
+        "weed": 0.6923593
+      },
+      "objective": 0.4730664
+    },
+    "A/1/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 10,
+        "correct": 79,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 87
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 10,
+        "correct": 38,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400647,
+        "correct": 232413,
+        "tinyWeeds": 1494,
+        "tinyMatched": 737
+      },
+      "overlap": 0.4195033,
+      "pointRate": 0.6030534,
+      "pairRate": 0.5178571,
+      "mask": 0.56977,
+      "box": 0.5996874,
+      "maskPQ": 0.3898296,
+      "maizeMask": 0.6444662,
+      "weedMask": 0.5477154,
+      "tinyRecall": 0.4933066,
+      "mae": 21.1153846,
+      "iou": {
+        "background": 0.9767139,
+        "maize": 0.6742073,
+        "weed": 0.6923593
+      },
+      "objective": 0.5383877
+    },
+    "A/2/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 12,
+        "correct": 79,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 87
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 35,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399902,
+        "correct": 222568,
+        "tinyWeeds": 1494,
+        "tinyMatched": 770
+      },
+      "overlap": 0.4020034,
+      "pointRate": 0.6030534,
+      "pairRate": 0.5178571,
+      "mask": 0.6073969,
+      "box": 0.6315789,
+      "maskPQ": 0.4184561,
+      "maizeMask": 0.7626728,
+      "weedMask": 0.5671642,
+      "tinyRecall": 0.5153949,
+      "mae": 17.7692308,
+      "iou": {
+        "background": 0.9770394,
+        "maize": 0.6740695,
+        "weed": 0.6977462
+      },
+      "objective": 0.5424131
+    },
+    "A/2/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 12,
+        "correct": 79,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 87
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 35,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399862,
+        "correct": 223871,
+        "tinyWeeds": 1494,
+        "tinyMatched": 770
+      },
+      "overlap": 0.4043715,
+      "pointRate": 0.6030534,
+      "pairRate": 0.5178571,
+      "mask": 0.6087782,
+      "box": 0.6339265,
+      "maskPQ": 0.4193498,
+      "maizeMask": 0.7626728,
+      "weedMask": 0.5688676,
+      "tinyRecall": 0.5153949,
+      "mae": 17.8076923,
+      "iou": {
+        "background": 0.9770394,
+        "maize": 0.6740695,
+        "weed": 0.6977462
+      },
+      "objective": 0.5431629
+    },
+    "A/2/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 16,
+        "correct": 71,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 71
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 37,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 23
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 48
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399121,
+        "correct": 217874,
+        "tinyWeeds": 1494,
+        "tinyMatched": 793
+      },
+      "overlap": 0.3938029,
+      "pointRate": 0.5419847,
+      "pairRate": 0.422619,
+      "mask": 0.5702036,
+      "box": 0.5984995,
+      "maskPQ": 0.3903344,
+      "maizeMask": 0.6540755,
+      "weedMask": 0.547144,
+      "tinyRecall": 0.5307898,
+      "mae": 23.9615385,
+      "iou": {
+        "background": 0.9770394,
+        "maize": 0.6740695,
+        "weed": 0.6977462
+      },
+      "objective": 0.4881507
+    },
+    "A/2/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 26,
+        "correct": 66,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 73
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 47
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400061,
+        "correct": 178879,
+        "tinyWeeds": 1494,
+        "tinyMatched": 736
+      },
+      "overlap": 0.3230458,
+      "pointRate": 0.5038168,
+      "pairRate": 0.4345238,
+      "mask": 0.5749386,
+      "box": 0.5995086,
+      "maskPQ": 0.3968094,
+      "maizeMask": 0.7330961,
+      "weedMask": 0.5336226,
+      "tinyRecall": 0.4926372,
+      "mae": 20.8461538,
+      "iou": {
+        "background": 0.9770394,
+        "maize": 0.6740695,
+        "weed": 0.6977462
+      },
+      "objective": 0.4645637
+    },
+    "A/2/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 12,
+        "correct": 79,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 87
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 35,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399871,
+        "correct": 223937,
+        "tinyWeeds": 1494,
+        "tinyMatched": 768
+      },
+      "overlap": 0.4044875,
+      "pointRate": 0.6030534,
+      "pairRate": 0.5178571,
+      "mask": 0.6111641,
+      "box": 0.6388359,
+      "maskPQ": 0.4214393,
+      "maizeMask": 0.7662037,
+      "weedMask": 0.5709135,
+      "tinyRecall": 0.5140562,
+      "mae": 18,
+      "iou": {
+        "background": 0.9770394,
+        "maize": 0.6740695,
+        "weed": 0.6977462
+      },
+      "objective": 0.5436633
+    },
+    "A/2/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 13,
+        "correct": 75,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 79
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 28
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 35,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 51
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399397,
+        "correct": 230706,
+        "tinyWeeds": 1494,
+        "tinyMatched": 795
+      },
+      "overlap": 0.4168925,
+      "pointRate": 0.5725191,
+      "pairRate": 0.4702381,
+      "mask": 0.5940813,
+      "box": 0.6179329,
+      "maskPQ": 0.4088333,
+      "maizeMask": 0.6919918,
+      "weedMask": 0.5672482,
+      "tinyRecall": 0.5321285,
+      "mae": 21.1538462,
+      "iou": {
+        "background": 0.9770394,
+        "maize": 0.6740695,
+        "weed": 0.6977462
+      },
+      "objective": 0.520136
+    },
+    "A/2/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 85
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 28
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 40,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 57
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399628,
+        "correct": 245956,
+        "tinyWeeds": 1494,
+        "tinyMatched": 753
+      },
+      "overlap": 0.4443569,
+      "pointRate": 0.610687,
+      "pairRate": 0.5059524,
+      "mask": 0.6005054,
+      "box": 0.6207213,
+      "maskPQ": 0.4139813,
+      "maizeMask": 0.742246,
+      "weedMask": 0.561732,
+      "tinyRecall": 0.5040161,
+      "mae": 18.8076923,
+      "iou": {
+        "background": 0.9770394,
+        "maize": 0.6740695,
+        "weed": 0.6977462
+      },
+      "objective": 0.549201
+    },
+    "A/4/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 12,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 91
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400138,
+        "correct": 215508,
+        "tinyWeeds": 1494,
+        "tinyMatched": 759
+      },
+      "overlap": 0.3891687,
+      "pointRate": 0.610687,
+      "pairRate": 0.5416667,
+      "mask": 0.6013919,
+      "box": 0.6268299,
+      "maskPQ": 0.4161502,
+      "maizeMask": 0.7558685,
+      "weedMask": 0.5616893,
+      "tinyRecall": 0.5080321,
+      "mae": 18.2692308,
+      "iou": {
+        "background": 0.9771113,
+        "maize": 0.6746706,
+        "weed": 0.6988168
+      },
+      "objective": 0.5472692
+    },
+    "A/4/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 12,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 91
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400193,
+        "correct": 218424,
+        "tinyWeeds": 1494,
+        "tinyMatched": 759
+      },
+      "overlap": 0.3944149,
+      "pointRate": 0.610687,
+      "pairRate": 0.5416667,
+      "mask": 0.6039366,
+      "box": 0.6279405,
+      "maskPQ": 0.4177971,
+      "maizeMask": 0.7558685,
+      "weedMask": 0.5648763,
+      "tinyRecall": 0.5080321,
+      "mae": 18.3076923,
+      "iou": {
+        "background": 0.9771113,
+        "maize": 0.6746706,
+        "weed": 0.6988168
+      },
+      "objective": 0.5488274
+    },
+    "A/4/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 15,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 78
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 10,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 28
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 50
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399603,
+        "correct": 218482,
+        "tinyWeeds": 1494,
+        "tinyMatched": 803
+      },
+      "overlap": 0.3947299,
+      "pointRate": 0.5648855,
+      "pairRate": 0.4642857,
+      "mask": 0.5878246,
+      "box": 0.619245,
+      "maskPQ": 0.4036677,
+      "maizeMask": 0.6907963,
+      "weedMask": 0.5602876,
+      "tinyRecall": 0.5374833,
+      "mae": 21.0384615,
+      "iou": {
+        "background": 0.9771113,
+        "maize": 0.6746706,
+        "weed": 0.6988168
+      },
+      "objective": 0.5102922
+    },
+    "A/4/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 26,
+        "correct": 66,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 73
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 47
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400302,
+        "correct": 178622,
+        "tinyWeeds": 1494,
+        "tinyMatched": 736
+      },
+      "overlap": 0.3225115,
+      "pointRate": 0.5038168,
+      "pairRate": 0.4345238,
+      "mask": 0.5744576,
+      "box": 0.5996055,
+      "maskPQ": 0.3973872,
+      "maizeMask": 0.7287933,
+      "weedMask": 0.5343274,
+      "tinyRecall": 0.4926372,
+      "mae": 21.4615385,
+      "iou": {
+        "background": 0.9771113,
+        "maize": 0.6746706,
+        "weed": 0.6988168
+      },
+      "objective": 0.4643606
+    },
+    "A/4/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 84,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 97
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 40,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 62
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400204,
+        "correct": 221694,
+        "tinyWeeds": 1494,
+        "tinyMatched": 759
+      },
+      "overlap": 0.4003156,
+      "pointRate": 0.6412214,
+      "pairRate": 0.577381,
+      "mask": 0.6061627,
+      "box": 0.629273,
+      "maskPQ": 0.4194044,
+      "maizeMask": 0.7567568,
+      "weedMask": 0.567363,
+      "tinyRecall": 0.5080321,
+      "mae": 18.4615385,
+      "iou": {
+        "background": 0.9771113,
+        "maize": 0.6746706,
+        "weed": 0.6988168
+      },
+      "objective": 0.5700684
+    },
+    "A/4/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 9,
+        "correct": 81,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 89
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 41,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 28
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 40,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399723,
+        "correct": 228283,
+        "tinyWeeds": 1494,
+        "tinyMatched": 795
+      },
+      "overlap": 0.4123926,
+      "pointRate": 0.6183206,
+      "pairRate": 0.5297619,
+      "mask": 0.6035874,
+      "box": 0.6331839,
+      "maskPQ": 0.4166869,
+      "maizeMask": 0.7078534,
+      "weedMask": 0.5751783,
+      "tinyRecall": 0.5321285,
+      "mae": 19.4615385,
+      "iou": {
+        "background": 0.9771113,
+        "maize": 0.6746706,
+        "weed": 0.6988168
+      },
+      "objective": 0.5520487
+    },
+    "A/4/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 83,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 92
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 42,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 31
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399952,
+        "correct": 238857,
+        "tinyWeeds": 1494,
+        "tinyMatched": 758
+      },
+      "overlap": 0.4314052,
+      "pointRate": 0.6335878,
+      "pairRate": 0.547619,
+      "mask": 0.6119786,
+      "box": 0.6418084,
+      "maskPQ": 0.4235462,
+      "maizeMask": 0.7599119,
+      "weedMask": 0.5722731,
+      "tinyRecall": 0.5073628,
+      "mae": 18.0384615,
+      "iou": {
+        "background": 0.9771113,
+        "maize": 0.6746706,
+        "weed": 0.6988168
+      },
+      "objective": 0.5673372
+    },
+    "B/1/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 17,
+        "correct": 73,
+        "pairs": 168,
+        "distinct": 106,
+        "success": 75
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 10,
+        "correct": 29,
+        "pairs": 81,
+        "distinct": 59,
+        "success": 40
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400380,
+        "correct": 209719,
+        "tinyWeeds": 1494,
+        "tinyMatched": 762
+      },
+      "overlap": 0.3786321,
+      "pointRate": 0.5572519,
+      "pairRate": 0.4464286,
+      "mask": 0.5745111,
+      "box": 0.6001349,
+      "maskPQ": 0.3926778,
+      "maizeMask": 0.723127,
+      "weedMask": 0.5357143,
+      "tinyRecall": 0.5100402,
+      "mae": 20.1923077,
+      "iou": {
+        "background": 0.9768035,
+        "maize": 0.6761606,
+        "weed": 0.6946862
+      },
+      "objective": 0.4972739
+    },
+    "B/1/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 84
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 49
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400253,
+        "correct": 214049,
+        "tinyWeeds": 1494,
+        "tinyMatched": 757
+      },
+      "overlap": 0.3864939,
+      "pointRate": 0.610687,
+      "pairRate": 0.5,
+      "mask": 0.5758262,
+      "box": 0.6084201,
+      "maskPQ": 0.395003,
+      "maizeMask": 0.7272727,
+      "weedMask": 0.5363766,
+      "tinyRecall": 0.5066934,
+      "mae": 19.4615385,
+      "iou": {
+        "background": 0.9768035,
+        "maize": 0.6761606,
+        "weed": 0.6946862
+      },
+      "objective": 0.5312045
+    },
+    "B/1/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 28,
+        "correct": 61,
+        "pairs": 168,
+        "distinct": 111,
+        "success": 68
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 23,
+        "correct": 27,
+        "pairs": 87,
+        "distinct": 50,
+        "success": 20
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 48
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399122,
+        "correct": 191513,
+        "tinyWeeds": 1494,
+        "tinyMatched": 774
+      },
+      "overlap": 0.3461556,
+      "pointRate": 0.4656489,
+      "pairRate": 0.4047619,
+      "mask": 0.5264664,
+      "box": 0.5657061,
+      "maskPQ": 0.357044,
+      "maizeMask": 0.5735027,
+      "weedMask": 0.5127935,
+      "tinyRecall": 0.5180723,
+      "mae": 31.7307692,
+      "iou": {
+        "background": 0.9768035,
+        "maize": 0.6761606,
+        "weed": 0.6946862
+      },
+      "objective": 0.438692
+    },
+    "B/1/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 17,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 91
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 35,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 29
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 62
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400819,
+        "correct": 194216,
+        "tinyWeeds": 1494,
+        "tinyMatched": 717
+      },
+      "overlap": 0.3505036,
+      "pointRate": 0.5801527,
+      "pairRate": 0.5416667,
+      "mask": 0.5656615,
+      "box": 0.5890078,
+      "maskPQ": 0.3895969,
+      "maizeMask": 0.7089202,
+      "weedMask": 0.5282209,
+      "tinyRecall": 0.4799197,
+      "mae": 19.5384615,
+      "iou": {
+        "background": 0.9768035,
+        "maize": 0.6761606,
+        "weed": 0.6946862
+      },
+      "objective": 0.5217031
+    },
+    "B/1/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 81,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 87
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 37,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400346,
+        "correct": 217912,
+        "tinyWeeds": 1494,
+        "tinyMatched": 753
+      },
+      "overlap": 0.393436,
+      "pointRate": 0.6183206,
+      "pairRate": 0.5178571,
+      "mask": 0.5830089,
+      "box": 0.6132356,
+      "maskPQ": 0.4007198,
+      "maizeMask": 0.7326733,
+      "weedMask": 0.5436669,
+      "tinyRecall": 0.5040161,
+      "mae": 19.3461538,
+      "iou": {
+        "background": 0.9768035,
+        "maize": 0.6761606,
+        "weed": 0.6946862
+      },
+      "objective": 0.5411655
+    },
+    "B/1/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 20,
+        "correct": 68,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 74
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 19,
+        "correct": 30,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 20
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 38,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 54
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399570,
+        "correct": 206644,
+        "tinyWeeds": 1494,
+        "tinyMatched": 766
+      },
+      "overlap": 0.3733534,
+      "pointRate": 0.519084,
+      "pairRate": 0.4404762,
+      "mask": 0.5502331,
+      "box": 0.5828741,
+      "maskPQ": 0.3762768,
+      "maizeMask": 0.6089385,
+      "weedMask": 0.5329308,
+      "tinyRecall": 0.5127175,
+      "mae": 26.8461538,
+      "iou": {
+        "background": 0.9768035,
+        "maize": 0.6761606,
+        "weed": 0.6946862
+      },
+      "objective": 0.4765157
+    },
+    "B/1/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 14,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 87
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 14,
+        "correct": 35,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 400119,
+        "correct": 229860,
+        "tinyWeeds": 1494,
+        "tinyMatched": 741
+      },
+      "overlap": 0.4150929,
+      "pointRate": 0.5801527,
+      "pairRate": 0.5178571,
+      "mask": 0.5786051,
+      "box": 0.6050684,
+      "maskPQ": 0.3963852,
+      "maizeMask": 0.6587771,
+      "weedMask": 0.5550073,
+      "tinyRecall": 0.4959839,
+      "mae": 20.8846154,
+      "iou": {
+        "background": 0.9768035,
+        "maize": 0.6761606,
+        "weed": 0.6946862
+      },
+      "objective": 0.5312573
+    },
+    "B/2/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 12,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 91
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 7,
+        "correct": 44,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399176,
+        "correct": 219849,
+        "tinyWeeds": 1494,
+        "tinyMatched": 768
+      },
+      "overlap": 0.3973529,
+      "pointRate": 0.610687,
+      "pairRate": 0.5416667,
+      "mask": 0.6087782,
+      "box": 0.632503,
+      "maskPQ": 0.420786,
+      "maizeMask": 0.7575058,
+      "weedMask": 0.5703195,
+      "tinyRecall": 0.5140562,
+      "mae": 18.1153846,
+      "iou": {
+        "background": 0.9770531,
+        "maize": 0.6755987,
+        "weed": 0.7006656
+      },
+      "objective": 0.5503833
+    },
+    "B/2/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 16,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 88
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399196,
+        "correct": 222576,
+        "tinyWeeds": 1494,
+        "tinyMatched": 769
+      },
+      "overlap": 0.4022744,
+      "pointRate": 0.5801527,
+      "pairRate": 0.5238095,
+      "mask": 0.6098719,
+      "box": 0.6355007,
+      "maskPQ": 0.4217109,
+      "maizeMask": 0.7551963,
+      "weedMask": 0.572282,
+      "tinyRecall": 0.5147256,
+      "mae": 18.0769231,
+      "iou": {
+        "background": 0.9770531,
+        "maize": 0.6755987,
+        "weed": 0.7006656
+      },
+      "objective": 0.5364351
+    },
+    "B/2/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 16,
+        "correct": 74,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 79
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 29
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 50
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398451,
+        "correct": 212233,
+        "tinyWeeds": 1494,
+        "tinyMatched": 788
+      },
+      "overlap": 0.3838393,
+      "pointRate": 0.5648855,
+      "pairRate": 0.4702381,
+      "mask": 0.5692868,
+      "box": 0.5992718,
+      "maskPQ": 0.390226,
+      "maizeMask": 0.6626747,
+      "weedMask": 0.5437687,
+      "tinyRecall": 0.5274431,
+      "mae": 24.6538462,
+      "iou": {
+        "background": 0.9770531,
+        "maize": 0.6755987,
+        "weed": 0.7006656
+      },
+      "objective": 0.5058947
+    },
+    "B/2/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 22,
+        "correct": 70,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 78
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399341,
+        "correct": 182026,
+        "tinyWeeds": 1494,
+        "tinyMatched": 733
+      },
+      "overlap": 0.3289429,
+      "pointRate": 0.5343511,
+      "pairRate": 0.4642857,
+      "mask": 0.5759291,
+      "box": 0.5970957,
+      "maskPQ": 0.3981775,
+      "maizeMask": 0.7238095,
+      "weedMask": 0.5373875,
+      "tinyRecall": 0.4906292,
+      "mae": 20.8076923,
+      "iou": {
+        "background": 0.9770531,
+        "maize": 0.6755987,
+        "weed": 0.7006656
+      },
+      "objective": 0.4840687
+    },
+    "B/2/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 16,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 88
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399202,
+        "correct": 223613,
+        "tinyWeeds": 1494,
+        "tinyMatched": 767
+      },
+      "overlap": 0.4041464,
+      "pointRate": 0.5801527,
+      "pairRate": 0.5238095,
+      "mask": 0.6125954,
+      "box": 0.6383588,
+      "maskPQ": 0.4238278,
+      "maizeMask": 0.7619048,
+      "weedMask": 0.5740018,
+      "tinyRecall": 0.5133869,
+      "mae": 18.0769231,
+      "iou": {
+        "background": 0.9770531,
+        "maize": 0.6755987,
+        "weed": 0.7006656
+      },
+      "objective": 0.5373542
+    },
+    "B/2/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 16,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 84
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 29
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 55
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398670,
+        "correct": 224460,
+        "tinyWeeds": 1494,
+        "tinyMatched": 793
+      },
+      "overlap": 0.4058724,
+      "pointRate": 0.5801527,
+      "pairRate": 0.5,
+      "mask": 0.5941773,
+      "box": 0.616674,
+      "maskPQ": 0.4094694,
+      "maizeMask": 0.6946721,
+      "weedMask": 0.5666105,
+      "tinyRecall": 0.5307898,
+      "mae": 21.6923077,
+      "iou": {
+        "background": 0.9770531,
+        "maize": 0.6755987,
+        "weed": 0.7006656
+      },
+      "objective": 0.5280634
+    },
+    "B/2/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 11,
+        "correct": 81,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 90
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 29
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398927,
+        "correct": 240214,
+        "tinyWeeds": 1494,
+        "tinyMatched": 756
+      },
+      "overlap": 0.4342581,
+      "pointRate": 0.6183206,
+      "pairRate": 0.5357143,
+      "mask": 0.6026081,
+      "box": 0.6231984,
+      "maskPQ": 0.4162812,
+      "maizeMask": 0.7367304,
+      "weedMask": 0.5657626,
+      "tinyRecall": 0.5060241,
+      "mae": 19.6538462,
+      "iou": {
+        "background": 0.9770531,
+        "maize": 0.6755987,
+        "weed": 0.7006656
+      },
+      "objective": 0.557714
+    },
+    "B/4/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 16,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 88
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399521,
+        "correct": 214775,
+        "tinyWeeds": 1494,
+        "tinyMatched": 768
+      },
+      "overlap": 0.3880612,
+      "pointRate": 0.5801527,
+      "pairRate": 0.5238095,
+      "mask": 0.6078619,
+      "box": 0.6318313,
+      "maskPQ": 0.4203513,
+      "maizeMask": 0.7398844,
+      "weedMask": 0.5733293,
+      "tinyRecall": 0.5140562,
+      "mae": 18.1538462,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.5331904
+    },
+    "B/4/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 16,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 88
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 56
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399548,
+        "correct": 216558,
+        "tinyWeeds": 1494,
+        "tinyMatched": 768
+      },
+      "overlap": 0.3912732,
+      "pointRate": 0.5801527,
+      "pairRate": 0.5238095,
+      "mask": 0.6088207,
+      "box": 0.6342282,
+      "maskPQ": 0.4211824,
+      "maizeMask": 0.7398844,
+      "weedMask": 0.5745389,
+      "tinyRecall": 0.5140562,
+      "mae": 18.1538462,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.5340246
+    },
+    "B/4/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 13,
+        "correct": 77,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 82
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 43,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 34,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 50
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399064,
+        "correct": 223565,
+        "tinyWeeds": 1494,
+        "tinyMatched": 799
+      },
+      "overlap": 0.4041101,
+      "pointRate": 0.5877863,
+      "pairRate": 0.4880952,
+      "mask": 0.5937294,
+      "box": 0.622232,
+      "maskPQ": 0.4067582,
+      "maizeMask": 0.7110187,
+      "weedMask": 0.5623784,
+      "tinyRecall": 0.5348059,
+      "mae": 19.9615385,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.5273169
+    },
+    "B/4/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 26,
+        "correct": 66,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 73
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 47
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399651,
+        "correct": 181285,
+        "tinyWeeds": 1494,
+        "tinyMatched": 741
+      },
+      "overlap": 0.3275121,
+      "pointRate": 0.5038168,
+      "pairRate": 0.4345238,
+      "mask": 0.577284,
+      "box": 0.6039506,
+      "maskPQ": 0.3994958,
+      "maizeMask": 0.7141163,
+      "weedMask": 0.5413159,
+      "tinyRecall": 0.4959839,
+      "mae": 21.3076923,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.465926
+    },
+    "B/4/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 12,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 94
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 40,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 40,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 62
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399558,
+        "correct": 219287,
+        "tinyWeeds": 1494,
+        "tinyMatched": 768
+      },
+      "overlap": 0.3962004,
+      "pointRate": 0.610687,
+      "pairRate": 0.5595238,
+      "mask": 0.6108706,
+      "box": 0.6368446,
+      "maskPQ": 0.422787,
+      "maizeMask": 0.7424594,
+      "weedMask": 0.5764563,
+      "tinyRecall": 0.5140562,
+      "mae": 18.3076923,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.5550356
+    },
+    "B/4/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 9,
+        "correct": 83,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 93
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 43,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 40,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399231,
+        "correct": 231415,
+        "tinyWeeds": 1494,
+        "tinyMatched": 801
+      },
+      "overlap": 0.4182364,
+      "pointRate": 0.6335878,
+      "pairRate": 0.5535714,
+      "mask": 0.6128523,
+      "box": 0.6394589,
+      "maskPQ": 0.4230885,
+      "maizeMask": 0.7192429,
+      "weedMask": 0.5838117,
+      "tinyRecall": 0.5361446,
+      "mae": 18.8846154,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.5663663
+    },
+    "B/4/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 84,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 93
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 8,
+        "correct": 43,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 399360,
+        "correct": 243096,
+        "tinyWeeds": 1494,
+        "tinyMatched": 761
+      },
+      "overlap": 0.4392962,
+      "pointRate": 0.6412214,
+      "pairRate": 0.5535714,
+      "mask": 0.6183688,
+      "box": 0.6459453,
+      "maskPQ": 0.4278069,
+      "maizeMask": 0.7739802,
+      "weedMask": 0.5765125,
+      "tinyRecall": 0.5093708,
+      "mae": 17.6538462,
+      "iou": {
+        "background": 0.9771937,
+        "maize": 0.6790414,
+        "weed": 0.7019471
+      },
+      "objective": 0.5743533
+    },
+    "C/1/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 20,
+        "correct": 70,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 81
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 20,
+        "correct": 29,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 19
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 62
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397696,
+        "correct": 178166,
+        "tinyWeeds": 1494,
+        "tinyMatched": 759
+      },
+      "overlap": 0.3224467,
+      "pointRate": 0.5343511,
+      "pairRate": 0.4821429,
+      "mask": 0.5262689,
+      "box": 0.5529831,
+      "maskPQ": 0.3574794,
+      "maizeMask": 0.5694581,
+      "weedMask": 0.5136612,
+      "tinyRecall": 0.5080321,
+      "mae": 19,
+      "iou": {
+        "background": 0.9747037,
+        "maize": 0.6354473,
+        "weed": 0.6657914
+      },
+      "objective": 0.4773017
+    },
+    "C/1/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 20,
+        "correct": 72,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 84
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 20,
+        "correct": 31,
+        "pairs": 87,
+        "distinct": 46,
+        "success": 22
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 62
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397524,
+        "correct": 181709,
+        "tinyWeeds": 1494,
+        "tinyMatched": 760
+      },
+      "overlap": 0.3289101,
+      "pointRate": 0.5496183,
+      "pairRate": 0.5,
+      "mask": 0.530029,
+      "box": 0.5581603,
+      "maskPQ": 0.3605145,
+      "maizeMask": 0.5785288,
+      "weedMask": 0.5159804,
+      "tinyRecall": 0.5087015,
+      "mae": 18.7307692,
+      "iou": {
+        "background": 0.9747037,
+        "maize": 0.6354473,
+        "weed": 0.6657914
+      },
+      "objective": 0.4891542
+    },
+    "C/1/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 41,
+        "correct": 47,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 54
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 36,
+        "correct": 15,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 9
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 45
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 395938,
+        "correct": 160749,
+        "tinyWeeds": 1494,
+        "tinyMatched": 808
+      },
+      "overlap": 0.2913888,
+      "pointRate": 0.3587786,
+      "pairRate": 0.3214286,
+      "mask": 0.4620898,
+      "box": 0.5126367,
+      "maskPQ": 0.3108059,
+      "maizeMask": 0.3502235,
+      "weedMask": 0.5,
+      "tinyRecall": 0.54083,
+      "mae": 42.4615385,
+      "iou": {
+        "background": 0.9747037,
+        "maize": 0.6354473,
+        "weed": 0.6657914
+      },
+      "objective": 0.3566254
+    },
+    "C/1/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 20,
+        "correct": 70,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 73
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 11,
+        "correct": 38,
+        "pairs": 87,
+        "distinct": 46,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 47
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 398341,
+        "correct": 132285,
+        "tinyWeeds": 1494,
+        "tinyMatched": 742
+      },
+      "overlap": 0.2392711,
+      "pointRate": 0.5343511,
+      "pairRate": 0.4345238,
+      "mask": 0.5274725,
+      "box": 0.5580506,
+      "maskPQ": 0.3601015,
+      "maizeMask": 0.6450867,
+      "weedMask": 0.4968383,
+      "tinyRecall": 0.4966533,
+      "mae": 20.4615385,
+      "iou": {
+        "background": 0.9747037,
+        "maize": 0.6354473,
+        "weed": 0.6657914
+      },
+      "objective": 0.4490026
+    },
+    "C/1/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 17,
+        "correct": 75,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 87
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 17,
+        "correct": 34,
+        "pairs": 87,
+        "distinct": 46,
+        "success": 25
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 62
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397648,
+        "correct": 186208,
+        "tinyWeeds": 1494,
+        "tinyMatched": 757
+      },
+      "overlap": 0.3370159,
+      "pointRate": 0.5725191,
+      "pairRate": 0.5178571,
+      "mask": 0.5360685,
+      "box": 0.5635708,
+      "maskPQ": 0.3645328,
+      "maizeMask": 0.5979798,
+      "weedMask": 0.5182821,
+      "tinyRecall": 0.5066934,
+      "mae": 18.4615385,
+      "iou": {
+        "background": 0.9747037,
+        "maize": 0.6354473,
+        "weed": 0.6657914
+      },
+      "objective": 0.5044628
+    },
+    "C/1/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 29,
+        "correct": 61,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 73
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 29,
+        "correct": 21,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 16
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 40,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 57
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 396770,
+        "correct": 178886,
+        "tinyWeeds": 1494,
+        "tinyMatched": 805
+      },
+      "overlap": 0.3240213,
+      "pointRate": 0.4656489,
+      "pairRate": 0.4345238,
+      "mask": 0.4972222,
+      "box": 0.5329365,
+      "maskPQ": 0.3375301,
+      "maizeMask": 0.4089101,
+      "weedMask": 0.5265662,
+      "tinyRecall": 0.538822,
+      "mae": 33.8461538,
+      "iou": {
+        "background": 0.9747037,
+        "maize": 0.6354473,
+        "weed": 0.6657914
+      },
+      "objective": 0.4358568
+    },
+    "C/1/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 92,
+        "noMatch": 21,
+        "correct": 69,
+        "pairs": 168,
+        "distinct": 107,
+        "success": 80
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 51,
+        "noMatch": 21,
+        "correct": 28,
+        "pairs": 87,
+        "distinct": 46,
+        "success": 19
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397522,
+        "correct": 200096,
+        "tinyWeeds": 1494,
+        "tinyMatched": 769
+      },
+      "overlap": 0.3621929,
+      "pointRate": 0.5267176,
+      "pairRate": 0.4761905,
+      "mask": 0.5304826,
+      "box": 0.5605419,
+      "maskPQ": 0.3604981,
+      "maizeMask": 0.5039648,
+      "weedMask": 0.5388688,
+      "tinyRecall": 0.5147256,
+      "mae": 23.5384615,
+      "iou": {
+        "background": 0.9747037,
+        "maize": 0.6354473,
+        "weed": 0.6657914
+      },
+      "objective": 0.4819339
+    },
+    "C/2/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 80,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 81
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 3,
+        "correct": 45,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 35,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 49
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397670,
+        "correct": 156009,
+        "tinyWeeds": 1494,
+        "tinyMatched": 753
+      },
+      "overlap": 0.2823534,
+      "pointRate": 0.610687,
+      "pairRate": 0.4821429,
+      "mask": 0.5457988,
+      "box": 0.5775148,
+      "maskPQ": 0.3752574,
+      "maizeMask": 0.6507073,
+      "weedMask": 0.5166364,
+      "tinyRecall": 0.5040161,
+      "mae": 19.6538462,
+      "iou": {
+        "background": 0.9754378,
+        "maize": 0.6473689,
+        "weed": 0.6807718
+      },
+      "objective": 0.4999066
+    },
+    "C/2/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 81,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 84
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 3,
+        "correct": 45,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397518,
+        "correct": 159070,
+        "tinyWeeds": 1494,
+        "tinyMatched": 753
+      },
+      "overlap": 0.287933,
+      "pointRate": 0.6183206,
+      "pairRate": 0.5,
+      "mask": 0.5483412,
+      "box": 0.5834123,
+      "maskPQ": 0.3771901,
+      "maizeMask": 0.6622951,
+      "weedMask": 0.5167927,
+      "tinyRecall": 0.5040161,
+      "mae": 19.6153846,
+      "iou": {
+        "background": 0.9754378,
+        "maize": 0.6473689,
+        "weed": 0.6807718
+      },
+      "objective": 0.5086671
+    },
+    "C/2/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 33,
+        "correct": 55,
+        "pairs": 168,
+        "distinct": 112,
+        "success": 62
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 28,
+        "correct": 22,
+        "pairs": 87,
+        "distinct": 51,
+        "success": 16
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 33,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 46
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 396043,
+        "correct": 175907,
+        "tinyWeeds": 1494,
+        "tinyMatched": 796
+      },
+      "overlap": 0.3188353,
+      "pointRate": 0.4198473,
+      "pairRate": 0.3690476,
+      "mask": 0.4859517,
+      "box": 0.5377918,
+      "maskPQ": 0.3300863,
+      "maizeMask": 0.388535,
+      "weedMask": 0.5181675,
+      "tinyRecall": 0.5327979,
+      "mae": 33.0769231,
+      "iou": {
+        "background": 0.9754378,
+        "maize": 0.6473689,
+        "weed": 0.6807718
+      },
+      "objective": 0.4001659
+    },
+    "C/2/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 28,
+        "correct": 64,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 67
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 15,
+        "correct": 36,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 13,
+        "correct": 28,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 41
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397878,
+        "correct": 131091,
+        "tinyWeeds": 1494,
+        "tinyMatched": 740
+      },
+      "overlap": 0.2372108,
+      "pointRate": 0.4885496,
+      "pairRate": 0.3988095,
+      "mask": 0.5418093,
+      "box": 0.5775061,
+      "maskPQ": 0.373338,
+      "maizeMask": 0.6674584,
+      "weedMask": 0.5092365,
+      "tinyRecall": 0.4953146,
+      "mae": 22.5384615,
+      "iou": {
+        "background": 0.9754378,
+        "maize": 0.6473689,
+        "weed": 0.6807718
+      },
+      "objective": 0.4264988
+    },
+    "C/2/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 8,
+        "correct": 81,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 84
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 3,
+        "correct": 45,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 32
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 36,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 52
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397571,
+        "correct": 160827,
+        "tinyWeeds": 1494,
+        "tinyMatched": 750
+      },
+      "overlap": 0.2910993,
+      "pointRate": 0.6183206,
+      "pairRate": 0.5,
+      "mask": 0.5513952,
+      "box": 0.5857381,
+      "maskPQ": 0.3792917,
+      "maizeMask": 0.6696035,
+      "weedMask": 0.5187215,
+      "tinyRecall": 0.502008,
+      "mae": 20.0384615,
+      "iou": {
+        "background": 0.9754378,
+        "maize": 0.6473689,
+        "weed": 0.6807718
+      },
+      "objective": 0.5099111
+    },
+    "C/2/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 23,
+        "correct": 67,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 77
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 22,
+        "correct": 27,
+        "pairs": 87,
+        "distinct": 48,
+        "success": 16
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 40,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 396768,
+        "correct": 193798,
+        "tinyWeeds": 1494,
+        "tinyMatched": 803
+      },
+      "overlap": 0.3510325,
+      "pointRate": 0.5114504,
+      "pairRate": 0.4583333,
+      "mask": 0.5340862,
+      "box": 0.5692179,
+      "maskPQ": 0.3657985,
+      "maizeMask": 0.4834783,
+      "weedMask": 0.5501101,
+      "tinyRecall": 0.5374833,
+      "mae": 25.6153846,
+      "iou": {
+        "background": 0.9754378,
+        "maize": 0.6473689,
+        "weed": 0.6807718
+      },
+      "objective": 0.4706147
+    },
+    "C/2/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 19,
+        "correct": 71,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 80
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 19,
+        "correct": 30,
+        "pairs": 87,
+        "distinct": 48,
+        "success": 19
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397182,
+        "correct": 206901,
+        "tinyWeeds": 1494,
+        "tinyMatched": 766
+      },
+      "overlap": 0.3746259,
+      "pointRate": 0.5419847,
+      "pairRate": 0.4761905,
+      "mask": 0.555629,
+      "box": 0.5882353,
+      "maskPQ": 0.381212,
+      "maizeMask": 0.5700758,
+      "weedMask": 0.5512489,
+      "tinyRecall": 0.5127175,
+      "mae": 19.0384615,
+      "iou": {
+        "background": 0.9754378,
+        "maize": 0.6473689,
+        "weed": 0.6807718
+      },
+      "objective": 0.4947932
+    },
+    "C/4/original": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 13,
+        "correct": 78,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 81
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 4,
+        "correct": 46,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 46
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397617,
+        "correct": 159006,
+        "tinyWeeds": 1494,
+        "tinyMatched": 758
+      },
+      "overlap": 0.2877913,
+      "pointRate": 0.5954198,
+      "pairRate": 0.4821429,
+      "mask": 0.5642633,
+      "box": 0.5970581,
+      "maskPQ": 0.3873099,
+      "maizeMask": 0.7049369,
+      "weedMask": 0.526862,
+      "tinyRecall": 0.5073628,
+      "mae": 20.6538462,
+      "iou": {
+        "background": 0.9755633,
+        "maize": 0.6529632,
+        "weed": 0.6848284
+      },
+      "objective": 0.4993436
+    },
+    "C/4/votes": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 13,
+        "correct": 78,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 81
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 4,
+        "correct": 46,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 46
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397641,
+        "correct": 159779,
+        "tinyWeeds": 1494,
+        "tinyMatched": 758
+      },
+      "overlap": 0.2891841,
+      "pointRate": 0.5954198,
+      "pairRate": 0.4821429,
+      "mask": 0.5648818,
+      "box": 0.5976845,
+      "maskPQ": 0.3877847,
+      "maizeMask": 0.7072331,
+      "weedMask": 0.5270229,
+      "tinyRecall": 0.5073628,
+      "mae": 20.6153846,
+      "iou": {
+        "background": 0.9755633,
+        "maize": 0.6529632,
+        "weed": 0.6848284
+      },
+      "objective": 0.4997458
+    },
+    "C/4/fine": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 29,
+        "correct": 57,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 61
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 24,
+        "correct": 25,
+        "pairs": 87,
+        "distinct": 49,
+        "success": 17
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 5,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 60,
+        "success": 44
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 396639,
+        "correct": 191954,
+        "tinyWeeds": 1494,
+        "tinyMatched": 814
+      },
+      "overlap": 0.347733,
+      "pointRate": 0.4351145,
+      "pairRate": 0.3630952,
+      "mask": 0.5282073,
+      "box": 0.5733389,
+      "maskPQ": 0.3592349,
+      "maizeMask": 0.4825112,
+      "weedMask": 0.5420866,
+      "tinyRecall": 0.5448461,
+      "mae": 24.0769231,
+      "iou": {
+        "background": 0.9755633,
+        "maize": 0.6529632,
+        "weed": 0.6848284
+      },
+      "objective": 0.4182519
+    },
+    "C/4/sparse": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 28,
+        "correct": 64,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 67
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 15,
+        "correct": 36,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 26
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 13,
+        "correct": 28,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 41
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397734,
+        "correct": 135826,
+        "tinyWeeds": 1494,
+        "tinyMatched": 748
+      },
+      "overlap": 0.2458109,
+      "pointRate": 0.4885496,
+      "pairRate": 0.3988095,
+      "mask": 0.5522315,
+      "box": 0.5836194,
+      "maskPQ": 0.3789166,
+      "maizeMask": 0.678487,
+      "weedMask": 0.5191832,
+      "tinyRecall": 0.5006693,
+      "mae": 22.7692308,
+      "iou": {
+        "background": 0.9755633,
+        "maize": 0.6529632,
+        "weed": 0.6848284
+      },
+      "objective": 0.4303032
+    },
+    "C/4/join": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 13,
+        "correct": 78,
+        "pairs": 168,
+        "distinct": 109,
+        "success": 81
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 4,
+        "correct": 46,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 35
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 9,
+        "correct": 32,
+        "pairs": 81,
+        "distinct": 62,
+        "success": 46
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397658,
+        "correct": 160054,
+        "tinyWeeds": 1494,
+        "tinyMatched": 755
+      },
+      "overlap": 0.2896774,
+      "pointRate": 0.5954198,
+      "pairRate": 0.4821429,
+      "mask": 0.566303,
+      "box": 0.5992727,
+      "maskPQ": 0.3888312,
+      "maizeMask": 0.7113164,
+      "weedMask": 0.5277693,
+      "tinyRecall": 0.5053548,
+      "mae": 20.8846154,
+      "iou": {
+        "background": 0.9755633,
+        "maize": 0.6529632,
+        "weed": 0.6848284
+      },
+      "objective": 0.5001287
+    },
+    "C/4/splitJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 19,
+        "correct": 69,
+        "pairs": 168,
+        "distinct": 107,
+        "success": 75
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 18,
+        "correct": 31,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 20
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 1,
+        "correct": 38,
+        "pairs": 81,
+        "distinct": 60,
+        "success": 55
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397002,
+        "correct": 203344,
+        "tinyWeeds": 1494,
+        "tinyMatched": 814
+      },
+      "overlap": 0.3682454,
+      "pointRate": 0.5267176,
+      "pairRate": 0.4464286,
+      "mask": 0.5643931,
+      "box": 0.5983874,
+      "maskPQ": 0.3863337,
+      "maizeMask": 0.5634615,
+      "weedMask": 0.5646661,
+      "tinyRecall": 0.5448461,
+      "mae": 18.6538462,
+      "iou": {
+        "background": 0.9755633,
+        "maize": 0.6529632,
+        "weed": 0.6848284
+      },
+      "objective": 0.482486
+    },
+    "C/4/broadJoin": {
+      "all": {
+        "plants": 39,
+        "points": 131,
+        "covered": 93,
+        "noMatch": 11,
+        "correct": 76,
+        "pairs": 168,
+        "distinct": 108,
+        "success": 83
+      },
+      "maize": {
+        "plants": 26,
+        "points": 79,
+        "covered": 52,
+        "noMatch": 11,
+        "correct": 35,
+        "pairs": 87,
+        "distinct": 47,
+        "success": 22
+      },
+      "weed": {
+        "plants": 13,
+        "points": 52,
+        "covered": 41,
+        "noMatch": 0,
+        "correct": 41,
+        "pairs": 81,
+        "distinct": 61,
+        "success": 61
+      },
+      "dense": {
+        "vegetation": 707392,
+        "assigned": 397231,
+        "correct": 221064,
+        "tinyWeeds": 1494,
+        "tinyMatched": 780
+      },
+      "overlap": 0.4002524,
+      "pointRate": 0.5801527,
+      "pairRate": 0.4940476,
+      "mask": 0.5822212,
+      "box": 0.6107216,
+      "maskPQ": 0.3990154,
+      "maizeMask": 0.6374745,
+      "weedMask": 0.5664437,
+      "tinyRecall": 0.5220884,
+      "mae": 15.9615385,
+      "iou": {
+        "background": 0.9755633,
+        "maize": 0.6529632,
+        "weed": 0.6848284
+      },
+      "objective": 0.5230601
+    }
+  }
+}

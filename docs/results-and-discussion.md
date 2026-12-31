@@ -2,7 +2,7 @@
 
 *Field Scout Pro v1.1 · Tiny weed detection, the v1.0 field study and the public browser analyzer*
 
-The [seven-view browser results](../seven/README.md) report plant and leaf performance on different test sets. The original v1.1 tiny weed results below do not describe the new networks.
+The [seven-view browser results](../seven/README.md) report plant and leaf performance on different test sets. The original v1.1 tiny weed results below do not describe the new networks. [The paired leaf-to-plant comparison](../seven/association/README.md) reports results and image-level uncertainty for the updated seven-view browser application.
 
 [v1.1 versus v1.0](#v11-compared-with-v10) · [Earlier field study](#field-detection-and-counts) · [Crop identification](#crop-identification) · [Potato overlap](#overlapping-potatoes) · [Earlier component tests](#earlier-component-tests) · [Browser models](#segmentation-and-cover-in-the-browser) · [Previous studies](#comparison-with-previous-studies) · [Discussion](#discussion) · [Reproduction](#evidence-and-reproduction)
 

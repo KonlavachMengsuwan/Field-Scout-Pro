@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="548" viewBox="0 0 1100 548" role="img" aria-labelledby="title">
+<title id="title">Paired results for the original and updated browser models</title>
+<rect width="1100" height="548" rx="14" fill="#f8f8ef"/>
+<text x="32" y="40" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#103f35">Which leaves matched the correct plant?</text>
+<text x="32" y="72" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#47655d">Maize and weeds   /   WeedsGalore test images   /   95% paired bootstrap intervals</text>
+<text x="374" y="114" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#47655d">Original</text>
+<text x="495" y="114" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#47655d">Updated</text>
+<text x="1058" y="114" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#47655d">Change</text>
+<text x="760" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#47655d">Change in percentage points</text>
+<line x1="31.00" x2="1066.00" y1="130" y2="130" stroke="#bed1c3" stroke-width="1" stroke-linecap="round"/>
+<line x1="605.00" x2="605.00" y1="134" y2="434" stroke="#dae1d7" stroke-width="1" stroke-linecap="round"/>
+<text x="605.0" y="455" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47655d">-60</text>
+<line x1="760.00" x2="760.00" y1="134" y2="434" stroke="#9bafa3" stroke-width="2" stroke-linecap="round"/>
+<text x="760.0" y="455" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47655d">0</text>
+<line x1="915.00" x2="915.00" y1="134" y2="434" stroke="#dae1d7" stroke-width="1" stroke-linecap="round"/>
+<text x="915.0" y="455" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#47655d">+60</text>
+<text x="32" y="163" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#103f35">Correct parent</text>
+<text x="374" y="163" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#103f35">48.7%</text>
+<text x="495" y="163" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#103f35">82.7%</text>
+<line x1="816.46" x2="891.16" y1="157" y2="157" stroke="#007461" stroke-width="3" stroke-linecap="round"/>
+<line x1="816.46" x2="816.46" y1="151" y2="163" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<line x1="891.16" x2="891.16" y1="151" y2="163" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<circle cx="847.7" cy="157" r="4.3" fill="#007461" stroke="#f8f8ef" stroke-width="1.5"/>
+<text x="1058" y="163" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#007461">+33.9</text>
+<text x="32" y="213" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#103f35">Distinct leaves, correct parent</text>
+<text x="374" y="213" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#103f35">34.4%</text>
+<text x="495" y="213" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#103f35">72.5%</text>
+<line x1="839.88" x2="891.12" y1="207" y2="207" stroke="#007461" stroke-width="3" stroke-linecap="round"/>
+<line x1="839.88" x2="839.88" y1="201" y2="213" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<line x1="891.12" x2="891.12" y1="201" y2="213" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<circle cx="858.6" cy="207" r="4.3" fill="#007461" stroke="#f8f8ef" stroke-width="1.5"/>
+<text x="1058" y="213" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#007461">+38.2</text>
+<text x="32" y="263" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#103f35">Both found a leaf¹</text>
+<text x="374" y="263" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#103f35">75.4%</text>
+<text x="495" y="263" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#103f35">78.8%</text>
+<line x1="737.04" x2="802.80" y1="257" y2="257" stroke="#007461" stroke-width="3" stroke-linecap="round"/>
+<line x1="737.04" x2="737.04" y1="251" y2="263" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<line x1="802.80" x2="802.80" y1="251" y2="263" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<circle cx="768.7" cy="257" r="4.3" fill="#007461" stroke="#f8f8ef" stroke-width="1.5"/>
+<text x="1058" y="263" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#007461">+3.4</text>
+<line x1="30.00" x2="1066.00" y1="282" y2="282" stroke="#cbd8d0" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="313" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#47655d">Linked pixel overlap</text>
+<text x="374" y="313" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#47655d">36.6%</text>
+<text x="495" y="313" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#47655d">50.6%</text>
+<line x1="782.45" x2="809.56" y1="307" y2="307" stroke="#007461" stroke-width="3" stroke-linecap="round"/>
+<line x1="782.45" x2="782.45" y1="301" y2="313" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<line x1="809.56" x2="809.56" y1="301" y2="313" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<circle cx="796.2" cy="307" r="4.3" fill="#007461" stroke="#f8f8ef" stroke-width="1.5"/>
+<text x="1058" y="313" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#007461">+14.0</text>
+<text x="32" y="363" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#47655d">Plant mask F1</text>
+<text x="374" y="363" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#47655d">49.7%</text>
+<text x="495" y="363" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#47655d">53.7%</text>
+<line x1="765.75" x2="775.10" y1="357" y2="357" stroke="#007461" stroke-width="3" stroke-linecap="round"/>
+<line x1="765.75" x2="765.75" y1="351" y2="363" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<line x1="775.10" x2="775.10" y1="351" y2="363" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<circle cx="770.3" cy="357" r="4.3" fill="#007461" stroke="#f8f8ef" stroke-width="1.5"/>
+<text x="1058" y="363" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#007461">+4.0</text>
+<text x="32" y="413" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#47655d">Tiny weed mask recall</text>
+<text x="374" y="413" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#47655d">41.9%</text>
+<text x="495" y="413" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#47655d">42.8%</text>
+<line x1="759.09" x2="765.78" y1="407" y2="407" stroke="#007461" stroke-width="3" stroke-linecap="round"/>
+<line x1="759.09" x2="759.09" y1="401" y2="413" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<line x1="765.78" x2="765.78" y1="401" y2="413" stroke="#007461" stroke-width="2" stroke-linecap="round"/>
+<circle cx="762.3" cy="407" r="4.3" fill="#007461" stroke="#f8f8ef" stroke-width="1.5"/>
+<text x="1058" y="413" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#007461">+0.9</text>
+<line x1="30.00" x2="1066.00" y1="470" y2="470" stroke="#cbd8d0" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="500" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#47655d">¹ Correct parent at 179 points covered by both models. Rows above use 277 points and 346 pairs on 18 photos.</text>
+<text x="32" y="527" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#47655d">AI-marked points lack expert review. The last three rows use 26 photos. Pixel overlap uses whole-plant masks.</text>
+</svg>

@@ -77,7 +77,8 @@ ul,ol{padding-inline-start:1.45em}
 <nav id="contents" aria-label="Project guide"><a href="#overview">Overview</a>
 <a href="index.html#study">Compare v1.1 and v1.0</a>
 <a href="field.html">Try seven views</a>
-<a href="#seven">Field model study</a>
+<a href="#association">Leaf matching</a>
+<a href="#seven">Original field models</a>
 <a href="analyze.html">Measure cover</a>
 <a href="index.html">Interactive examples</a>
 <a href="docs/poster.pdf">Poster</a>
@@ -94,9 +95,9 @@ ul,ol{padding-inline-start:1.45em}
 <h2 id="overview-seven-live-views-of-your-field">Seven live views of your field</h2>
 <p><strong>Which leaves belong to which plant?</strong> <a href="field.html">Open the field tool</a> and choose <strong>Open field photo</strong>. Use a straight-down view of young maize and weeds, or try the included field examples. Inspect the plant boxes and masks, then select a plant to check its leaves. Save an overlay, an ID map, measurements as CSV or the full hierarchy as JSON.</p>
 <p>The seven views cover plant and leaf detection, semantic segmentation, plant panoptic segmentation, leaf instance segmentation and two ways to link leaves to plants, with and without class labels. <strong>Soybean and cotton</strong> have a separate mode for leaf boxes and leaf masks only.</p>
-<p>Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. We trained two networks from scratch on WeedsGalore and SoyCotton v3 and adapted our own leaf network to maize and weeds. Both source datasets and the three new weight files use <a href="#seven-sources">CC BY 4.0</a>.</p>
-<p>On 26 held-out field images, maize and weed pixel IoU reached <strong>66.4% and 71.1%</strong>. Individual plant mask F1 was <strong>49.7%</strong> at IoU 0.50. <strong>Leaf links are experimental.</strong> Just 29 of 47 selected leaf points were assigned to the correct plant. Check the outlines before relying on counts.</p>
-<p><a href="#seven">Study design, training and results</a> · <a href="#seven-sources">Sources, credits and reuse</a> · <a href="#seven-engine">Browser engine</a></p>
+<p>Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. The seven-view models use only WeedsGalore and SoyCotton v3. Both datasets and the released browser weights use <a href="#seven-sources">CC BY 4.0</a>.</p>
+<p><strong>Compare leaf matching.</strong> Choose <strong>Leaf instances</strong>, select a leaf and click <strong>Show parent plant</strong>. Choose <strong>Original</strong> or <strong>Updated</strong> to compare the two pipelines. The update linked <strong>229/277</strong> marked leaf locations to the correct plant, compared with <strong>135/277</strong> previously. On the 179 locations both models covered, correct links changed from 135 to 141. Most of the gain came from finding additional leaves. These are AI-selected points on 87 plants in 18 test images. They favor visible leaves and cannot establish whole-leaf accuracy.</p>
+<p><a href="#association">Paired results and next experiments</a> · <a href="#association-protocol">Matching methods</a> · <a href="#seven">Original models</a> · <a href="#seven-sources">Sources, credits and reuse</a> · <a href="#seven-engine">Browser engine</a></p>
 <h2 id="overview-field-scout-pro-v11">Field Scout Pro v1.1</h2>
 <p>The original v1.1 detector and its tiny weed study are separate from the seven-view browser models. The following comparison applies only to the original detector.</p>
 <p><strong>Can we reduce false alarms without missing more tiny weeds?</strong> We tested five alternatives on field photographs. The selected detector produced <strong>49 fewer false alarms</strong> for tiny weeds than v1.0, but found <strong>seven fewer labeled tiny weeds</strong>. The average absolute error in the count fell by a quarter of a weed per photo.</p>
@@ -483,8 +484,399 @@ python training/v11/run_study.py
 <li><a href="https://github.com/GFZ/weedsgalore">WeedsGalore</a> by Celikkan et al., WACV 2025, supplied the maize training images and maize example under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
 </ul>
 <p>The sugar beet and amaranth illustrations include browser captures, a converted field photograph, reference boxes and predicted views. They follow <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> as described in the <a href="#credits">image credits, licensing notes and dependency references</a>. Those terms apply to the credited illustrations. This project has no blanket software license.</p>
+<p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="association"><h1 id="association-which-leaves-belong-to-the-same-plant">Which leaves belong to the same plant?</h1>
+<p><a href="field.html">Try the live comparison</a> · <a href="#association-protocol">Methods and reproduction</a> · <a href="#seven-sources">Weights, data and credits</a></p>
+<p><strong>The updated browser models linked 229 of 277 marked leaf locations to the correct plant. The original linked 135.</strong> We tested both systems on the same images. A second check required two apparent leaves to receive separate IDs and the same correct parent.</p>
+<p>Select <strong>Leaf instances</strong> and choose a leaf. <strong>Show parent plant</strong> opens the hierarchy with that plant selected. The numbered controls lead back to its leaves. Switch <strong>Leaf matching</strong> between <strong>Updated</strong> and <strong>Original</strong> to run either model on the same photo. Compare positions in the image because object numbers can change between runs.</p>
+<h2 id="association-strategies-tested">Strategies tested</h2>
+<div class="table-view" tabindex="0" role="region" aria-label="Question, Experiment, What it can address"><table style="--table-width: 384px;">
+<thead>
+<tr>
+<th>Question</th>
+<th>Experiment</th>
+<th>What it can address</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Can each pixel point more accurately to its plant?</td>
+<td>A increased the penalty for errors in the position of the plant center.</td>
+<td>Parts of a long leaf can extend far from the stem.</td>
+</tr>
+<tr>
+<td>Can the network separate touching plants?</td>
+<td>B added extra weight near neighboring plants and compared pixel pairs. C trained with the same losses from scratch.</td>
+<td>Adjacent leaves can be assigned to the same plant by mistake.</td>
+</tr>
+<tr>
+<td>Does the viewing direction matter?</td>
+<td>We compared one, two and four image orientations.</td>
+<td>A leaf can point in any direction. Rotating a photo costs additional inference time.</td>
+</tr>
+<tr>
+<td>Can separated pieces reconnect?</td>
+<td>We compared seven grouping rules, including rejoining pieces that predict nearby centers.</td>
+<td>Occlusions can split one plant into several visible fragments.</td>
+</tr>
+<tr>
+<td>Can the model find more of the small leaves?</td>
+<td>D learned from full-size and half-size leaf examples, plus a weak signal from plant masks.</td>
+<td>A missing leaf cannot be assigned to its plant.</td>
+</tr>
+</tbody></table></div>
+<h2 id="association-validation-and-model-choice">Validation and model choice</h2>
+<p>We evaluated 84 plant configurations with the original leaf network. We then held the chosen plant configuration fixed and evaluated a second leaf network. The selection rule combined point and pair results, plant mask F1 and a pixel overlap measure, with limits on losses in tiny weed recall and plant mask F1. See the <a href="#association-protocol">full protocol</a>, <a href="seven/association/val.json">plant selection</a> and <a href="seven/association/leaves.json">leaf selection</a>.</p>
+<div class="table-view" tabindex="0" role="region" aria-label="Validation configuration, Correct points / 131, Correct pairs / 168, Plant mask F1"><table style="--table-width: 512px;">
+<thead>
+<tr>
+<th>Validation configuration</th>
+<th align="right">Correct points / 131</th>
+<th align="right">Correct pairs / 168</th>
+<th align="right">Plant mask F1</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Original</td>
+<td align="right">74</td>
+<td align="right">80</td>
+<td align="right">57.1%</td>
+</tr>
+<tr>
+<td>A with original grouping</td>
+<td align="right">79</td>
+<td align="right">86</td>
+<td align="right">56.6%</td>
+</tr>
+<tr>
+<td>B with original grouping</td>
+<td align="right">73</td>
+<td align="right">75</td>
+<td align="right">57.5%</td>
+</tr>
+<tr>
+<td>C with original grouping</td>
+<td align="right">70</td>
+<td align="right">81</td>
+<td align="right">52.6%</td>
+</tr>
+<tr>
+<td>B with four orientations</td>
+<td align="right">76</td>
+<td align="right">88</td>
+<td align="right">60.8%</td>
+</tr>
+<tr>
+<td>B with four orientations and fragment grouping</td>
+<td align="right">84</td>
+<td align="right">93</td>
+<td align="right">61.8%</td>
+</tr>
+<tr>
+<td>Original plants with D</td>
+<td align="right">105</td>
+<td align="right">113</td>
+<td align="right">57.1%</td>
+</tr>
+<tr>
+<td>Selected combination of B and D</td>
+<td align="right">117</td>
+<td align="right">132</td>
+<td align="right">61.8%</td>
+</tr>
+</tbody></table></div>
+<p>We selected <a href="seven/association/B/parent.f16">plant B</a> with four orientations, center voting and fragment grouping, together with <a href="seven/association/D/leaves.f16">leaf D</a>. The selection was fixed before scoring the new test landmarks. The original option needs only one orientation. Both options use two networks in maize fields and process photographs on the device. The soybean and cotton leaf tool is unchanged.</p>
+<h2 id="association-paired-test-results">Paired test results</h2>
+<p><img src="seven/association/comparison.svg" alt="Paired comparison of six test measures with 95% intervals. The corresponding values appear in the table."></p>
+<div class="table-view" tabindex="0" role="region" aria-label="Outcome, Original, Updated, Change in percentage points [95% interval]"><table style="--table-width: 512px;">
+<thead>
+<tr>
+<th>Outcome</th>
+<th align="right">Original</th>
+<th align="right">Updated</th>
+<th align="right">Change in percentage points [95% interval]</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Correct plant at a marked leaf</td>
+<td align="right">135/277 (48.7%)</td>
+<td align="right">229/277 (82.7%)</td>
+<td align="right">+33.9 [+21.9, +50.8]</td>
+</tr>
+<tr>
+<td>Two distinct leaves on the correct plant</td>
+<td align="right">119/346 (34.4%)</td>
+<td align="right">251/346 (72.5%)</td>
+<td align="right">+38.2 [+30.9, +50.8]</td>
+</tr>
+<tr>
+<td>Correct parent where both detected a leaf</td>
+<td align="right">135/179 (75.4%)</td>
+<td align="right">141/179 (78.8%)</td>
+<td align="right">+3.4 [−8.9, +16.6]</td>
+</tr>
+<tr>
+<td>Linked pixel overlap</td>
+<td align="right">36.6%</td>
+<td align="right">50.6%</td>
+<td align="right">+14.0 [+8.7, +19.2]</td>
+</tr>
+<tr>
+<td>Plant mask F1</td>
+<td align="right">49.7%</td>
+<td align="right">53.7%</td>
+<td align="right">+4.0 [+2.2, +5.8]</td>
+</tr>
+<tr>
+<td>Tiny weed mask recall</td>
+<td align="right">41.9%</td>
+<td align="right">42.8%</td>
+<td align="right">+0.9 [-0.4, +2.2]</td>
+</tr>
+</tbody></table></div>
+<p>The first two rows cover 87 plants in 18 newly marked test images. The third uses the subset covered by both models. The final three rows use all 26 WeedsGalore test images. We used 10,000 paired resamples of whole images. Linked pixel overlap compares assigned leaf pixels with the matched reference <strong>plant</strong> mask. It cannot verify leaf contours. Scores and counts are available in the <a href="seven/association/test.json">per-image test file</a> and <a href="seven/association/paired.json">paired analysis</a>.</p>
+<h3 id="association-did-the-assignment-improve-when-both-models-found-the-leaf">Did the assignment improve when both models found the leaf?</h3>
+<p>Both models covered <strong>179</strong> marked locations. In this common subset, the correct parent was assigned at <strong>135/179 (75.4%)</strong> with the original pipeline and <strong>141/179 (78.8%)</strong> with the update. The update corrected 21 assignments and lost 15 previously correct ones. Of 96 locations covered only by the update, 88 had the right parent. The original alone covered one more location and assigned it to the wrong plant. Both missed one location. This descriptive comparison separates detection from assignment, although a pair of overlapping predictions at the same point need not have identical outlines. <a href="seven/association/coverage.json">Coverage records</a></p>
+<div class="table-view" tabindex="0" role="region" aria-label="Plant class, Original correct points, Updated correct points, Original correct pairs, Updated correct pairs"><table style="--table-width: 640px;">
+<thead>
+<tr>
+<th>Plant class</th>
+<th align="right">Original correct points</th>
+<th align="right">Updated correct points</th>
+<th align="right">Original correct pairs</th>
+<th align="right">Updated correct pairs</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Maize</td>
+<td align="right">95/156 (60.9%)</td>
+<td align="right">127/156 (81.4%)</td>
+<td align="right">67/173 (38.7%)</td>
+<td align="right">121/173 (69.9%)</td>
+</tr>
+<tr>
+<td>Weeds</td>
+<td align="right">40/121 (33.1%)</td>
+<td align="right">102/121 (84.3%)</td>
+<td align="right">52/173 (30.1%)</td>
+<td align="right">130/173 (75.1%)</td>
+</tr>
+</tbody></table></div>
+<p>On the separate set of 47 previously examined June points, the original linked 29 correctly and the update linked 35. Those points did not enter the new 277-point calculation. The published v1.1 detector study used a different pipeline and dataset.</p>
+<h3 id="association-what-changed-in-the-field-results">What changed in the field results?</h3>
+<div class="table-view" tabindex="0" role="region" aria-label="Test configuration, Correct points, Correct pairs, Mask F1, Count MAE"><table style="--table-width: 640px;">
+<thead>
+<tr>
+<th>Test configuration</th>
+<th align="right">Correct points</th>
+<th align="right">Correct pairs</th>
+<th align="right">Mask F1</th>
+<th align="right">Count MAE</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Original</td>
+<td align="right">135</td>
+<td align="right">119</td>
+<td align="right">49.7%</td>
+<td align="right">22.46</td>
+</tr>
+<tr>
+<td>A</td>
+<td align="right">127</td>
+<td align="right">112</td>
+<td align="right">49.1%</td>
+<td align="right">26.27</td>
+</tr>
+<tr>
+<td>B</td>
+<td align="right">129</td>
+<td align="right">108</td>
+<td align="right">49.7%</td>
+<td align="right">26.42</td>
+</tr>
+<tr>
+<td>C</td>
+<td align="right">132</td>
+<td align="right">113</td>
+<td align="right">48.5%</td>
+<td align="right">23.77</td>
+</tr>
+<tr>
+<td>B with four orientations</td>
+<td align="right">151</td>
+<td align="right">158</td>
+<td align="right">56.6%</td>
+<td align="right">17.96</td>
+</tr>
+<tr>
+<td>B with fragment grouping</td>
+<td align="right">140</td>
+<td align="right">130</td>
+<td align="right">49.1%</td>
+<td align="right">27.73</td>
+</tr>
+<tr>
+<td>B with both changes</td>
+<td align="right">141</td>
+<td align="right">139</td>
+<td align="right">53.7%</td>
+<td align="right">22.38</td>
+</tr>
+<tr>
+<td>Original plus leaf D</td>
+<td align="right">219</td>
+<td align="right">226</td>
+<td align="right">49.7%</td>
+<td align="right">22.46</td>
+</tr>
+<tr>
+<td>Updated</td>
+<td align="right">229</td>
+<td align="right">251</td>
+<td align="right">53.7%</td>
+<td align="right">22.38</td>
+</tr>
+</tbody></table></div>
+<p>Each row uses the original leaf model unless D is specified. The updated pipeline uses D. Count MAE is the mean absolute difference between predicted and labeled plant counts per image. The updated model matched 566 of 1321 tiny weeds, compared with 554 previously. A tiny weed has a reference box shorter than 30 pixels along its longer side at 600 × 600 resolution.</p>
+<p><strong>Most of the gain came from finding leaves.</strong> The updated pipeline made 94 more correct links. Of those, 88 came from locations where only the update detected a leaf. The remaining six represent the net change at locations covered by both methods. On that common subset, the 3.4 percentage point difference had a <a href="seven/association/common.json">95% paired interval</a> from −8.9 to +16.6 points. The data leave the effect on reassignment alone uncertain.</p>
+<p>Leaf model D paired with the original plant model recovered 219 correct points. Combining D with the selected plant configuration raised that figure to 229 and increased correct pairs from 226 to 251. Additional plant training alone did not consistently improve the results. Four orientations helped B on these images, while adding fragment grouping to the four passes reduced test performance with the original leaf model. We retained the configuration chosen on validation. A future study should compare D with and without fragment grouping on a new field.</p>
+<p>Tiny weed recall and plant count error changed little. Both paired intervals include zero. Inspect individual plants before drawing conclusions from the total count.</p>
+<h2 id="association-what-to-try-next">What to try next</h2>
+<ol>
+<li><strong>Check complete leaves.</strong> Outline every visible leaf on a deliberately sampled set of openly licensed field photos and record its parent. Include ambiguous overlaps and mark uncertainty. Measure whole-leaf mask IoU and false splits alongside the point and pair checks.</li>
+<li><strong>Trace leaf bases.</strong> Compare center voting with a network trained to locate where a blade meets its stem. Score crossing leaves and partially hidden plants separately.</li>
+<li><strong>Test a second site.</strong> Reserve a new openly licensed field with verified plant IDs and different lighting, crop spacing and growth stages. Keep the model locked before evaluation.</li>
+<li><strong>Reduce browser processing time.</strong> Train a single-pass model to reproduce the four-orientation predictions on training photos only. Retest both parent links and tiny weed recall before deploying it.</li>
+</ol>
+<p>AI assistants selected the marked locations without viewing predictions. They favor conspicuous leaves and lack expert verification. The dataset labels whole plants. A predicted leaf can cover a marked point while missing part of the blade, including a stem or splitting another leaf. Repeated dates may include the same ground. These observations support an exploratory comparison within one field. They do not measure whole-leaf accuracy across farms.</p>
+<p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="association-protocol"><h1 id="association-protocol-how-we-compared-leaf-to-plant-links">How we compared leaf-to-plant links</h1>
+<p><a href="#association">Study results</a> · <a href="#seven">Original seven-view pipeline</a> · <a href="#seven-sources">Data sources and credits</a></p>
+<p>We asked whether the field model could separate leaves <strong>and</strong> assign them to the correct plant. We compared the same 600 × 600 RGB tiles across methods, preserving the WeedsGalore spatial split of 104 training, 26 validation and 26 test images. The crop class was maize. We combined the four weed categories.</p>
+<h2 id="association-protocol-reference-data">Reference data</h2>
+<p>WeedsGalore supplies plant masks and classes. AI assistants added one point per distinct apparent leaf on selected plants, using enlarged RGB images and reference masks without consulting predictions for placement. The <a href="seven/association/compare.cjs">comparison script</a> checks for duplicate plants and points within each image and verifies the reference plant and class throughout each point’s 3 × 3 neighborhood.</p>
+<div class="table-view" tabindex="0" role="region" aria-label="Landmark sample, Images, Plants, Points, Pairs within plants"><table style="--table-width: 640px;">
+<thead>
+<tr>
+<th>Landmark sample</th>
+<th align="right">Images</th>
+<th align="right">Plants</th>
+<th align="right">Points</th>
+<th align="right">Pairs within plants</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="seven/association/validation.json">Validation</a></td>
+<td align="right">26</td>
+<td align="right">39</td>
+<td align="right">131</td>
+<td align="right">168</td>
+</tr>
+<tr>
+<td><a href="seven/association/early.json">May test images</a></td>
+<td align="right">13</td>
+<td align="right">53</td>
+<td align="right">142</td>
+<td align="right">129</td>
+</tr>
+<tr>
+<td><a href="seven/association/late.json">June test images</a></td>
+<td align="right">5</td>
+<td align="right">34</td>
+<td align="right">135</td>
+<td align="right">217</td>
+</tr>
+<tr>
+<td><a href="seven/landmarks.json">Earlier June check</a>, reported separately</td>
+<td align="right">5</td>
+<td align="right">15</td>
+<td align="right">47</td>
+<td align="right">53</td>
+</tr>
+</tbody></table></div>
+<p>The primary test analysis pools 277 points and 346 pairs on 87 plants in 18 newly marked images. The earlier check stays separate because its results were already known. Plant and pixel measurements use all 26 test images, including those evaluated in the original study. The landmarks favor distinguishable leaves and lack expert verification. Points on the same plant share visual information, and plants with more marks contribute more pairs.</p>
+<h2 id="association-protocol-training">Training</h2>
+<p>All candidates use the <a href="seven/train.py">original U-Net and five loss terms</a>. We trained on 320 × 320 augmented crops with batches of up to 16, mixed precision, AdamW, weight decay 0.005, gradient norm clipping at 3 and a one-cycle schedule with a 10% rising phase. We exported the final epoch for browser inference.</p>
+<div class="table-view" tabindex="0" role="region" aria-label="Candidate, Starting weights, Additional epochs, Peak learning rate, Seed"><table style="--table-width: 640px;">
+<thead>
+<tr>
+<th>Candidate</th>
+<th>Starting weights</th>
+<th align="right">Additional epochs</th>
+<th align="right">Peak learning rate</th>
+<th align="right">Seed</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="seven/association/A/loss.csv">A</a></td>
+<td>Original field model</td>
+<td align="right">96</td>
+<td align="right">0.00095</td>
+<td align="right">1817</td>
+</tr>
+<tr>
+<td><a href="seven/association/B/loss.csv">B</a></td>
+<td>Original field model</td>
+<td align="right">96</td>
+<td align="right">0.00095</td>
+<td align="right">1817</td>
+</tr>
+<tr>
+<td><a href="seven/association/C/loss.csv">C</a></td>
+<td>Random initialization</td>
+<td align="right">224</td>
+<td align="right">0.003</td>
+<td align="right">1819</td>
+</tr>
+<tr>
+<td><a href="seven/association/D/loss.csv">D</a></td>
+<td>Original field leaf model</td>
+<td align="right">20</td>
+<td align="right">0.00065</td>
+<td align="right">8731</td>
+</tr>
+</tbody></table></div>
+<p><strong>Plant models.</strong> <a href="seven/association/fit.py">A, B and C</a> add a smooth L1 penalty on each plant pixel’s displacement toward its reference centroid, in units of 64 pixels. B and C give fourfold weight to pixels within five pixels of another plant in an 11 × 11 neighborhood. They also penalize differences in displacement errors between labeled pixels separated horizontally or vertically by 4, 8, 16 or 32 pixels. Cross-plant pairs receive fourfold weight. Both penalties use β = 0.06, with coefficients 1.10 for displacement and 0.50 for pairs. A and B share starting weights, schedule and seed. Sampling pairs consumes additional random draws, so their augmented batches can differ.</p>
+<p><strong>Leaf model.</strong> <a href="seven/association/leaves.py">D</a> trains for 500 updates. Each batch includes eight original-scale leaf windows, four mosaics of four half-scale windows each, and four field crops with plant masks only. The last four contribute a binary vegetation loss weighted fivefold on plant pixels and scaled by 0.55. They supply no individual leaf targets.</p>
+<h2 id="association-protocol-measurements">Measurements</h2>
+<p>The <a href="seven/evaluate.cjs">evaluator</a> matches same-class plants one to one by descending intersection over union (IoU) at IoU ≥ 0.50. It matches masks and boxes independently. Plant mask matches define parent identity. Reference ID 255 pixels are excluded from both instance maps. Unmatched reference plants remain in the denominators.</p>
+<ul>
+<li><strong>Point rate</strong> is the fraction of all points covered by a leaf linked to the matched plant. Coverage alone credits any predicted leaf.</li>
+<li><strong>Pair rate</strong> is the fraction of all unordered pairs on one reference plant that receive two distinct leaf IDs, both linked to its matched plant. A missing leaf fails the pair.</li>
+<li><strong>Pixel overlap</strong> is <code>2C / (V + L)</code>. V counts reference plant pixels. L counts all pixels assigned to predicted leaves. C counts assigned pixels on the correct matched parent. This proxy measures plant coverage and ownership. It cannot verify leaf boundaries.</li>
+<li><strong>Plant F1</strong> is twice the pooled match count divided by the combined reference and prediction count. Mask panoptic quality substitutes the sum of matched IoUs for the match count. Count MAE averages absolute count errors per tile.</li>
+<li><strong>Tiny weed recall</strong> is the fraction of reference weeds with a mask match among those whose visible reference box measures less than 30 pixels on its longer side. We grouped weeds by size after matching all sizes together.</li>
+</ul>
+<h2 id="association-protocol-selection-before-testing">Selection before testing</h2>
+<p><strong>Stage 1.</strong> With the original leaf network fixed, we evaluated <a href="seven/association/val.json">84 validation configurations</a>. We crossed four plant models (original, A, B and C) with one, two or four orientations and seven <a href="seven/association/infer.js">grouping rules</a>. Inputs used 0°, then 180°, then both quarter turns. We transformed scores and displacement vectors back to the original coordinates before averaging. Grouping varied center detection, the influence of displacement votes and whether same-class fragments voting for nearby centers could rejoin.</p>
+<p>We maximized <code>0.35 × point rate + 0.25 × pair rate + 0.20 × pixel overlap + 0.20 × plant mask F1</code>. Eligible configurations lost at most one percentage point of mask F1 and two points of tiny weed recall relative to the single-pass original. Ties favored fewer passes.</p>
+<p><strong>Stage 2.</strong> On the same <a href="seven/association/leaves.json">validation images</a>, we compared D with the original leaf network under both the original and selected plant configurations. D could replace the original only if it increased the selected configuration’s objective without reducing either landmark rate. A separate baseline probe of leaf size cutoffs was exploratory. Both stages retained the <a href="seven/decode.js">original field leaf thresholds</a>, including a 12-pixel minimum area. We fixed the selected configuration before <a href="seven/association/test.json">testing</a>. Additional test configurations help separate the effects of model, orientation and grouping choices.</p>
+<p><strong>Uncertainty.</strong> The <a href="seven/association/paired.py">paired bootstrap</a> resamples whole images with replacement, keeping both systems together. Each of 10,000 draws (seed 8881) recomputes pooled scores on 18 marked images for point and pair rates, or 26 images for other measures. We used the 2.5th and 97.5th percentiles of finite differences (selected minus original). These descriptive intervals may understate uncertainty across fields because acquisition dates can revisit the same sites.</p>
+<p><strong>Coverage analysis.</strong> After selection, we reran both released pipelines at all 277 new points. We separated locations where both covered a leaf from locations covered by only one. For the common subset, <a href="seven/association/common.py">we resampled</a> the 18 whole images 10,000 times with seed 8881 and recalculated both rates using the same denominator per draw. This exploratory comparison conditions on detection by both models. It describes a selected subset.</p>
+<h2 id="association-protocol-reproduction">Reproduction</h2>
+<p>From the repository root, follow the <a href="#seven-reproduce-the-study">environment and archive instructions</a>. To score the released weights, prepare the field arrays and copy the four candidate files into a fresh output directory.</p>
+<pre><code class="language-sh">python seven/prepare.py run/weedsgalore-dataset.zip run/field
+python -c "from pathlib import Path; import shutil; [shutil.copytree(Path('seven/association')/k, Path('run/parents')/k) for k in 'ABCD']"
+</code></pre>
+<p>Alternatively, refit the <a href="#seven-reproduce-the-study">original networks</a> through the blade training step, then train the candidates in a fresh directory.</p>
+<pre><code class="language-sh">python seven/association/fit.py run/field run/parents/A A
+python seven/association/fit.py run/field run/parents/B B
+python seven/association/fit.py run/field run/parents/C C
+python seven/association/leaves.py run/field run/blade run/parents/D
+</code></pre>
+<p>For either route, <code>run/parents</code> should contain <code>A/parent.f16</code>, <code>B/parent.f16</code>, <code>C/parent.f16</code> and <code>D/leaves.f16</code>. Run these commands in order. The test command reads the validation selections. The comparison always loads the original <code>field.f16</code> and <code>blade.f16</code> from <code>seven/</code>. Refitting may vary across GPU environments.</p>
+<pre><code class="language-sh">node seven/association/compare.cjs val run/field run/parents
+node seven/association/compare.cjs leaves run/field run/parents
+node seven/association/compare.cjs test run/field run/parents
+python seven/association/paired.py run/parents/test.json run/parents/paired.json
+</code></pre>
+<p>For the additional <a href="seven/association/coverage.cjs">coverage analysis</a>, use the <strong>published weights</strong>. The first command checks the released files, selection, scores, baseline agreement and rotation handling without any archives.</p>
+<pre><code class="language-sh">node seven/association/check.cjs
+node seven/association/coverage.cjs run/field run/parents/coverage.json
+python seven/association/common.py run/parents/coverage.json run/parents/common.json
+python seven/association/plot.py run/parents/paired.json run/parents/common.json run/parents/comparison.svg
+</code></pre>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="seven"><h1 id="seven-field-scout-pro--seven-views">Field Scout Pro · Seven views</h1>
 <p><a href="field.html">Open the browser tool</a> · <a href="field.html">Page source</a> · <a href="seven/train.py">Training code</a> · <a href="seven/evaluate.cjs">Evaluation code</a> · <a href="#seven-sources">Credits and reuse</a></p>
+<p><strong>Updated leaf matching.</strong> <a href="#association">Open the paired comparison and experiment plan</a> for the new weights and field results. Choose <strong>Original</strong> in the field tool to reproduce the first release described below. The soybean and cotton mode is unchanged.</p>
 <p><strong>How many plants are visible, and which leaves belong to each plant?</strong> The maize and weed tool combines two compact networks to answer those questions from an RGB photograph. A separate mode outlines individual soybean and cotton leaves. The browser runs inference on the visitor’s device.</p>
 <p>This is an independent research pipeline. It uses no checkpoints from the full Field Scout Pro v1.1 detector. Its training data, labels and evaluation differ from the <a href="#materials-v11-tiny-weed-study">v1.1 tiny weed study</a>. The accuracy estimates from that study do not transfer to these models.</p>
 <h2 id="seven-reading-the-seven-field-views">Reading the seven field views</h2>
@@ -761,7 +1153,7 @@ python -c "from pathlib import Path; import shutil; d=Path('run/models'); d.mkdi
 <p><strong>Evidence for leaf links is limited.</strong> An AI assistant selected <a href="seven/landmarks.json">47 points</a> on apparent leaves of 12 maize plants and three weeds in five June 6 test photos without viewing predictions. The supplied masks confirm the plant ID and class around each point. For each point, we checked whether a predicted leaf covered it and whether that leaf belonged to the prediction matched to the reference plant. Within each plant, we also checked whether points on different apparent leaves received distinct leaf IDs.</p>
 <p>The sample favors clear plants and lacks independent leaf outlines. It cannot establish field leaf accuracy. SoyCotton performance applies only to its own leaf task. Images taken at different heights, growth stages or sites may produce different results.</p>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="seven-sources"><h1 id="seven-sources-data-sources-model-provenance-and-reuse">Data sources, model provenance and reuse</h1>
-<p>Konlavach Mengsuwan releases the three Field Scout Pro models below, the accompanying sample photo adaptations, illustrated masks, blade and landmark annotations, and derived data for this experiment under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.</p>
+<p>Konlavach Mengsuwan releases the original three browser models and four leaf-matching candidates below, the accompanying sample photo adaptations, illustrated masks, blade and landmark annotations, and derived data for this experiment under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.</p>
 <div class="table-view" tabindex="0" role="region" aria-label="Model file, Training inputs, Intended interpretation"><table style="--table-width: 384px;">
 <thead>
 <tr>
@@ -785,8 +1177,29 @@ python -c "from pathlib import Path; import shutil; d=Path('run/models'); d.mkdi
 <td>The project’s SoyCotton leaf network, further trained with WeedsGalore training images, supplemental outlines, plant geometry, synthetic arrangements of leaf cutouts and additional SoyCotton training patches</td>
 <td>Experimental leaf separation within field plants</td>
 </tr>
+<tr>
+<td><a href="seven/association/A/parent.f16">A</a></td>
+<td>WeedsGalore training plants, initialized from the original field training checkpoint</td>
+<td>Stronger center prediction</td>
+</tr>
+<tr>
+<td><a href="seven/association/B/parent.f16">B</a></td>
+<td>WeedsGalore training plants, initialized from the same field checkpoint</td>
+<td>Emphasis on adjacent plants</td>
+</tr>
+<tr>
+<td><a href="seven/association/C/parent.f16">C</a></td>
+<td>WeedsGalore training plants, initialized randomly</td>
+<td>Adjacent plant training from scratch</td>
+</tr>
+<tr>
+<td><a href="seven/association/D/leaves.f16">D</a></td>
+<td>The project’s field leaf checkpoint, scaled training windows and WeedsGalore training masks</td>
+<td>Leaf foreground and scale adaptation</td>
+</tr>
 </tbody></table></div>
-<p>The <a href="#seven">training procedure</a> started the two base networks from independent random initializations. All three models use weights learned within this experiment. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.</p>
+<p>For the <a href="#association">paired comparison</a>, AI assistants added location annotations to WeedsGalore plant masks. The <a href="seven/association/validation.json">validation panel</a> contains 131 marked locations. Separate <a href="seven/association/early.json">May</a> and <a href="seven/association/late.json">June</a> test panels contain 277 new locations. The original plant classes and instance IDs come from Celikkan et al. The new points and within-plant pairings describe visually inferred leaves. They have no expert review. All new annotations and derived reports follow the CC BY 4.0 terms above. The <a href="#association-protocol">study protocol</a> describes the modifications, selection and evaluation.</p>
+<p>The <a href="#seven">training procedure</a> started the two base networks from independent random initializations. All seven weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.</p>
 <h2 id="seven-sources-weedsgalore">WeedsGalore</h2>
 <p>Ekin Celikkan, Timo Kunzmann, Yertay Yeskaliyev, Sibylle Itzerott, Nadja Klein and Martin Herold (2025). <a href="https://doi.org/10.1109/WACV61041.2025.00467">WeedsGalore: A Multispectral and Multitemporal UAV-Based Dataset for Crop and Weed Segmentation in Agricultural Maize Fields</a>. <em>Winter Conference on Applications of Computer Vision</em>, 4767–4777. <a href="https://doidata.gfz.de/weedsgalore_e_celikkan_2024/">GFZ data archive</a> · <a href="https://github.com/GFZ/weedsgalore#citation">Authors’ citation</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
 <p>The <a href="https://doidata.gfz.de/weedsgalore_e_celikkan_2024/weedsgalore-dataset.zip">original data ZIP</a> contains <code>weedsgalore-dataset/LICENSE.txt</code>, which identifies the data license as Attribution 4.0 International. We checked the file directly. Its SHA-256 digest is <code>9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411</code>. The authors’ software has its own license. We wrote our own training and inference code.</p>
@@ -1150,7 +1563,7 @@ python green_cover.py /path/to/PhenoBench.zip
 <p>For exact definitions, see <code>work/detail/eval/Protocol.txt</code> and <code>score.py</code> in the v1.0 training kit. See also <a href="#training">Training and reproducibility</a>.</p>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="materials"><h1 id="materials-materials-and-methods">Materials and Methods</h1>
 <p><em>Field Scout Pro v1.1 · Tiny weed detection, the v1.0 field study and the public browser analyzer</em></p>
-<p>The <a href="#seven">seven-view browser study</a> describes the separate networks trained on WeedsGalore and SoyCotton v3, the additional leaf outlines and the evaluation of parent links.</p>
+<p>The <a href="#seven">seven-view browser study</a> describes the separate networks trained on WeedsGalore and SoyCotton v3, the additional leaf outlines and the evaluation of parent links. <a href="#association-protocol">Leaf matching methods</a> describe the later paired comparison, its validation selection and the supplementary landmarks.</p>
 <p><a href="#materials-v11-tiny-weed-study">v1.1 study</a> · <a href="#materials-image-sources-and-annotations">Data</a> · <a href="#materials-plant-and-leaf-analysis">Field models</a> · <a href="#materials-paired-field-evaluation">Field evaluation</a> · <a href="#materials-semantic-segmentation-in-the-public-analyzer">Browser analysis</a> · <a href="#materials-reproducibility-and-data-access">Reproducibility</a> · <a href="#specifications">Technical supplement</a> · <a href="#results">Results and Discussion</a></p>
 <h2 id="materials-study-design">Study design</h2>
 <p>The v1.1 study asked whether replacing the tiny weed detector could increase the number of labeled weeds found while reducing unmatched detections. We defined a tiny weed by a bounding box with a longer side below 30 pixels in the analyzed image. We trained five candidate systems, chose a model and three review settings on validation photographs, then compared their final plant detections with those of the released v1.0 Detail Edition. We also retuned the original detector as a control for changes to the decision rules.</p>
@@ -1558,7 +1971,7 @@ python green_cover.py /path/to/PhenoBench.zip
 <p><a href="#materials-study-design">Back to the study design</a> · <a href="#specifications">Model training and decision rules</a> · <a href="#overview">Project overview</a></p>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="results"><h1 id="results-results-and-discussion">Results and Discussion</h1>
 <p><em>Field Scout Pro v1.1 · Tiny weed detection, the v1.0 field study and the public browser analyzer</em></p>
-<p>The <a href="#seven">seven-view browser results</a> report plant and leaf performance on different test sets. The original v1.1 tiny weed results below do not describe the new networks.</p>
+<p>The <a href="#seven">seven-view browser results</a> report plant and leaf performance on different test sets. The original v1.1 tiny weed results below do not describe the new networks. <a href="#association">The paired leaf-to-plant comparison</a> reports results and image-level uncertainty for the updated seven-view browser application.</p>
 <p><a href="#results-v11-compared-with-v10">v1.1 versus v1.0</a> · <a href="#results-field-detection-and-counts">Earlier field study</a> · <a href="#results-crop-identification">Crop identification</a> · <a href="#results-overlapping-potatoes">Potato overlap</a> · <a href="#results-earlier-component-tests">Earlier component tests</a> · <a href="#results-segmentation-and-cover-in-the-browser">Browser models</a> · <a href="#results-comparison-with-previous-studies">Previous studies</a> · <a href="#results-discussion">Discussion</a> · <a href="#results-evidence-and-reproduction">Reproduction</a></p>
 <p>On 224 test photographs, <strong>v1.1 Standard produced 49 fewer unmatched tiny weed detections and found seven fewer labeled tiny weeds</strong> than v1.0 Detail. Precision increased from 40.41% to 43.24%, while recall decreased from 60.42% to 58.80%. Mean absolute error in tiny weed counts fell from 1.804 to 1.554 weeds per photograph. The data support a reduction in counting error. They leave the change in recall uncertain.</p>
 <p>These results describe the full field application. The public photo analyzer uses separately trained models to measure visible cover. Its <a href="#results-segmentation-and-cover-in-the-browser">pixel results</a> answer a different question.</p>
@@ -3595,7 +4008,7 @@ python Run.py work/detail/train_detail.py --only qa
 <p>For every photograph, count error equals the predicted total minus the reference total. Bias averages these signed errors. MAE averages their absolute values. All photos contribute, including those without a target. Intervals use 5,000 stratified, paired resamples of whole sessions, drawing 19 and 39 sessions respectively with replacement and seed 6259. The point estimate uses the original panel. The interval ends use the 2.5th and 97.5th percentiles of finite differences. Multiply a rate difference by 100 for percentage points.</p>
 <p class="return"><a href="#contents">Back to guide contents ↑</a></p></article><article id="credits"><h1 id="credits-sources-image-credits-and-reuse">Sources, image credits and reuse</h1>
 <p>Field Scout Pro is a research project by Konlavach Mengsuwan. This public companion contains application code, the v1.0 and v1.1 training pipelines, analysis scripts, anonymized counts, visual examples and documentation. No general license has been assigned to the original project material here. Public access alone does not grant permission to redistribute that material. The specific licenses below continue to apply to third-party material.</p>
-<p>The new <a href="field.html">seven-view tool</a> uses only WeedsGalore and SoyCotton v3. The three new model weight files, sample adaptations and derived data have <a href="#seven-sources">separate CC BY 4.0 terms and source credits</a>. This grant covers the specified new materials only.</p>
+<p>The new <a href="field.html">seven-view tool</a> uses only WeedsGalore and SoyCotton v3. The three original browser model weights, <a href="#association">four leaf-matching candidates</a>, sample adaptations, additional landmark annotations and derived data have <a href="#seven-sources">separate CC BY 4.0 terms and source credits</a>. This grant covers the specified new materials only.</p>
 <h2 id="credits-browser-photo-analyzer">Browser photo analyzer</h2>
 <p><a href="analyze.html">The analyzer</a> runs on the visitor's device. The two small, independently trained segmenters use no earlier checkpoints, third-party model code, CropAndWeed data or weights from the v1.0 kit. Training used PyTorch. The project implements the WebAssembly inference engine directly. <a href="#browser">Methods, complete training recipe and limitations</a>.</p>
 <p><strong>Sugar beet model.</strong> The training copy of <a href="https://www.phenobench.org/dataset.html">PhenoBench 1.1</a> states CC BY-NC-SA 4.0. We used the RGB images and semantic labels, merged partially visible plants into the corresponding crop or weed class, resized the samples and trained a network from scratch. The resulting beet model, <code>scout/beet.f16</code>, is offered under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> for noncommercial research and evaluation. Attribute Field Scout Pro and the PhenoBench authors, note changes and preserve share-alike terms for adaptations. The <a href="https://www.phenobench.org/dataset.html">current website</a> and <a href="https://github.com/PRBonn/phenobench#frequently-asked-questions">authors' FAQ</a> list CC BY-SA 4.0. Given the difference, this publication relies on the terms provided with the archive. It makes no claim of commercial clearance. The source authors are credited in full below.</p>

@@ -1,0 +1,212 @@
+{
+  "baseline": "field/1/original",
+  "selected": "B/4/broadJoin/D",
+  "seed": 8881,
+  "repetitions": 10000,
+  "contrast": "Selected minus baseline. Rates are fractions. MAE is plants per photo.",
+  "method": "Paired image bootstrap, 95% percentile limits over finite differences. New landmark photos first, then the full test panel. Original landmarks excluded.",
+  "metrics": {
+    "pointRate": {
+      "photos": 18,
+      "baseline": 0.48736462093862815,
+      "selected": 0.8267148014440433,
+      "difference": 0.33935018050541516,
+      "low": 0.21855654887408282,
+      "high": 0.5076968503937007,
+      "valid": 10000
+    },
+    "pairRate": {
+      "photos": 18,
+      "baseline": 0.3439306358381503,
+      "selected": 0.7254335260115607,
+      "difference": 0.38150289017341044,
+      "low": 0.30922620064320605,
+      "high": 0.5075786713286713,
+      "valid": 10000
+    },
+    "overlap": {
+      "photos": 26,
+      "baseline": 0.36558048451022696,
+      "selected": 0.5058646978512782,
+      "difference": 0.14028421334105123,
+      "low": 0.08691418714179164,
+      "high": 0.19186008193865794,
+      "valid": 10000
+    },
+    "mask": {
+      "photos": 26,
+      "baseline": 0.4969387755102041,
+      "selected": 0.5368809272918862,
+      "difference": 0.03994215178168209,
+      "low": 0.022245385009251724,
+      "high": 0.05845147529767782,
+      "valid": 10000
+    },
+    "tinyRecall": {
+      "photos": 26,
+      "baseline": 0.41937925813777444,
+      "selected": 0.4284632853898562,
+      "difference": 0.009084027252081739,
+      "low": -0.003533819334707329,
+      "high": 0.022359342393275822,
+      "valid": 10000
+    },
+    "mae": {
+      "photos": 26,
+      "baseline": 22.46153846153846,
+      "selected": 22.384615384615383,
+      "difference": -0.07692307692307665,
+      "low": -3.0,
+      "high": 2.9230769230769234,
+      "valid": 10000
+    }
+  },
+  "dates": {
+    "2023-05-25": {
+      "photos": 8,
+      "markedPhotos": 7,
+      "difference": {
+        "pointRate": 0.7297297297297298,
+        "pairRate": 0.6923076923076923,
+        "overlap": 0.42859441893175276,
+        "mask": 0.006673195836693957,
+        "tinyRecall": 0.002551020408163268,
+        "mae": 0.375
+      }
+    },
+    "2023-05-30": {
+      "photos": 8,
+      "markedPhotos": 6,
+      "difference": {
+        "pointRate": 0.3904761904761904,
+        "pairRate": 0.49514563106796117,
+        "overlap": 0.22581175110247198,
+        "mask": 0.05251869617424976,
+        "tinyRecall": 0.025345622119815614,
+        "mae": 0.0
+      }
+    },
+    "2023-06-06": {
+      "photos": 8,
+      "markedPhotos": 3,
+      "difference": {
+        "pointRate": 0.15492957746478875,
+        "pairRate": 0.2959183673469387,
+        "overlap": 0.10437322665759724,
+        "mask": 0.05616005616005615,
+        "tinyRecall": -0.004228329809725095,
+        "mae": -1.5
+      }
+    },
+    "2023-06-15": {
+      "photos": 2,
+      "markedPhotos": 2,
+      "difference": {
+        "pointRate": 0.234375,
+        "pairRate": 0.28571428571428575,
+        "overlap": 0.13392918348147798,
+        "mask": 0.038768710001586715,
+        "tinyRecall": 0.09090909090909088,
+        "mae": 3.5
+      }
+    }
+  },
+  "classes": {
+    "all": {
+      "baseline": {
+        "points": 277,
+        "covered": 180,
+        "noMatch": 39,
+        "correct": 135,
+        "pairs": 346,
+        "distinct": 189,
+        "success": 119,
+        "gt": 1968,
+        "pred": 1952,
+        "mask_tp": 974,
+        "plants": 87
+      },
+      "selected": {
+        "points": 277,
+        "covered": 275,
+        "noMatch": 42,
+        "correct": 229,
+        "pairs": 346,
+        "distinct": 310,
+        "success": 251,
+        "gt": 1968,
+        "pred": 1828,
+        "mask_tp": 1019,
+        "plants": 87
+      },
+      "improved": 109,
+      "lost": 15,
+      "retained": 120,
+      "neither": 33
+    },
+    "maize": {
+      "baseline": {
+        "points": 156,
+        "covered": 118,
+        "noMatch": 19,
+        "correct": 95,
+        "pairs": 173,
+        "distinct": 103,
+        "success": 67,
+        "gt": 256,
+        "pred": 306,
+        "mask_tp": 209,
+        "plants": 53
+      },
+      "selected": {
+        "points": 156,
+        "covered": 155,
+        "noMatch": 24,
+        "correct": 127,
+        "pairs": 173,
+        "distinct": 160,
+        "success": 121,
+        "gt": 256,
+        "pred": 341,
+        "mask_tp": 214,
+        "plants": 53
+      },
+      "improved": 47,
+      "lost": 15,
+      "retained": 80,
+      "neither": 14
+    },
+    "weed": {
+      "baseline": {
+        "points": 121,
+        "covered": 62,
+        "noMatch": 20,
+        "correct": 40,
+        "pairs": 173,
+        "distinct": 86,
+        "success": 52,
+        "gt": 1712,
+        "pred": 1646,
+        "mask_tp": 765,
+        "plants": 34
+      },
+      "selected": {
+        "points": 121,
+        "covered": 120,
+        "noMatch": 18,
+        "correct": 102,
+        "pairs": 173,
+        "distinct": 150,
+        "success": 130,
+        "gt": 1712,
+        "pred": 1487,
+        "mask_tp": 805,
+        "plants": 34
+      },
+      "improved": 62,
+      "lost": 0,
+      "retained": 40,
+      "neither": 19
+    }
+  }
+}

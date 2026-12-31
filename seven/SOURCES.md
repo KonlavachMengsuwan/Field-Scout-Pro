@@ -1,14 +1,20 @@
 # Data sources, model provenance and reuse
 
-Konlavach Mengsuwan releases the three Field Scout Pro models below, the accompanying sample photo adaptations, illustrated masks, blade and landmark annotations, and derived data for this experiment under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
+Konlavach Mengsuwan releases the original three browser models and four leaf-matching candidates below, the accompanying sample photo adaptations, illustrated masks, blade and landmark annotations, and derived data for this experiment under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
 
 | Model file | Training inputs | Intended interpretation |
 |---|---|---|
 | `field.f16` | WeedsGalore training images, semantic classes and individual plant masks | Maize and pooled weed instances |
 | `soy.f16` | SoyCotton v3 training images and individual leaf masks | Soybean and cotton leaf instances |
 | `blade.f16` | The project’s SoyCotton leaf network, further trained with WeedsGalore training images, supplemental outlines, plant geometry, synthetic arrangements of leaf cutouts and additional SoyCotton training patches | Experimental leaf separation within field plants |
+| [A](association/A/parent.f16) | WeedsGalore training plants, initialized from the original field training checkpoint | Stronger center prediction |
+| [B](association/B/parent.f16) | WeedsGalore training plants, initialized from the same field checkpoint | Emphasis on adjacent plants |
+| [C](association/C/parent.f16) | WeedsGalore training plants, initialized randomly | Adjacent plant training from scratch |
+| [D](association/D/leaves.f16) | The project’s field leaf checkpoint, scaled training windows and WeedsGalore training masks | Leaf foreground and scale adaptation |
 
-The [training procedure](README.md) started the two base networks from independent random initializations. All three models use weights learned within this experiment. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
+For the [paired comparison](association/README.md), AI assistants added location annotations to WeedsGalore plant masks. The [validation panel](association/validation.json) contains 131 marked locations. Separate [May](association/early.json) and [June](association/late.json) test panels contain 277 new locations. The original plant classes and instance IDs come from Celikkan et al. The new points and within-plant pairings describe visually inferred leaves. They have no expert review. All new annotations and derived reports follow the CC BY 4.0 terms above. The [study protocol](association/methods.md) describes the modifications, selection and evaluation.
+
+The [training procedure](README.md) started the two base networks from independent random initializations. All seven weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
 
 ## WeedsGalore
 

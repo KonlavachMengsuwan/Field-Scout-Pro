@@ -8,8 +8,8 @@
 <title>Seven views · Field Scout Pro</title>
 <meta name="description" content="Detect maize and weeds, outline visible leaves and inspect parent plants in your own field photo. Seven views run in the browser with no separate model kit.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23103e33'/%3E%3Cpath fill='%23ddf49d' d='M18 29Q3 28 5 13Q21 13 18 29M20 24Q17 5 35 6Q36 24 20 24'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="seven/field.css">
-<script src="seven/ui.js" defer></script>
+<link rel="stylesheet" href="seven/field.css?v=2">
+<script src="seven/ui.js?v=2" defer></script>
 </head>
 <body>
 <header><nav>
@@ -28,6 +28,8 @@
 <div class="sourceRow">
 <div><label for="domain">Field type</label>
 <select id="domain"><option value="field">Maize &amp; weeds · 7 views</option><option value="soy">Soybean &amp; cotton · leaves only</option></select></div>
+<div id="methodRow"><label for="profile">Leaf matching</label>
+<select id="profile"><option value="updated">Updated</option><option value="original">Original</option></select></div>
 <div class="samples" aria-label="Sample photos"><span>Try a sample</span>
 <button data-photo="row">Maize row</button><button data-photo="dense">Dense weeds</button><button data-photo="cotton">Broad leaves</button></div>
 </div>
@@ -47,7 +49,7 @@
 <div class="asideNote" id="scope"></div>
 </div>
 <div class="work">
-<div class="workHeading"><h2 id="viewTitle">Plants &amp; leaves</h2><button id="original" aria-pressed="false" disabled>Original</button></div>
+<div class="workHeading"><h2 id="viewTitle">Plants &amp; leaves</h2><button id="original" aria-pressed="false" disabled>Photo only</button></div>
 <div class="viewport" id="frame">
 <canvas id="photo" width="600" height="600" aria-label="Prediction overlay. Use the plant or leaf selector below to inspect an object."></canvas>
 <div class="loading" id="loading" role="status">Preparing the browser models…</div>
@@ -64,6 +66,9 @@
 <label id="selectLabel" class="over" for="item">Inspect a plant</label>
 <div class="picker"><select id="item" disabled><option>All plants</option></select><button id="next" aria-label="Inspect next instance" disabled>→</button></div>
 <p id="detail" aria-live="polite">Select a plant in the photo or use this list.</p>
+<div id="relations" hidden>
+<button type="button" id="trace">Show parent plant</button>
+<div id="siblings" role="group" aria-label="Leaves assigned to this plant"></div></div>
 <div class="divider"></div>
 <label class="over" for="output">Export</label>
 <select id="output">
@@ -78,16 +83,17 @@
 <div class="explain"><h3 id="whyTitle">Hierarchical panoptic segmentation</h3><p id="why"></p></div>
 <section id="about">
 <div class="over">Research notes &nbsp; / &nbsp; Seven views</div>
-<h2>What can this photo tell you?</h2>
+<h2>Which leaves belong to the same plant?</h2>
+<p class="study">Choose <b>Leaf instances</b>, select a leaf and choose <b>Show parent plant</b>. Follow the numbered leaf links to inspect its neighbors. Switch between <b>Updated</b> and <b>Original</b> to compare the same photo. Each model numbers its own plants and leaves. <a href="guide.html#association">Compare the test results ↗</a></p>
 <div class="notes">
 <div><h3>Choose a comparable view</h3><p>For all seven tasks, use a close, straight-down view of young maize with weeds. The training images span roughly 1.5 m. Distant landscape photos and unfamiliar crops can give misleading results. The soybean and cotton option supports two leaf views only.</p></div>
 <div><h3>Check the outlines</h3><p>A plant can be split into several masks, or two plants can merge. Leaf links are experimental. Tiny leaves, overlapping plants and shaded areas are especially hard to resolve. These predictions are for field inspection and research.</p></div>
 <div><h3>Keep your photo local</h3><p>Drop a JPEG, PNG or WebP up to 32 MB and 50 megapixels. Your browser loads small model files automatically. It sends no photos, filenames or predictions to a server. Images are resized for analysis. Exports refer to that grid.</p></div>
 </div>
 <details><summary>How the seven views were trained and tested</summary>
-<p>We trained a plant network and a leaf network from scratch on openly licensed photos. We then adapted our own leaf network to maize and weeds using 203 AI-assisted leaf outlines. They are separate from the v1.1 YOLO detector. The seven-view tool estimates maize, weed and visible leaf instances. It does not identify the twelve weed species or reproduce the full model kit’s settings.</p>
-<p id="testNote">On 26 held-out maize field photos, predicted masks overlapped the labeled area by 66.4% for maize and 71.1% for weeds (intersection over union). Individual plants were harder to separate. Plant mask F1 was 49.7% at 0.50 IoU. In a separate exploratory check, 29 of 47 selected leaf points were assigned to the correct plant. These points favor conspicuous leaves and cannot establish accuracy for the whole field.</p>
-<p><a href="guide.html#seven">Training and test results</a> · <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/blob/main/seven/README.md">Reproduce the study ↗</a> · <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/blob/main/seven/SOURCES.md">Data sources, changes and terms ↗</a></p>
+<p>We trained our original networks from scratch on openly licensed photos, adding 203 AI-assisted leaf outlines. Updated matching gives extra weight to neighboring plants and evaluates each photo at four rotations. We trained the leaf network at two scales. Original matching uses one pass and can be faster on smaller devices. Both options are separate from the v1.1 YOLO detector. The seven-view tool estimates maize, weed and visible leaf instances. It does not identify the twelve weed species or reproduce the full model kit’s settings.</p>
+<p id="testNote">On 18 test photos, the updated model linked 229 of 277 marked leaf locations to the correct plant. The original linked 135. Both models found a leaf at 179 of these points. Among those, correct links changed from 135 to 141. Most of the gain came from finding additional leaves. The smaller change in assignment alone remains uncertain. AI assistants marked the points on 87 plants without seeing predictions. The sample favors visible leaves and lacks expert verification. Check the outlines before relying on counts.</p>
+<p><a href="guide.html#association-protocol">How we tested the update</a> · <a href="guide.html#seven">Original models</a> · <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/blob/main/seven/association/methods.md">Reproduce the study ↗</a> · <a href="https://github.com/KonlavachMengsuwan/Field-Scout-Pro/blob/main/seven/SOURCES.md">Data sources, changes and terms ↗</a></p>
 </details>
 </section>
 </main>

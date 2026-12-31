@@ -121,3 +121,15 @@ footer p{max-width:1080px;font-size:13px;color:#e3efdf;margin-top:7px}
   aside{padding:18px 15px}
 }
 @media(max-width:370px){#views span{display:none}.sourceRow label{width:100%}.tools button{padding:5px;min-width:30px}}
+
+#methodRow select{min-width:118px}
+#relations:not([hidden]){display:grid;gap:8px;margin:6px 0}
+#trace{background:#e5f1d7;text-align:left;border-color:#94b57c}
+#trace:hover{background:#cee8af}
+#siblings{display:flex;flex-wrap:wrap;gap:5px;max-height:138px;overflow:auto;padding:3px}
+#siblings:empty{display:none}
+#siblings button{font-size:13px;font-weight:600;min-height:34px;padding:5px 8px}
+#siblings button[aria-pressed=true]{background:var(--forest);color:white}
+.study{max-width:920px;color:#405a4f;margin:13px 0 18px;font-size:16px}
+.study a{font-weight:600}
+@media(min-width:901px) and (max-width:1080px){.samples span{display:none}}
