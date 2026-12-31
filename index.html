@@ -62,6 +62,8 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 #study td,#study th{padding:9px 4px}#case11{margin:0 7px;min-width:0;flex:1}#study .switch{flex-wrap:nowrap;gap:0;margin:13px 0}
 #study .switch button{padding:9px 13px;text-align:center}#caseNumbers{margin-top:8px}#caseSummary{min-height:42px}
 #study .learn11{margin-top:20px}.archive-tag{font-size:13px;font-weight:600;color:#527060;margin-bottom:8px}
+#study details{margin-top:22px;border-block:1px solid #c8d6c6;padding:14px 0}
+#study summary{cursor:pointer;color:#115640;font-weight:600}#study details p{margin:12px 0 0}
 #views .intro{padding-top:0}#evidence{padding-top:26px;margin-top:0}
 #load{margin-top:12px}#load p+p{margin-top:12px}.actions input[hidden],.actions button[hidden]{display:none}
 @media(min-width:921px){#v11 figure{grid-column:1;grid-row:1}#v11 .words{grid-column:2;grid-row:1}}
@@ -107,8 +109,8 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 </section>
 <section id="study" aria-labelledby="summaryTitle">
 <div class="kicker">Field study &nbsp; / &nbsp; CropAndWeed · 58 sessions</div>
-<h2 id="summaryTitle">Fewer false alarms, seven fewer weeds found</h2>
-<p>On the same 224 photos, v1.1 Standard produced 49 fewer unmatched tiny boxes than v1.0. It found 254 of 432 labeled tiny weeds. Change the model below to see how this balance shifts across the test set and within each photograph.</p>
+<h2 id="summaryTitle">49 fewer false alarms, seven fewer tiny weeds found</h2>
+<p>On the same 224 test photos, v1.1 Standard found 254 of 432 labeled tiny weeds, compared with 261 for v1.0. Unmatched tiny boxes fell from 435 to 386. Change the model below to see how this balance shifts across the test set and within each photograph.</p>
 <div class="split11"><div>
 <div class="explorer-head"><label for="system11"><b>Compare v1.0 with</b></label><select id="system11">
 <optgroup label="v1.1 · YOLO11s-seg"><option value="B">B · Standard</option><option value="strict">B · Fewer alerts</option><option value="wide">B · Wider search</option></optgroup>
@@ -123,6 +125,10 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 <div id="caseNumbers" aria-live="polite"></div>
 <p id="caseSummary" class="note"></p>
 </div></div>
+<details><summary>Why did we select Standard if it found fewer weeds here?</summary>
+<p>We chose the model using a separate set of 204 validation photos. On those photos, Standard found three more tiny weeds than v1.0 and produced 20 fewer false alarms. We fixed the settings before testing.</p>
+<p>On the 224 test photos, Standard picked up 17 tiny weeds that v1.0 missed, but lost 24 earlier matches. Precision rose by 2.82 percentage points. The estimated change in recall was −1.62 points, with a 95% interval from −4.26 to +1.66. A new field could show a different balance.</p>
+<p>To inspect more possible weeds, compare <b>Wider search</b> with v1.0. For a shorter review list, try <b>Fewer alerts</b>. All three settings use the same trained detector.</p></details>
 <div class="learn11"><a href="guide.html#materials-v11-tiny-weed-study">Materials and Methods</a><a href="guide.html#results-v11-compared-with-v10">Results and Discussion</a><a href="data/v11/paired.csv" download>Anonymous counts ↓</a></div>
 </section>
 <section id="views"><div class="intro"><div class="sup">v1.0 gallery &nbsp; / &nbsp; Saved predictions</div><h2>From a field row to a single leaf</h2>
