@@ -10,9 +10,15 @@ The seven views cover plant and leaf detection, semantic segmentation, plant pan
 
 Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. The seven-view models use only WeedsGalore and SoyCotton v3. Both datasets and the released browser weights use [CC BY 4.0](seven/SOURCES.md).
 
-**Separate small leaves.** The new **Leaf detail** mode zooms in on each detected plant. Select **Leaf instances** and use **Zoom to plant** to inspect the outlines. For a crowded plant, choose **Isolate plant** and draw a box around it. **Full photo** restores automatic analysis. Photos stay on your device.
+**Separate crowded leaves automatically.** Open a photo or try **Dense weeds**. The default **Crowded leaves** mode revisits each large plant outline before separating individual leaves. Choose **Leaf instances** and **Inspect neighbors** to see where plants meet. Compare the outlines with **Photo only**. No drawing is required.
 
-On the main test panel, automatic matches rose from 92 to **155 of 288** marked blades and from 41 to **78 of 130** small weed blades. Automatic overlap results were mixed (3 to 2 of 30 and 3 to 5 of 39 in a second panel). Simulated user boxes yielded 6/30 and 10/39. These exploratory results come from AI-assisted annotations on one field. An extra segment may represent a false split.
+On 19 test images, Crowded leaves matched **17 of 97 overlapping leaves**, up from 13 with Leaf detail. It matched **241 of 476** marked leaves overall, up from 216, and **98 of 181** small weed leaves, up from 87. Both methods matched 6 of 28 crossings on newly marked plants. Most overlapping leaves still went unmatched. These exploratory results use AI-assisted annotations from one maize field.
+
+[Automatic comparison and images](seven/crowd/README.md) · [Three new training runs](seven/crowd/training.md) · [Test records](seven/crowd/results.json)
+
+**Earlier Leaf detail mode.** Choose **Leaf detail** for the previous automatic outlines. To focus on one plant, use **Zoom to plant**. For optional manual assistance choose **Isolate plant** and draw a box. **Full photo** restores automatic analysis.
+
+In the earlier comparison with Stem links, automatic matches on the main test panel rose from 92 to **155 of 288** marked blades and from 41 to **78 of 130** small weed blades. Automatic overlap results were mixed (3 to 2 of 30 and 3 to 5 of 39 in a second panel). Simulated user boxes yielded 6/30 and 10/39. These exploratory results come from AI-assisted annotations on one field. An extra segment may represent a false split.
 
 [Before and after images, methods and results](seven/detail/README.md) · [Three training runs](seven/detail/training.md) · [Limits of assisted analysis](seven/detail/README.md#assisted-analysis-and-additional-plants)
 

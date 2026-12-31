@@ -7,5 +7,7 @@
   "association/D/leaves.f16": "327264ddd413093b3448bab4ec75e74dc24aa8f77a4faa70b38a6d54379c4686",
   "stem/B/stem.f16": "d3a890f1e42c60899d144450faf4c6fb122d04f2426ed398a885b5486c7cabae",
   "detail/focus/leaf.f16": "aa5a96eb555942035d9cdeff37f8794ec73b33108fe6b208ae09fdcde256f36c",
-  "detail/box/box.f16": "bd8d7f8d75296275cc1f0c2c45fc3ccdc488b344517f35f1a8eec4564f0baaba"
+  "detail/box/box.f16": "bd8d7f8d75296275cc1f0c2c45fc3ccdc488b344517f35f1a8eec4564f0baaba",
+  "crowd/repair/mask.f16": "035c6aab88c0c38a3d20e19eeb1dae7869b061e29a39a91d0fc7fb6b2676f32e",
+  "crowd/mixed/leaf.f16": "5ad66dfede8af9765fc35980077d3213a2e879fc2c22edd6eab454cef91e52b5"
 }

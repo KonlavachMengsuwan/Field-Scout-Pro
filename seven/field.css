@@ -149,3 +149,7 @@ footer p{max-width:1080px;font-size:13px;color:#e3efdf;margin-top:7px}
 #isolate{background:#e5f1d7;border-color:#94b57c}
 #isolate[aria-pressed=true]{color:white;background:#154f40}
 #photo.boxing{touch-action:none;cursor:crosshair}
+#inspectGroup{background:#154f40;border-color:#154f40;color:white;font-weight:600}
+#inspectGroup:hover{background:#0b372e}
+#inspectGroup:disabled{opacity:.55}
+#crowdTools{margin:0 0 11px}

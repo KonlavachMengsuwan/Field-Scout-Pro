@@ -1,0 +1,189 @@
+{
+  "chosen": {
+    "min": 90,
+    "cut": 0.72,
+    "keep": 0.06
+  },
+  "scores": [
+    {
+      "config": {
+        "min": 0
+      },
+      "all": 0.6034863,
+      "overlap": 0.3437662,
+      "eligible": 30,
+      "mask": 0.6183688,
+      "maskPQ": 0.4278069,
+      "tinyRecall": 0.5093708,
+      "objective": 0.4420648
+    },
+    {
+      "config": {
+        "min": 90,
+        "cut": 0.38,
+        "keep": 0.06
+      },
+      "all": 0.6173462,
+      "overlap": 0.3348437,
+      "eligible": 29,
+      "mask": 0.6193036,
+      "maskPQ": 0.428477,
+      "tinyRecall": 0.5167336,
+      "objective": 0.442385
+    },
+    {
+      "config": {
+        "min": 90,
+        "cut": 0.38,
+        "keep": 0.26
+      },
+      "all": 0.6145364,
+      "overlap": 0.3336144,
+      "eligible": 29,
+      "mask": 0.6193036,
+      "maskPQ": 0.4269065,
+      "tinyRecall": 0.5147256,
+      "objective": 0.4406145
+    },
+    {
+      "config": {
+        "min": 90,
+        "cut": 0.55,
+        "keep": 0.06
+      },
+      "all": 0.6362618,
+      "overlap": 0.3585927,
+      "eligible": 31,
+      "mask": 0.6263146,
+      "maskPQ": 0.437018,
+      "tinyRecall": 0.5200803,
+      "objective": 0.4598438
+    },
+    {
+      "config": {
+        "min": 90,
+        "cut": 0.55,
+        "keep": 0.26
+      },
+      "all": 0.6266377,
+      "overlap": 0.3561778,
+      "eligible": 31,
+      "mask": 0.6239776,
+      "maskPQ": 0.4347202,
+      "tinyRecall": 0.5174029,
+      "objective": 0.4556238
+    },
+    {
+      "config": {
+        "min": 90,
+        "cut": 0.72,
+        "keep": 0.06
+      },
+      "all": 0.6366967,
+      "overlap": 0.3706196,
+      "eligible": 32,
+      "mask": 0.6314559,
+      "maskPQ": 0.4415457,
+      "tinyRecall": 0.5281124,
+      "objective": 0.4670734
+    },
+    {
+      "config": {
+        "min": 90,
+        "cut": 0.72,
+        "keep": 0.26
+      },
+      "all": 0.6393787,
+      "overlap": 0.3682386,
+      "eligible": 32,
+      "mask": 0.626782,
+      "maskPQ": 0.4387305,
+      "tinyRecall": 0.521419,
+      "objective": 0.4654401
+    },
+    {
+      "config": {
+        "min": 240,
+        "cut": 0.38,
+        "keep": 0.06
+      },
+      "all": 0.6170197,
+      "overlap": 0.3348437,
+      "eligible": 29,
+      "mask": 0.619771,
+      "maskPQ": 0.4299009,
+      "tinyRecall": 0.5160643,
+      "objective": 0.4425212
+    },
+    {
+      "config": {
+        "min": 240,
+        "cut": 0.38,
+        "keep": 0.26
+      },
+      "all": 0.6138811,
+      "overlap": 0.3336144,
+      "eligible": 29,
+      "mask": 0.6211732,
+      "maskPQ": 0.4295524,
+      "tinyRecall": 0.5160643,
+      "objective": 0.4411137
+    },
+    {
+      "config": {
+        "min": 240,
+        "cut": 0.55,
+        "keep": 0.06
+      },
+      "all": 0.6360546,
+      "overlap": 0.3585927,
+      "eligible": 31,
+      "mask": 0.6239776,
+      "maskPQ": 0.4348756,
+      "tinyRecall": 0.5174029,
+      "objective": 0.4590958
+    },
+    {
+      "config": {
+        "min": 240,
+        "cut": 0.55,
+        "keep": 0.26
+      },
+      "all": 0.626412,
+      "overlap": 0.3561778,
+      "eligible": 31,
+      "mask": 0.6230428,
+      "maskPQ": 0.4336592,
+      "tinyRecall": 0.5160643,
+      "objective": 0.4552213
+    },
+    {
+      "config": {
+        "min": 240,
+        "cut": 0.72,
+        "keep": 0.06
+      },
+      "all": 0.6368214,
+      "overlap": 0.3706196,
+      "eligible": 32,
+      "mask": 0.6281842,
+      "maskPQ": 0.4380145,
+      "tinyRecall": 0.5227577,
+      "objective": 0.4658629
+    },
+    {
+      "config": {
+        "min": 240,
+        "cut": 0.72,
+        "keep": 0.26
+      },
+      "all": 0.6395259,
+      "overlap": 0.3682386,
+      "eligible": 32,
+      "mask": 0.624445,
+      "maskPQ": 0.4359707,
+      "tinyRecall": 0.5180723,
+      "objective": 0.4645902
+    }
+  ]
+}

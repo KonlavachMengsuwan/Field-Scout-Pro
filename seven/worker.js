@@ -1,6 +1,6 @@
 /* This worker fetches fixed same-site assets only. Image bytes stay inside the worker. */
 'use strict';
-importScripts('net.js','decode.js','association/infer.js','stem/predict.js','stem/connect.js','detail/infer.js');
+importScripts('net.js','decode.js','association/infer.js','stem/predict.js','stem/connect.js','detail/infer.js','crowd/infer.js');
 const release={"id":"B/4/broadJoin/D","files":["association/B/parent.f16","association/D/leaves.f16"],"passes":4,"method":"broadJoin"};
 const stemConfig={"localizer":"B/4/peak","strength":0};
 const [stemName,stemPasses,stemMode]=stemConfig.localizer.split('/');
@@ -10,6 +10,9 @@ const detailConfig={"model":"focus","passes":1,"cut":0.32,"radius":8,"shift":0.8
 const boxConfig={"passes":4,"cut":0.65};
 const fine={...connected,id:'B/4/broadJoin/'+detailConfig.model+'-'+detailConfig.passes+'+stem-'+stemConfig.localizer,
   files:[connected.files[0],'detail/'+detailConfig.model+'/leaf.f16',connected.files[2],'detail/box/box.f16']};
+const crowdConfig={"mask":{"min":90,"cut":0.72,"keep":0.06},"leaf":{"name":"mixed","passes":2,"cut":0.32,"refine":true,"trim":0.4}};
+const crowded={...connected,id:'B/4/broadJoin/repair-mixed-2+stem-'+stemConfig.localizer,
+  files:[connected.files[0],'crowd/mixed/leaf.f16',connected.files[2],'crowd/repair/mask.f16']};
 const baseline={id:'field/1/original',files:['field.f16','blade.f16'],passes:1,method:'original'};
 let active=null,loaded=null;
 async function asset(file,hash){
@@ -22,7 +25,7 @@ async function asset(file,hash){
   return bytes;
 }
 async function initialize(kind,profile) {
-  const res=await fetch('models.json?v=4',{credentials:'omit',referrerPolicy:'no-referrer'});
+  const res=await fetch('models.json?v=5',{credentials:'omit',referrerPolicy:'no-referrer'});
   if(!res.ok)throw Error('Model list unavailable');
   const hashes=await res.json();
   const get=name=>asset(name,hashes[name]);
@@ -32,7 +35,7 @@ async function initialize(kind,profile) {
 }
 onmessage=async({data})=>{
   const {kind,w,h,pixels}=data;
-  const profile=data.profile==='detail'?fine:data.profile==='stem'?connected:data.profile==='updated'?release:baseline;
+  const profile=data.profile==='crowd'?crowded:data.profile==='detail'?fine:data.profile==='stem'?connected:data.profile==='updated'?release:baseline;
   const key=kind==='field'?profile.id:'soy';
   try{
     if(kind!=='field'&&kind!=='soy')throw Error('Unknown field type');
@@ -49,7 +52,12 @@ onmessage=async({data})=>{
       SevenParent.group(SevenParent.predict(loaded[0],pixels,w,h,profile.passes),w,h,profile.method):
       SevenDecode.decode(loaded[0].run(pixels,w,h),w,h,kind);
     let maps;
-    if(field&&(profile===connected||profile===fine)){
+    if(field&&profile===crowded){
+      postMessage({status:'Separating neighboring plants…'});
+      const offers=SevenCrowd.candidates(loaded[3],pixels,w,h,result,1);
+      result=SevenCrowd.repair(result,offers,w,h,crowdConfig.mask);
+    }
+    if(field&&(profile===connected||profile===fine||profile===crowded)){
       postMessage({status:'Estimating visible leaf bases and plant junctions…'});
       maps=StemPredict.predict(loaded[2],pixels,w,h,Number(stemPasses));
       result=StemConnect.reunite(result,maps,w,stemConfig.strength);
@@ -57,7 +65,11 @@ onmessage=async({data})=>{
     const transfer=[result.semantic.buffer,result.ids.buffer];
     if(field){
       let leaves;
-      if(profile===fine){
+      if(profile===crowded){
+        postMessage({status:'Checking leaf boundaries from two orientations…'});
+        const parts=SevenDetail.predict(loaded[1],pixels,w,h,result,crowdConfig.leaf.passes);
+        leaves=SevenCrowd.separate(result,parts,w,h,crowdConfig.leaf);
+      }else if(profile===fine){
         postMessage({status:'Separating leaves on individual plants…'});
         const parts=SevenDetail.predict(loaded[1],pixels,w,h,result,detailConfig.passes);
         leaves=SevenDetail.decode(result,parts,w,h,detailConfig);

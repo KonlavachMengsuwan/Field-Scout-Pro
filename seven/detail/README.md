@@ -12,7 +12,7 @@
 
 ## Inspect a field photo
 
-1. Open a close overhead photo of young maize and weeds, or try **Dense weeds**. Leave **Leaf detail** selected. Choose **Leaf instances** and toggle **Show connections** to see the boundaries clearly.
+1. Open a close overhead photo of young maize and weeds, or try **Dense weeds**. Switch from **Crowded leaves** to **Leaf detail** to reproduce this study. The [automatic overlap comparison](../crowd/README.md) describes the default mode. Choose **Leaf instances** and toggle **Show connections** to see the boundaries clearly.
 2. Select a leaf and choose **Zoom to plant**. Follow **Show parent plant** or a numbered leaf button to inspect the group. Switch to **Stem links** for the earlier leaf masks.
 3. For a crowded plant, select **Isolate plant** and drag a tight rectangle around its visible extent. Include its tips and as little neighboring foliage as possible. Choose **Redraw box** if the outline looks wrong. **Full photo** restores automatic analysis.
 

@@ -1,0 +1,3498 @@
+{
+  "selection": {
+    "best": {
+      "focus": {
+        "mask": {
+          "min": 90,
+          "cut": 0.72,
+          "keep": 0.06
+        },
+        "leaf": {
+          "name": "focus",
+          "passes": 2,
+          "cut": 0.32,
+          "refine": true,
+          "trim": 0
+        }
+      },
+      "clean": {
+        "mask": {
+          "min": 90,
+          "cut": 0.72,
+          "keep": 0.06
+        },
+        "leaf": {
+          "name": "clean",
+          "passes": 2,
+          "cut": 0.32,
+          "refine": true,
+          "trim": 0
+        }
+      },
+      "mixed": {
+        "mask": {
+          "min": 90,
+          "cut": 0.72,
+          "keep": 0.06
+        },
+        "leaf": {
+          "name": "mixed",
+          "passes": 2,
+          "cut": 0.32,
+          "refine": true,
+          "trim": 0.4
+        }
+      }
+    },
+    "id": "mixed/90/2/0.32/1/0.4",
+    "selected": {
+      "mask": {
+        "min": 90,
+        "cut": 0.72,
+        "keep": 0.06
+      },
+      "leaf": {
+        "name": "mixed",
+        "passes": 2,
+        "cut": 0.32,
+        "refine": true,
+        "trim": 0.4
+      }
+    },
+    "passed": true
+  },
+  "scores": {
+    "baseline": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 122.0918577
+      },
+      "prior": {
+        "n": 100,
+        "hits": 87,
+        "sumIoU": 58.5114302
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 67.8298971
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 6,
+        "sumIoU": 3.9788894
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.6705634
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 77.4212943
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.481209,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7777778,
+        "pq": 0.5473208
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 2
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.4042911
+    },
+    "repaired": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.7087456
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.9531285
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 69.1590493
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1480459
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.4481773
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 79.2605684
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.313974,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7559055,
+        "pq": 0.5403775
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 32,
+      "objective": 0.4233872
+    },
+    "focus/0/1/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 122.0918577
+      },
+      "prior": {
+        "n": 100,
+        "hits": 87,
+        "sumIoU": 58.5114302
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 67.8298971
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 6,
+        "sumIoU": 3.9788894
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.6705634
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 77.4212943
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.481209,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7777778,
+        "pq": 0.5473208
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 2
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.4042911
+    },
+    "focus/0/1/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 122.7556636
+      },
+      "prior": {
+        "n": 100,
+        "hits": 88,
+        "sumIoU": 59.1082235
+      },
+      "both": 80,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 67.3587724
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 7,
+        "sumIoU": 4.4823777
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.7992786
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 76.956385
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.5740709,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7777778,
+        "pq": 0.5487948
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.4134906
+    },
+    "focus/0/1/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 176,
+        "sumIoU": 119.8121411
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.056641
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 66.2631439
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 7,
+        "sumIoU": 4.6095623
+      },
+      "maize": {
+        "n": 127,
+        "hits": 65,
+        "sumIoU": 43.3269271
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 76.485214
+      },
+      "complete": {
+        "n": 65,
+        "hits": 47,
+        "sumIoU": 33.0477317,
+        "predicted": 59,
+        "plants": 15,
+        "f1": 0.7580645,
+        "pq": 0.5330279
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 2
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 30,
+      "objective": 0.4069195
+    },
+    "focus/0/1/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 177,
+        "sumIoU": 120.546039
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 57.6241045
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 65.8157815
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1311966
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.4838259
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 76.0622131
+      },
+      "complete": {
+        "n": 65,
+        "hits": 47,
+        "sumIoU": 33.1755743,
+        "predicted": 59,
+        "plants": 15,
+        "f1": 0.7580645,
+        "pq": 0.5350899
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 30,
+      "objective": 0.4161779
+    },
+    "focus/0/2/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 122.5251092
+      },
+      "prior": {
+        "n": 100,
+        "hits": 87,
+        "sumIoU": 58.3875576
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 67.1840739
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.4683595
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.2502423
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 77.2748669
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.2431172,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7777778,
+        "pq": 0.5435415
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4327557
+    },
+    "focus/0/2/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 122.2993733
+      },
+      "prior": {
+        "n": 100,
+        "hits": 87,
+        "sumIoU": 58.5503032
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 67.249111
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 4.9422868
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.4337135
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 76.8656599
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.3355087,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7777778,
+        "pq": 0.5450081
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 30,
+      "objective": 0.4225459
+    },
+    "focus/0/2/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 177,
+        "sumIoU": 119.5216623
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 57.5759774
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 64.8404093
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.4537488
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 44.6050708
+      },
+      "weed": {
+        "n": 144,
+        "hits": 109,
+        "sumIoU": 74.9165915
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.5216912,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5363471
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4244332
+    },
+    "focus/0/2/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 175,
+        "sumIoU": 118.9348645
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 57.7241796
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 93,
+        "sumIoU": 64.5331848
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 4.9335933
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 44.7938242
+      },
+      "weed": {
+        "n": 144,
+        "hits": 107,
+        "sumIoU": 74.1410403
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.6512853,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5384206
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 30,
+      "objective": 0.4120572
+    },
+    "focus/90/1/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.7087456
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.9531285
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 69.1590493
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1480459
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.4481773
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 79.2605684
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.313974,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7559055,
+        "pq": 0.5403775
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 32,
+      "objective": 0.4233872
+    },
+    "focus/90/1/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 124.3679831
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.5260685
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 69.1690324
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1581329
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 45.0664982
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 79.3014848
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.3832927,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7559055,
+        "pq": 0.5414692
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 32,
+      "objective": 0.4225739
+    },
+    "focus/90/1/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 123.5522188
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.6815042
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 68.2097229
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1480459
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.2477304
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 78.3044884
+      },
+      "complete": {
+        "n": 65,
+        "hits": 47,
+        "sumIoU": 33.4290715,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.752,
+        "pq": 0.5348651
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 32,
+      "objective": 0.4206091
+    },
+    "focus/90/1/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 178,
+        "sumIoU": 123.1731342
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.22562
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 68.1958661
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1581329
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.8515693
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 78.3215649
+      },
+      "complete": {
+        "n": 65,
+        "hits": 47,
+        "sumIoU": 33.4888924,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.752,
+        "pq": 0.5358223
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 32,
+      "objective": 0.4197823
+    },
+    "focus/90/2/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 184,
+        "sumIoU": 126.6051316
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.1829884
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 69.0829524
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 11,
+        "sumIoU": 6.7845478
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.7825466
+      },
+      "weed": {
+        "n": 144,
+        "hits": 115,
+        "sumIoU": 80.8225849
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.2283678,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7559055,
+        "pq": 0.5390294
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.4552443
+    },
+    "focus/90/2/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 184,
+        "sumIoU": 126.7809983
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.2752928
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 69.204187
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 11,
+        "sumIoU": 6.7568172
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.864079
+      },
+      "weed": {
+        "n": 144,
+        "hits": 115,
+        "sumIoU": 80.9169193
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.2832129,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7559055,
+        "pq": 0.5398931
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.4553307
+    },
+    "focus/90/2/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 124.2764253
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.863033
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 66.9718051
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 11,
+        "sumIoU": 6.6715757
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.6877003
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 78.588725
+      },
+      "complete": {
+        "n": 65,
+        "hits": 47,
+        "sumIoU": 33.3325891,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.752,
+        "pq": 0.5333214
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.4479929
+    },
+    "focus/90/2/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.0073606
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.9673469
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 67.1198927
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 10,
+        "sumIoU": 6.1588105
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.7669426
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 78.240418
+      },
+      "complete": {
+        "n": 65,
+        "hits": 47,
+        "sumIoU": 33.4155278,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.752,
+        "pq": 0.5346484
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 32,
+      "objective": 0.4377692
+    },
+    "clean/0/1/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 175,
+        "sumIoU": 119.5622977
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.8970283
+      },
+      "both": 74,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 65.3606802
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 6,
+        "sumIoU": 3.9706567
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.5836593
+      },
+      "weed": {
+        "n": 144,
+        "hits": 108,
+        "sumIoU": 74.9786385
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.4716586,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.765625,
+        "pq": 0.5386197
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 2
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.3945136
+    },
+    "clean/0/1/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 176,
+        "sumIoU": 120.3388487
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.5149557
+      },
+      "both": 75,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 65.4311527
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 6,
+        "sumIoU": 3.9793697
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.2980261
+      },
+      "weed": {
+        "n": 144,
+        "hits": 108,
+        "sumIoU": 75.0408226
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.6331636,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.765625,
+        "pq": 0.5411432
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 2
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.3956884
+    },
+    "clean/0/1/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 170,
+        "sumIoU": 116.1254752
+      },
+      "prior": {
+        "n": 100,
+        "hits": 83,
+        "sumIoU": 56.0234238
+      },
+      "both": 74,
+      "small": {
+        "n": 115,
+        "hits": 90,
+        "sumIoU": 62.6183056
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 6,
+        "sumIoU": 3.9706567
+      },
+      "maize": {
+        "n": 127,
+        "hits": 66,
+        "sumIoU": 43.8892113
+      },
+      "weed": {
+        "n": 144,
+        "hits": 104,
+        "sumIoU": 72.2362639
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.6938234,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5391012
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 2
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.3847318
+    },
+    "clean/0/1/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 171,
+        "sumIoU": 116.9499431
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.5821806
+      },
+      "both": 75,
+      "small": {
+        "n": 115,
+        "hits": 90,
+        "sumIoU": 62.7309712
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 6,
+        "sumIoU": 3.9824466
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.6032665
+      },
+      "weed": {
+        "n": 144,
+        "hits": 104,
+        "sumIoU": 72.3466766
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.8739977,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.541984
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 2
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.3859426
+    },
+    "clean/0/2/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 121.7202153
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 57.8526051
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 65.7752599
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.4919459
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.3084085
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 76.4118067
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.1886139,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7716535,
+        "pq": 0.5384034
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4264838
+    },
+    "clean/0/2/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 121.8608375
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.463369
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 65.7853034
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.4835335
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.4512464
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 76.4095911
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.2700321,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7716535,
+        "pq": 0.5396855
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4266121
+    },
+    "clean/0/2/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 177,
+        "sumIoU": 119.9465778
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.5895372
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 92,
+        "sumIoU": 64.1191194
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 10,
+        "sumIoU": 5.9823151
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.2028466
+      },
+      "weed": {
+        "n": 144,
+        "hits": 108,
+        "sumIoU": 74.7437312
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.4431534,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5350905
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 30,
+      "objective": 0.4311328
+    },
+    "clean/0/2/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 176,
+        "sumIoU": 119.557083
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.6602598
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 91,
+        "sumIoU": 63.5990634
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.4735701
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.3487265
+      },
+      "weed": {
+        "n": 144,
+        "hits": 107,
+        "sumIoU": 74.2083565
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.5322753,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5365164
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4196146
+    },
+    "clean/90/1/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 125.1133543
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.3696583
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.032306
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.7047513
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.3738327
+      },
+      "weed": {
+        "n": 144,
+        "hits": 113,
+        "sumIoU": 79.7395216
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.4481624,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7559055,
+        "pq": 0.5424907
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 32,
+      "objective": 0.4313463
+    },
+    "clean/90/1/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.7264005
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.4185076
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.0396787
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.2062862
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.4596256
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 79.2667749
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.4511314,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7559055,
+        "pq": 0.5425375
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 32,
+      "objective": 0.4209945
+    },
+    "clean/90/1/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.6010079
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.3696583
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.197399
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1935573
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.2075873
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 79.3934206
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.281917,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5485107
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 32,
+      "objective": 0.4215918
+    },
+    "clean/90/1/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 124.1959101
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.4185076
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.1928635
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 7,
+        "sumIoU": 4.6902787
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.291958
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 78.9039521
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.2834638,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5485354
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 32,
+      "objective": 0.4112378
+    },
+    "clean/90/2/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 125.491327
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.3148116
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.4157717
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.7629497
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.3901949
+      },
+      "weed": {
+        "n": 144,
+        "hits": 113,
+        "sumIoU": 80.1011321
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.3330222,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7619048,
+        "pq": 0.5449686
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 32,
+      "objective": 0.4315941
+    },
+    "clean/90/2/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 125.7116109
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.4863477
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.4631418
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.7772312
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.5358382
+      },
+      "weed": {
+        "n": 144,
+        "hits": 113,
+        "sumIoU": 80.1757727
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.3524862,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7619048,
+        "pq": 0.5452776
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 32,
+      "objective": 0.431625
+    },
+    "clean/90/2/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.6542983
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.6891601
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 67.7901203
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.7629497
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.1788177
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 79.4754806
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.2455424,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5479287
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 32,
+      "objective": 0.4296632
+    },
+    "clean/90/2/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.8861436
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.8796369
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 67.856431
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.7761851
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.3181279
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 79.5680158
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.2616441,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.768,
+        "pq": 0.5481863
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 32,
+      "objective": 0.429689
+    },
+    "mixed/0/1/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 122.4763634
+      },
+      "prior": {
+        "n": 100,
+        "hits": 87,
+        "sumIoU": 58.6518191
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 67.8925042
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.0377139
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.8787931
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 77.5975702
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.9325226,
+        "predicted": 65,
+        "plants": 15,
+        "f1": 0.7384615,
+        "pq": 0.5220388
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 30,
+      "objective": 0.4206308
+    },
+    "mixed/0/1/0.32/0/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 122.4959766
+      },
+      "prior": {
+        "n": 100,
+        "hits": 87,
+        "sumIoU": 58.6652374
+      },
+      "both": 77,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 67.8925042
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.0432864
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.8937355
+      },
+      "weed": {
+        "n": 144,
+        "hits": 112,
+        "sumIoU": 77.6022411
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.9413271,
+        "predicted": 65,
+        "plants": 15,
+        "f1": 0.7384615,
+        "pq": 0.5221743
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 30,
+      "objective": 0.4206444
+    },
+    "mixed/0/1/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 122.7662939
+      },
+      "prior": {
+        "n": 100,
+        "hits": 88,
+        "sumIoU": 59.2774131
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 66.9668037
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.0394121
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 46.1054856
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 76.6608084
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.0476805,
+        "predicted": 65,
+        "plants": 15,
+        "f1": 0.7384615,
+        "pq": 0.5238105
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.4181993
+    },
+    "mixed/0/1/0.32/1/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 123.2891409
+      },
+      "prior": {
+        "n": 100,
+        "hits": 89,
+        "sumIoU": 59.794704
+      },
+      "both": 79,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 66.9668037
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.0449595
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.6232184
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 76.6659225
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.0558224,
+        "predicted": 65,
+        "plants": 15,
+        "f1": 0.7384615,
+        "pq": 0.5239357
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.4191343
+    },
+    "mixed/0/1/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 177,
+        "sumIoU": 121.4799472
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.4306188
+      },
+      "both": 75,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 67.6261016
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.0251195
+      },
+      "maize": {
+        "n": 127,
+        "hits": 66,
+        "sumIoU": 44.1613739
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 77.3185732
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.9370082,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.75,
+        "pq": 0.5302658
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 30,
+      "objective": 0.4183041
+    },
+    "mixed/0/1/0.48/0/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 177,
+        "sumIoU": 121.4989272
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.443985
+      },
+      "both": 75,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 67.6261016
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.030692
+      },
+      "maize": {
+        "n": 127,
+        "hits": 66,
+        "sumIoU": 44.1756832
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 77.323244
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 33.9458127,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.75,
+        "pq": 0.5304033
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 30,
+      "objective": 0.4183179
+    },
+    "mixed/0/1/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 176,
+        "sumIoU": 121.2869706
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.0576886
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 66.7059405
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 7,
+        "sumIoU": 4.5332756
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.8931618
+      },
+      "weed": {
+        "n": 144,
+        "hits": 109,
+        "sumIoU": 76.3938088
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.0504113,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.75,
+        "pq": 0.5320377
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.4055162
+    },
+    "mixed/0/1/0.48/1/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 176,
+        "sumIoU": 121.3091792
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.0749422
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 66.7059405
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 7,
+        "sumIoU": 4.5388231
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.9102563
+      },
+      "weed": {
+        "n": 144,
+        "hits": 109,
+        "sumIoU": 76.3989229
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.0585531,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.75,
+        "pq": 0.5321649
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 30,
+      "objective": 0.4055289
+    },
+    "mixed/0/2/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 183,
+        "sumIoU": 124.3025358
+      },
+      "prior": {
+        "n": 100,
+        "hits": 87,
+        "sumIoU": 58.5051836
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 68.1025343
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.51574
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.5405116
+      },
+      "weed": {
+        "n": 144,
+        "hits": 114,
+        "sumIoU": 78.7620242
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.2761975,
+        "predicted": 64,
+        "plants": 15,
+        "f1": 0.7596899,
+        "pq": 0.5314139
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4346923
+    },
+    "mixed/0/2/0.32/0/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 183,
+        "sumIoU": 124.3168845
+      },
+      "prior": {
+        "n": 100,
+        "hits": 87,
+        "sumIoU": 58.5165309
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 68.1025343
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.5194071
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 45.5514152
+      },
+      "weed": {
+        "n": 144,
+        "hits": 114,
+        "sumIoU": 78.7654693
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.2787829,
+        "predicted": 64,
+        "plants": 15,
+        "f1": 0.7596899,
+        "pq": 0.531454
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4346963
+    },
+    "mixed/0/2/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 184,
+        "sumIoU": 125.0844482
+      },
+      "prior": {
+        "n": 100,
+        "hits": 88,
+        "sumIoU": 59.1292046
+      },
+      "both": 79,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 68.1805137
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.5149457
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.2395468
+      },
+      "weed": {
+        "n": 144,
+        "hits": 114,
+        "sumIoU": 78.8449014
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.3740895,
+        "predicted": 64,
+        "plants": 15,
+        "f1": 0.7596899,
+        "pq": 0.5329316
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4357666
+    },
+    "mixed/0/2/0.32/1/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 184,
+        "sumIoU": 125.1014537
+      },
+      "prior": {
+        "n": 100,
+        "hits": 88,
+        "sumIoU": 59.1427419
+      },
+      "both": 79,
+      "small": {
+        "n": 115,
+        "hits": 98,
+        "sumIoU": 68.1805137
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.5186103
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.2531478
+      },
+      "weed": {
+        "n": 144,
+        "hits": 114,
+        "sumIoU": 78.8483059
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.3771212,
+        "predicted": 64,
+        "plants": 15,
+        "f1": 0.7596899,
+        "pq": 0.5329786
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 6
+      },
+      "eligible": 30,
+      "objective": 0.4357713
+    },
+    "mixed/0/2/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 178,
+        "sumIoU": 121.5697204
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.9444577
+      },
+      "both": 75,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 66.493607
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 10,
+        "sumIoU": 6.0407093
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.4256348
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 77.1440857
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.2688504,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7716535,
+        "pq": 0.5396669
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 30,
+      "objective": 0.436426
+    },
+    "mixed/0/2/0.48/0/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 178,
+        "sumIoU": 121.5825368
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.9548892
+      },
+      "both": 75,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 66.493607
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 10,
+        "sumIoU": 6.0443764
+      },
+      "maize": {
+        "n": 127,
+        "hits": 67,
+        "sumIoU": 44.4350061
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 77.1475307
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.2714358,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7716535,
+        "pq": 0.5397077
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 30,
+      "objective": 0.4364301
+    },
+    "mixed/0/2/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 122.2704245
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.5358698
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 66.4942395
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 10,
+        "sumIoU": 6.0352795
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.1177793
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 77.1526452
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.35611,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7716535,
+        "pq": 0.5410411
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 30,
+      "objective": 0.4374859
+    },
+    "mixed/0/2/0.48/1/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 122.2858858
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.5484859
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 95,
+        "sumIoU": 66.4942395
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 10,
+        "sumIoU": 6.0389441
+      },
+      "maize": {
+        "n": 127,
+        "hits": 68,
+        "sumIoU": 45.1298362
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 77.1560496
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.3591417,
+        "predicted": 62,
+        "plants": 15,
+        "f1": 0.7716535,
+        "pq": 0.5410888
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 3
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 30,
+      "objective": 0.4374907
+    },
+    "mixed/90/1/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 125.8667073
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.7529855
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.4739021
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.777416
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.5981637
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 79.2685435
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 35.182664,
+        "predicted": 64,
+        "plants": 15,
+        "f1": 0.7596899,
+        "pq": 0.5454677
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 32,
+      "objective": 0.431644
+    },
+    "mixed/90/1/0.32/0/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 125.8995035
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.7773549
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.4739021
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.7787363
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.6228955
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 79.276608
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 35.1902345,
+        "predicted": 64,
+        "plants": 15,
+        "f1": 0.7596899,
+        "pq": 0.545585
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 32,
+      "objective": 0.4316557
+    },
+    "mixed/90/1/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 125.5970005
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.790181
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.5400158
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.7977542
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 46.2422674
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 79.354733
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.765935,
+        "predicted": 64,
+        "plants": 15,
+        "f1": 0.744186,
+        "pq": 0.5390067
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 32,
+      "objective": 0.4300754
+    },
+    "mixed/90/1/0.32/1/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 125.6273057
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.8119734
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 96,
+        "sumIoU": 68.5400158
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.7990785
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 46.2670259
+      },
+      "weed": {
+        "n": 144,
+        "hits": 111,
+        "sumIoU": 79.3602798
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.7736041,
+        "predicted": 64,
+        "plants": 15,
+        "f1": 0.744186,
+        "pq": 0.5391256
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 32,
+      "objective": 0.4300873
+    },
+    "mixed/90/1/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 124.5351423
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.3389253
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 67.342771
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.6730726
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.5125238
+      },
+      "weed": {
+        "n": 144,
+        "hits": 109,
+        "sumIoU": 78.0226186
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 35.182664,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.765625,
+        "pq": 0.5497291
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 32,
+      "objective": 0.4276164
+    },
+    "mixed/90/1/0.48/0/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 179,
+        "sumIoU": 124.5661972
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.3615533
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 67.342771
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 9,
+        "sumIoU": 5.6743929
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.5355142
+      },
+      "weed": {
+        "n": 144,
+        "hits": 109,
+        "sumIoU": 78.030683
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 35.1902345,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.765625,
+        "pq": 0.5498474
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 5
+      },
+      "eligible": 32,
+      "objective": 0.4276282
+    },
+    "mixed/90/1/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 177,
+        "sumIoU": 123.6965516
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.3725004
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 67.3957202
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1958705
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 46.0941693
+      },
+      "weed": {
+        "n": 144,
+        "hits": 108,
+        "sumIoU": 77.6023822
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.7054898,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.75,
+        "pq": 0.5422733
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 32,
+      "objective": 0.4155919
+    },
+    "mixed/90/1/0.48/1/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 177,
+        "sumIoU": 123.7250172
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.3924531
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 94,
+        "sumIoU": 67.3957202
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 8,
+        "sumIoU": 5.1971948
+      },
+      "maize": {
+        "n": 127,
+        "hits": 69,
+        "sumIoU": 46.1170882
+      },
+      "weed": {
+        "n": 144,
+        "hits": 108,
+        "sumIoU": 77.607929
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.7131589,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.75,
+        "pq": 0.5423931
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 4
+      },
+      "eligible": 32,
+      "objective": 0.4156038
+    },
+    "mixed/90/2/0.32/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 184,
+        "sumIoU": 127.5531181
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.6209741
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 69.3002136
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 11,
+        "sumIoU": 6.7994464
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.4661812
+      },
+      "weed": {
+        "n": 144,
+        "hits": 114,
+        "sumIoU": 81.0869369
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.5068466,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.75,
+        "pq": 0.5391695
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.453954
+    },
+    "mixed/90/2/0.32/0/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 184,
+        "sumIoU": 127.5667906
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.6309978
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 69.3002136
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 11,
+        "sumIoU": 6.8007761
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.4740138
+      },
+      "weed": {
+        "n": 144,
+        "hits": 114,
+        "sumIoU": 81.0927768
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.5119954,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.75,
+        "pq": 0.5392499
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.453962
+    },
+    "mixed/90/2/0.32/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 186,
+        "sumIoU": 128.670964
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.6608873
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 69.3047079
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 12,
+        "sumIoU": 7.3121766
+      },
+      "maize": {
+        "n": 127,
+        "hits": 72,
+        "sumIoU": 47.5626962
+      },
+      "weed": {
+        "n": 144,
+        "hits": 114,
+        "sumIoU": 81.1082677
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 35.0369241,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.765625,
+        "pq": 0.5474519
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 5
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.4660612
+    },
+    "mixed/90/2/0.32/1/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 186,
+        "sumIoU": 128.6830823
+      },
+      "prior": {
+        "n": 100,
+        "hits": 86,
+        "sumIoU": 58.6707769
+      },
+      "both": 78,
+      "small": {
+        "n": 115,
+        "hits": 97,
+        "sumIoU": 69.3047079
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 12,
+        "sumIoU": 7.3135095
+      },
+      "maize": {
+        "n": 127,
+        "hits": 72,
+        "sumIoU": 47.5690391
+      },
+      "weed": {
+        "n": 144,
+        "hits": 114,
+        "sumIoU": 81.1140433
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 35.040647,
+        "predicted": 63,
+        "plants": 15,
+        "f1": 0.765625,
+        "pq": 0.5475101
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 5
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.466067
+    },
+    "mixed/90/2/0.48/0/0": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.6329834
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.2233885
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 93,
+        "sumIoU": 66.7445439
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 11,
+        "sumIoU": 6.6989107
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.2090056
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 78.4239778
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.3305389,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7619048,
+        "pq": 0.5449292
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.4456225
+    },
+    "mixed/90/2/0.48/0/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 180,
+        "sumIoU": 124.6456585
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.2321323
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 93,
+        "sumIoU": 66.7445439
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 11,
+        "sumIoU": 6.7002403
+      },
+      "maize": {
+        "n": 127,
+        "hits": 70,
+        "sumIoU": 46.2158408
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 78.4298178
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.3359702,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7619048,
+        "pq": 0.5450154
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 4
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.4456311
+    },
+    "mixed/90/2/0.48/1/0": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 125.2990173
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.246365
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 93,
+        "sumIoU": 66.7930977
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 12,
+        "sumIoU": 7.2083127
+      },
+      "maize": {
+        "n": 127,
+        "hits": 71,
+        "sumIoU": 46.8174607
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 78.4815566
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.3789813,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7619048,
+        "pq": 0.5456981
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 5
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.4560559
+    },
+    "mixed/90/2/0.48/1/0.4": {
+      "all": {
+        "n": 271,
+        "hits": 181,
+        "sumIoU": 125.3114989
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 57.2549198
+      },
+      "both": 76,
+      "small": {
+        "n": 115,
+        "hits": 93,
+        "sumIoU": 66.7930977
+      },
+      "overlap": {
+        "n": 53,
+        "hits": 12,
+        "sumIoU": 7.2096457
+      },
+      "maize": {
+        "n": 127,
+        "hits": 71,
+        "sumIoU": 46.8241668
+      },
+      "weed": {
+        "n": 144,
+        "hits": 110,
+        "sumIoU": 78.4873322
+      },
+      "complete": {
+        "n": 65,
+        "hits": 48,
+        "sumIoU": 34.3844024,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7619048,
+        "pq": 0.5457842
+      },
+      "maizeCrossings": {
+        "n": 33,
+        "hits": 5
+      },
+      "weedCrossings": {
+        "n": 20,
+        "hits": 7
+      },
+      "eligible": 32,
+      "objective": 0.4560645
+    }
+  }
+}

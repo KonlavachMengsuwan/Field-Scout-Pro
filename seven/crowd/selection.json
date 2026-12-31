@@ -1,0 +1,62 @@
+{
+  "best": {
+    "focus": {
+      "mask": {
+        "min": 90,
+        "cut": 0.72,
+        "keep": 0.06
+      },
+      "leaf": {
+        "name": "focus",
+        "passes": 2,
+        "cut": 0.32,
+        "refine": true,
+        "trim": 0
+      }
+    },
+    "clean": {
+      "mask": {
+        "min": 90,
+        "cut": 0.72,
+        "keep": 0.06
+      },
+      "leaf": {
+        "name": "clean",
+        "passes": 2,
+        "cut": 0.32,
+        "refine": true,
+        "trim": 0
+      }
+    },
+    "mixed": {
+      "mask": {
+        "min": 90,
+        "cut": 0.72,
+        "keep": 0.06
+      },
+      "leaf": {
+        "name": "mixed",
+        "passes": 2,
+        "cut": 0.32,
+        "refine": true,
+        "trim": 0.4
+      }
+    }
+  },
+  "id": "mixed/90/2/0.32/1/0.4",
+  "selected": {
+    "mask": {
+      "min": 90,
+      "cut": 0.72,
+      "keep": 0.06
+    },
+    "leaf": {
+      "name": "mixed",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4
+    }
+  },
+  "passed": true
+}
