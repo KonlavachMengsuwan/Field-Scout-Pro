@@ -8,13 +8,17 @@
 
 The seven views cover plant and leaf detection, semantic segmentation, plant panoptic segmentation, leaf instance segmentation and two ways to link leaves to plants, with and without class labels. **Soybean and cotton** have a separate mode for leaf boxes and leaf masks only.
 
-Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. The seven-view models use only WeedsGalore and SoyCotton v3. Both datasets and the released browser weights use [CC BY 4.0](seven/SOURCES.md).
+Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. The seven-view models use WeedsGalore, SoyCotton v3 and PS-Plant. All three datasets and the released browser weights use [CC BY 4.0](seven/SOURCES.md).
 
-**Separate crowded leaves automatically.** Open a photo or try **Dense weeds**. The default **Crowded leaves** mode revisits each large plant outline before separating individual leaves. Choose **Leaf instances** and **Inspect neighbors** to see where plants meet. Compare the outlines with **Photo only**. No drawing is required.
+**Separate overlapping leaves automatically.** [Open Leaf boundaries](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html#overlap) or choose **Dense weeds**. Select **Leaf instances** and **Inspect neighbors** to see where plants meet. Use **Photo only** to compare the edges. You can switch back to **Crowded leaves** on the same photo. Neither mode requires drawing.
 
-On 19 test images, Crowded leaves matched **17 of 97 overlapping leaves**, up from 13 with Leaf detail. It matched **241 of 476** marked leaves overall, up from 216, and **98 of 181** small weed leaves, up from 87. Both methods matched 6 of 28 crossings on newly marked plants. Most overlapping leaves still went unmatched. These exploratory results use AI-assisted annotations from one maize field.
+The new default matched **22 of 97 visibly overlapping leaves (22.7%)**, up from **17 (17.5%)** with Crowded leaves. Matches increased from 241 to 248 of 476 marked leaves overall and from 98 to 101 of 181 small weed leaves. The model still missed 75 marked crossings. These are exploratory joint plant and leaf matches on 19 images from one field. Closely inspect dense areas before using counts.
 
-[Automatic comparison and images](seven/crowd/README.md) · [Three new training runs](seven/crowd/training.md) · [Test records](seven/crowd/results.json)
+[Leaf boundaries study and field examples](seven/overlap/README.md) · [Four training runs and reproducible evaluation](seven/overlap/training.md) · [Paired uncertainty estimates](seven/overlap/intervals.json)
+
+**Earlier automatic results.** On the same field panel, Crowded leaves matched **17 of 97 overlapping leaves**, up from 13 with Leaf detail. It matched **241 of 476** marked leaves overall, up from 216, and **98 of 181** small weed leaves, up from 87. Both methods matched 6 of 28 crossings on newly marked plants. Most overlapping leaves still went unmatched. These exploratory results use AI-assisted annotations from one maize field.
+
+[Automatic comparison and images](seven/crowd/README.md) · [Three earlier training runs](seven/crowd/training.md) · [Test records](seven/crowd/results.json)
 
 **Earlier Leaf detail mode.** Choose **Leaf detail** for the previous automatic outlines. To focus on one plant, use **Zoom to plant**. For optional manual assistance choose **Isolate plant** and draw a box. **Full photo** restores automatic analysis.
 

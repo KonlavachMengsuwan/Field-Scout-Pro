@@ -1,0 +1,428 @@
+{
+  "method": {
+    "split": "val",
+    "tiles": 26,
+    "parents": "B/4/broadJoin",
+    "repairPasses": 1,
+    "grid": {
+      "min": [
+        90,
+        240
+      ],
+      "keep": [
+        0.06,
+        0.18
+      ],
+      "cut": [
+        0.6,
+        0.66,
+        0.72,
+        0.8,
+        0.88
+      ]
+    },
+    "matching": "Same-class one-to-one plant masks at IoU >= 0.50. Reference ID 255 is excluded.",
+    "eligibility": "Count blades whose parent matched. Covered additionally requires at least 60% of the marked blade pixels on that matched parent. Crossing counts use overlap=true.",
+    "guardrails": "Relative to baseline, at most 0.005 absolute loss each in plant mask F1 and tiny weed recall, at least 32 crossing blades eligible, at least 99% of baseline all eligible.",
+    "ranking": "Among admissible settings maximize covered crossings, then the equal-weight mean of all parent IoU and plant mask PQ. Retain the baseline on ties. Other ties follow grid order.",
+    "allParentIoU": "Mean matched parent IoU over all marked blades, counting an unmatched parent as zero. Each blade carries equal weight.",
+    "plantMetrics": "Mask F1, mask PQ and tiny weed recall use all validation tiles. Tiny means a reference weed bounding box with longer side below 30 pixels."
+  },
+  "baseline": {
+    "min": 90,
+    "keep": 0.06,
+    "cut": 0.72
+  },
+  "chosen": {
+    "min": 90,
+    "keep": 0.06,
+    "cut": 0.66
+  },
+  "totals": {
+    "crossings": 53,
+    "all": 271,
+    "tiny": 1494
+  },
+  "scores": [
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.06,
+        "cut": 0.6
+      },
+      "covered": 22,
+      "eligible": 31,
+      "allEligible": 232,
+      "allCovered": 217,
+      "allParentIoU": 0.6370691,
+      "crossingParentIoU": 0.3592304,
+      "mask": 0.6300538,
+      "maskPQ": 0.4398044,
+      "tinyMatched": 783,
+      "tinyRecall": 0.5240964,
+      "secondary": 0.5384367,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.06,
+        "cut": 0.66
+      },
+      "covered": 22,
+      "eligible": 33,
+      "allEligible": 234,
+      "allCovered": 215,
+      "allParentIoU": 0.6402453,
+      "crossingParentIoU": 0.3789288,
+      "mask": 0.6300538,
+      "maskPQ": 0.4405341,
+      "tinyMatched": 782,
+      "tinyRecall": 0.523427,
+      "secondary": 0.5403897,
+      "admissible": true
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.06,
+        "cut": 0.72
+      },
+      "covered": 22,
+      "eligible": 32,
+      "allEligible": 233,
+      "allCovered": 214,
+      "allParentIoU": 0.6366967,
+      "crossingParentIoU": 0.3706196,
+      "mask": 0.6314559,
+      "maskPQ": 0.4415457,
+      "tinyMatched": 789,
+      "tinyRecall": 0.5281124,
+      "secondary": 0.5391212,
+      "admissible": true
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.06,
+        "cut": 0.8
+      },
+      "covered": 21,
+      "eligible": 30,
+      "allEligible": 228,
+      "allCovered": 210,
+      "allParentIoU": 0.6254791,
+      "crossingParentIoU": 0.351386,
+      "mask": 0.6309885,
+      "maskPQ": 0.4414794,
+      "tinyMatched": 791,
+      "tinyRecall": 0.5294511,
+      "secondary": 0.5334793,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.06,
+        "cut": 0.88
+      },
+      "covered": 20,
+      "eligible": 28,
+      "allEligible": 228,
+      "allCovered": 207,
+      "allParentIoU": 0.6192359,
+      "crossingParentIoU": 0.328367,
+      "mask": 0.6263146,
+      "maskPQ": 0.4373386,
+      "tinyMatched": 787,
+      "tinyRecall": 0.5267738,
+      "secondary": 0.5282873,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.18,
+        "cut": 0.6
+      },
+      "covered": 22,
+      "eligible": 30,
+      "allEligible": 231,
+      "allCovered": 218,
+      "allParentIoU": 0.6356738,
+      "crossingParentIoU": 0.3482788,
+      "mask": 0.6258472,
+      "maskPQ": 0.4371553,
+      "tinyMatched": 777,
+      "tinyRecall": 0.5200803,
+      "secondary": 0.5364146,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.18,
+        "cut": 0.66
+      },
+      "covered": 22,
+      "eligible": 32,
+      "allEligible": 233,
+      "allCovered": 216,
+      "allParentIoU": 0.6398022,
+      "crossingParentIoU": 0.3681942,
+      "mask": 0.6272494,
+      "maskPQ": 0.4386855,
+      "tinyMatched": 779,
+      "tinyRecall": 0.521419,
+      "secondary": 0.5392439,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.18,
+        "cut": 0.72
+      },
+      "covered": 22,
+      "eligible": 32,
+      "allEligible": 233,
+      "allCovered": 215,
+      "allParentIoU": 0.6387902,
+      "crossingParentIoU": 0.3688169,
+      "mask": 0.629119,
+      "maskPQ": 0.4402009,
+      "tinyMatched": 782,
+      "tinyRecall": 0.523427,
+      "secondary": 0.5394956,
+      "admissible": true
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.18,
+        "cut": 0.8
+      },
+      "covered": 22,
+      "eligible": 32,
+      "allEligible": 233,
+      "allCovered": 215,
+      "allParentIoU": 0.6372522,
+      "crossingParentIoU": 0.3694739,
+      "mask": 0.6319233,
+      "maskPQ": 0.4419412,
+      "tinyMatched": 786,
+      "tinyRecall": 0.5261044,
+      "secondary": 0.5395967,
+      "admissible": true
+    },
+    {
+      "config": {
+        "min": 90,
+        "keep": 0.18,
+        "cut": 0.88
+      },
+      "covered": 21,
+      "eligible": 32,
+      "allEligible": 230,
+      "allCovered": 209,
+      "allParentIoU": 0.6292833,
+      "crossingParentIoU": 0.3687485,
+      "mask": 0.6309885,
+      "maskPQ": 0.4414486,
+      "tinyMatched": 790,
+      "tinyRecall": 0.5287818,
+      "secondary": 0.535366,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.06,
+        "cut": 0.6
+      },
+      "covered": 22,
+      "eligible": 31,
+      "allEligible": 232,
+      "allCovered": 216,
+      "allParentIoU": 0.6367735,
+      "crossingParentIoU": 0.3592304,
+      "mask": 0.6272494,
+      "maskPQ": 0.4370568,
+      "tinyMatched": 778,
+      "tinyRecall": 0.5207497,
+      "secondary": 0.5369152,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.06,
+        "cut": 0.66
+      },
+      "covered": 22,
+      "eligible": 33,
+      "allEligible": 234,
+      "allCovered": 215,
+      "allParentIoU": 0.6403579,
+      "crossingParentIoU": 0.3789288,
+      "mask": 0.6281842,
+      "maskPQ": 0.437928,
+      "tinyMatched": 777,
+      "tinyRecall": 0.5200803,
+      "secondary": 0.539143,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.06,
+        "cut": 0.72
+      },
+      "covered": 22,
+      "eligible": 32,
+      "allEligible": 233,
+      "allCovered": 214,
+      "allParentIoU": 0.6368214,
+      "crossingParentIoU": 0.3706196,
+      "mask": 0.6281842,
+      "maskPQ": 0.4380145,
+      "tinyMatched": 781,
+      "tinyRecall": 0.5227577,
+      "secondary": 0.537418,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.06,
+        "cut": 0.8
+      },
+      "covered": 21,
+      "eligible": 30,
+      "allEligible": 228,
+      "allCovered": 210,
+      "allParentIoU": 0.6256674,
+      "crossingParentIoU": 0.351386,
+      "mask": 0.6263146,
+      "maskPQ": 0.4368459,
+      "tinyMatched": 782,
+      "tinyRecall": 0.523427,
+      "secondary": 0.5312567,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.06,
+        "cut": 0.88
+      },
+      "covered": 20,
+      "eligible": 28,
+      "allEligible": 228,
+      "allCovered": 207,
+      "allParentIoU": 0.6198475,
+      "crossingParentIoU": 0.328367,
+      "mask": 0.6235102,
+      "maskPQ": 0.4339622,
+      "tinyMatched": 782,
+      "tinyRecall": 0.523427,
+      "secondary": 0.5269049,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.18,
+        "cut": 0.6
+      },
+      "covered": 22,
+      "eligible": 30,
+      "allEligible": 231,
+      "allCovered": 217,
+      "allParentIoU": 0.6352844,
+      "crossingParentIoU": 0.3482788,
+      "mask": 0.6235102,
+      "maskPQ": 0.4348478,
+      "tinyMatched": 773,
+      "tinyRecall": 0.5174029,
+      "secondary": 0.5350661,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.18,
+        "cut": 0.66
+      },
+      "covered": 22,
+      "eligible": 32,
+      "allEligible": 233,
+      "allCovered": 216,
+      "allParentIoU": 0.6399194,
+      "crossingParentIoU": 0.3681942,
+      "mask": 0.624445,
+      "maskPQ": 0.4358256,
+      "tinyMatched": 774,
+      "tinyRecall": 0.5180723,
+      "secondary": 0.5378725,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.18,
+        "cut": 0.72
+      },
+      "covered": 22,
+      "eligible": 32,
+      "allEligible": 233,
+      "allCovered": 215,
+      "allParentIoU": 0.638975,
+      "crossingParentIoU": 0.3688169,
+      "mask": 0.6263146,
+      "maskPQ": 0.4371004,
+      "tinyMatched": 777,
+      "tinyRecall": 0.5200803,
+      "secondary": 0.5380377,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.18,
+        "cut": 0.8
+      },
+      "covered": 22,
+      "eligible": 32,
+      "allEligible": 233,
+      "allCovered": 215,
+      "allParentIoU": 0.6375665,
+      "crossingParentIoU": 0.3694739,
+      "mask": 0.6281842,
+      "maskPQ": 0.4382046,
+      "tinyMatched": 778,
+      "tinyRecall": 0.5207497,
+      "secondary": 0.5378855,
+      "admissible": false
+    },
+    {
+      "config": {
+        "min": 240,
+        "keep": 0.18,
+        "cut": 0.88
+      },
+      "covered": 21,
+      "eligible": 32,
+      "allEligible": 230,
+      "allCovered": 209,
+      "allParentIoU": 0.6295143,
+      "crossingParentIoU": 0.3687485,
+      "mask": 0.6272494,
+      "maskPQ": 0.4375367,
+      "tinyMatched": 782,
+      "tinyRecall": 0.523427,
+      "secondary": 0.5335255,
+      "admissible": false
+    }
+  ]
+}

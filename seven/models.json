@@ -9,5 +9,6 @@
   "detail/focus/leaf.f16": "aa5a96eb555942035d9cdeff37f8794ec73b33108fe6b208ae09fdcde256f36c",
   "detail/box/box.f16": "bd8d7f8d75296275cc1f0c2c45fc3ccdc488b344517f35f1a8eec4564f0baaba",
   "crowd/repair/mask.f16": "035c6aab88c0c38a3d20e19eeb1dae7869b061e29a39a91d0fc7fb6b2676f32e",
-  "crowd/mixed/leaf.f16": "5ad66dfede8af9765fc35980077d3213a2e879fc2c22edd6eab454cef91e52b5"
+  "crowd/mixed/leaf.f16": "5ad66dfede8af9765fc35980077d3213a2e879fc2c22edd6eab454cef91e52b5",
+  "overlap/layered/leaf.f16": "d9ed71cafafacfccbeb213f4997c0bae0266c4ec670dc828a40293828a11bf3a"
 }

@@ -1,12 +1,12 @@
 # Automatic leaf segmentation in crowded foliage
 
-[Try Crowded leaves](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) · [Training](training.md) · [Validation](validation.json) · [Test results](results.json) · [Uncertainty](intervals.json) · [Data credits](../SOURCES.md)
+[Try Crowded leaves](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html#crowd) · [Training](training.md) · [Validation](validation.json) · [Test results](results.json) · [Uncertainty](intervals.json) · [Data credits](../SOURCES.md)
 
 **Can an automatic plant outline help separate crossing leaves?** In our test images the new system matched 17 of 97 visibly overlapping blades, compared with 13 for [Leaf detail](../detail/README.md). All four additional matches in the pooled count came from the main panel. The two other panels showed no net gain on crossings. Most overlapping leaves still failed the joint plant and leaf test.
 
 ## Try it on a photograph
 
-1. Open a close overhead photo of young maize and weeds, or select **Dense weeds**. Leave **Crowded leaves** selected. Analysis starts automatically and your photo stays on this device.
+1. Open a close overhead photo of young maize and weeds, or select **Dense weeds**. Select **Crowded leaves** for this comparison. The [Leaf boundaries study](../overlap/README.md) describes the newer default. Analysis starts automatically and your photo stays on this device.
 2. Select **Leaf instances**. **Inspect neighbors** visits up to ten areas where predicted plants lie close together. It changes the view only. A close pair can be two plants growing side by side.
 3. Compare **Photo only** with the colored outlines. Select **Fit** for the whole scene. Switch to **Leaf detail** for the earlier automatic result or its optional box tool.
 

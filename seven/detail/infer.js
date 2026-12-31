@@ -6,9 +6,9 @@ const sigmoid=x=>1/(1+Math.exp(-x));
 const clip=(x,l,h)=>Math.max(l,Math.min(x,h));
 const sq=x=>x*x;
 const side=96,mid=47.5;
-function crop(img,w,h,field,p){
+function crop(img,w,h,field,p,span=76){
   const [l,t,r,b]=p.box;
-  const scale=76/Math.max(r-l,b-t),cx=(l+r-1)*.5,cy=(t+b-1)*.5;
+  const scale=span/Math.max(r-l,b-t),cx=(l+r-1)*.5,cy=(t+b-1)*.5;
   const rgba=new Uint8Array(side*side*4).fill(16),stride=img.length/(w*h);
   for(let y=0;y<side;y++)for(let x=0;x<side;x++){
     const u=(x-mid)/scale+cx,v=(y-mid)/scale+cy;
@@ -55,14 +55,14 @@ function describe(p,indices,w,patch,maps){
 }
 // A fixed budget bounds run time in very dense scenes. No fabricated masks
 // for plants that fall outside that budget.
-function predict(net,img,w,h,field,passes=1,only=null){
+function predict(net,img,w,h,field,passes=1,only=null,largeSpan=76){
   const indices=field.list.map(()=>[]);
   for(let i=0;i<field.ids.length;i++)if(field.ids[i])indices[field.ids[i]-1].push(i);
   const items=field.list.slice().sort((a,b)=>b.area-a.area||a.id-b.id).slice(0,320);
   const features=[];
   for(const p of items){
     if(only&&!only.has(p.id))continue;
-    const patch=crop(img,w,h,field,p);
+    const patch=crop(img,w,h,field,p,p.area>=400?largeSpan:76);
     const maps=rot.predict(net,patch.rgba,side,side,passes);
     features.push(describe(p,indices[p.id-1],w,patch,maps));
   }

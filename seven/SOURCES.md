@@ -1,6 +1,6 @@
 # Data sources, model provenance and reuse
 
-Konlavach Mengsuwan releases the fifteen model weight files listed below, the accompanying sample photo adaptations, illustrated masks, AI-assisted leaf and junction annotations and derived study data under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
+Konlavach Mengsuwan releases the nineteen model weight files listed below, the accompanying sample photo adaptations, illustrated masks, AI-assisted leaf and junction annotations and derived study data under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
 
 | Model file | Training inputs | Intended interpretation |
 |---|---|---|
@@ -19,10 +19,14 @@ Konlavach Mengsuwan releases the fifteen model weight files listed below, the ac
 | [Repair](crowd/repair/mask.f16) | Box-guided weights, automatic training proposals from B and WeedsGalore reference masks | Revise an automatic plant outline |
 | [Clean](crowd/clean/leaf.f16) | Focus, reference plant crops and supplemental WeedsGalore blade sketches | Separate blades in a plant crop |
 | [Mixed](crowd/mixed/leaf.f16) | Focus, reference and predicted plant crops and the same blade sketches | Separate blades after automatic plant refinement |
+| [Control](overlap/control/leaf.f16) | Mixed and additional WeedsGalore training views | Matched training budget without PS-Plant |
+| [Transfer](overlap/transfer/leaf.f16) | Mixed, WeedsGalore and PS-Plant November crops | Additional manual leaf supervision |
+| [Boundary](overlap/boundary/leaf.f16) | Same inputs with extra loss on boundaries | Separate touching blades |
+| [Layered](overlap/layered/leaf.f16) | Boundary training recipe with additional synthetic crossings | Default Leaf boundaries model |
 
 For the [paired comparison](association/README.md), AI assistants added location annotations to WeedsGalore plant masks. The [validation panel](association/validation.json) contains 131 marked locations. Separate [May](association/early.json) and [June](association/late.json) test panels contain 277 new locations. The original plant classes and instance IDs come from Celikkan et al. The new points and within-plant pairings describe visually inferred leaves. They have no expert review. All new annotations and derived reports follow the CC BY 4.0 terms above. The [study protocol](association/methods.md) describes the modifications, selection and evaluation.
 
-The [training procedure](README.md) started the two base networks from independent random initializations. All fifteen weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
+The [training procedure](README.md) started the two base networks from independent random initializations. All nineteen weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
 
 ## WeedsGalore
 
@@ -52,6 +56,12 @@ The verified archive contains 640 JPEG photographs from São Paulo, Brazil, with
 
 The archive supplies no fixed split or parent plant IDs. All 640 image hashes were distinct. Grayscale thumbnail correlation ≥ 0.70 across rotations, reflections and small translations linked 19 similar photos into eight groups. We kept each group intact and stratified by crop composition, yielding 480 training, 80 validation and 80 test photos. Independence across dates or farms remains unverified.
 
+## PS-Plant
+
+Livia Scorza, Gytis Bernotas and Alistair McCormick (2019). [Photometric stereo training data set with annotated leaf masks](https://doi.org/10.7488/ds/2514). University of Edinburgh, School of Biological Sciences, Institute of Molecular Plant Sciences. [Data record](https://datashare.ed.ac.uk/items/3c41c27a-6b00-416a-b740-7cf6f2e268bd) · [Deposited end-user license](https://datashare.ed.ac.uk/server/api/core/bitstreams/ae875f5f-2fd6-47ea-a9f7-866ed8687388/content) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+We read processed grayscale and leaf-label PNGs from the training archive. We cropped, resampled, applied simulated field colors and converted mask colors to instance IDs. We used November frames for fitting and held back June frames for a separate evaluation. In one run we composited individual November leaves onto WeedsGalore training plants. The [source inventory](overlap/source.json) records per-frame counts, the [preparation code](overlap/prepare.py) pins SHA-256 values for the two downloaded byte ranges and the [training protocol](overlap/training.md) describes all four fits. These weights inherit the SoyCotton and WeedsGalore lineage of Mixed. The [comparison image](overlap/boundaries.jpg) is a cropped browser overlay on the RGB conversion of WeedsGalore validation tile `2023-06-15_0956` by Celikkan et al. (2025). This adaptation, the four weights and the study data follow the CC BY 4.0 terms above.
+
 ## Photographs in the browser
 
 The three examples come from validation partitions. The [maize row](row.png) and [dense weeds](../figures/maize.png) use WeedsGalore tiles `2023-06-06_0463` and `2023-06-15_0956`. We combined the three RGB bands and rounded their values after dividing by 257. The [broad leaves](cotton.png) example uses SoyCotton photograph `134dc001-de71-456f-88e8-28f3a2de2382.jpg` resized to 544 × 408 pixels. We saved these adaptations as PNGs. The browser draws all overlays from the released models. The [Stem links figure](stem/connections.png) captures the browser canvas for the maize row with the predicted masks and landmark overlay. This adaptation of Celikkan et al. (2025) uses the same CC BY 4.0 terms.
@@ -65,4 +75,4 @@ The preparation scripts check these SHA-256 digests before decoding the data.
 | [weedsgalore-dataset.zip](https://doidata.gfz.de/weedsgalore_e_celikkan_2024/weedsgalore-dataset.zip) | `5d8395c274d990cd8fbfa728445f65c398be2b5d777bd5145eb9ae5ca4d9b68c` |
 | [SoyCotton.zip](https://ndownloader.figshare.com/files/52692680) | `77468a0f5ae6f1a8e21bb80242ddb5007c79e9062276b1358ae056ef359ec770` |
 
-When sharing these materials, credit Konlavach Mengsuwan and the relevant source authors above, retain source links and modification notices, link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and describe any further changes. Avoid implying endorsement by either research group. The files are supplied without warranty.
+When sharing these materials, credit Konlavach Mengsuwan and the relevant source authors above, retain source links and modification notices, link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and describe any further changes. Avoid implying endorsement by any source research group. The files are supplied without warranty.

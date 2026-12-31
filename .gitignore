@@ -45,3 +45,7 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+!seven/overlap/control/leaf.f16
+!seven/overlap/transfer/leaf.f16
+!seven/overlap/boundary/leaf.f16
+!seven/overlap/layered/leaf.f16

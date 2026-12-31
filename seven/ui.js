@@ -31,7 +31,7 @@
  let kind='field',source=null,view='hier',data=null,leaves=null,chosen=0,zoom=1,compare=false;
  let pipeline='',region=null,boxing=false,startBox=null;
  let groups=[],groupIndex=0;
- const crowded=()=>isField()&&$('profile').value==='crowd';
+ const crowded=()=>isField()&&['overlap','crowd'].includes($('profile').value);
  // Locate neighboring masks for visual inspection only. The network has
  // already completed segmentation before this list is constructed.
  function neighbors(){
@@ -135,7 +135,7 @@
  const objects=()=>leafMode()?leaves:data;
  const setError=s=>{$('error').hidden=!s;$('error').textContent=s;};
  const profileName=()=>$('profile').selectedOptions[0].textContent;
- const tracing=()=>isField()&&['crowd','detail','stem'].includes($('profile').value)&&['leaves','links','hier'].includes(view);
+ const tracing=()=>isField()&&['overlap','crowd','detail','stem'].includes($('profile').value)&&['leaves','links','hier'].includes(view);
  function activeView(){
    $('stemKey').hidden=!tracing();reviewHint();
    $('methodRow').hidden=!isField();
@@ -390,7 +390,7 @@
    const pixels=input.getImageData(0,0,w,h).data;
    $('caption').textContent=(key?examples[key][1]:'Your photo')+' · '+ow+' × '+oh+' px · Analysis grid '+w+' × '+h+' px'+(isField()?' · '+profileName():'');
    if(region)$('caption').textContent+=' · Box-assisted';
-   if(!worker)worker=new Worker('seven/worker.js?v=5');
+   if(!worker)worker=new Worker('seven/worker.js?v=6');
    worker.onerror=()=>failure(seq,'The browser worker could not start. Open the live site in a current browser and try again.');
    worker.onmessage=({data:reply})=>{
      if(seq!==serial)return;
@@ -534,5 +534,7 @@
    }catch{setError('The export could not be prepared. Please try another format.');}
  };
  $('output').onchange();
+ if(location.hash==='#overlap')$('profile').value='overlap';
+ if(location.hash==='#crowd')$('profile').value='crowd';
  load('row');
 })();

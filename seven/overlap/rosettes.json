@@ -1,0 +1,5691 @@
+{
+  "photos": 78,
+  "width": 128,
+  "height": 128,
+  "configs": {
+    "baseline": {
+      "name": "mixed",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "control": {
+      "name": "control",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "transfer": {
+      "name": "transfer",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "boundary": {
+      "name": "boundary",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "layered": {
+      "name": "layered",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "scaledMixed": {
+      "name": "mixed",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 88
+    },
+    "scaledControl": {
+      "name": "control",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 88
+    },
+    "tunedMixed": {
+      "name": "mixed",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": true,
+      "span": 76
+    },
+    "tunedControl": {
+      "name": "control",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 88
+    },
+    "selected": {
+      "name": "layered",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 88
+    }
+  },
+  "scores": {
+    "baseline": {
+      "hits": 438,
+      "nPred": 457,
+      "nTrue": 738,
+      "matchedIoU": 379.03119828712767,
+      "f1": 0.7330543933054393,
+      "pq": 0.6343618381374522,
+      "recall": 0.5934959349593496
+    },
+    "control": {
+      "hits": 451,
+      "nPred": 468,
+      "nTrue": 738,
+      "matchedIoU": 385.5301179648369,
+      "f1": 0.7479270315091211,
+      "pq": 0.6393534294607577,
+      "recall": 0.6111111111111112
+    },
+    "transfer": {
+      "hits": 529,
+      "nPred": 558,
+      "nTrue": 738,
+      "matchedIoU": 471.2773816081968,
+      "f1": 0.816358024691358,
+      "pq": 0.7272799098891926,
+      "recall": 0.7168021680216802
+    },
+    "boundary": {
+      "hits": 528,
+      "nPred": 561,
+      "nTrue": 738,
+      "matchedIoU": 472.146705688465,
+      "f1": 0.812933025404157,
+      "pq": 0.7269387308521401,
+      "recall": 0.7154471544715447
+    },
+    "layered": {
+      "hits": 527,
+      "nPred": 561,
+      "nTrue": 738,
+      "matchedIoU": 471.884281482026,
+      "f1": 0.8113933795227097,
+      "pq": 0.7265346905035042,
+      "recall": 0.7140921409214093
+    },
+    "scaledMixed": {
+      "hits": 461,
+      "nPred": 480,
+      "nTrue": 738,
+      "matchedIoU": 400.72245621929886,
+      "f1": 0.7569786535303776,
+      "pq": 0.6580007491285695,
+      "recall": 0.6246612466124661
+    },
+    "scaledControl": {
+      "hits": 467,
+      "nPred": 487,
+      "nTrue": 738,
+      "matchedIoU": 402.65945897065404,
+      "f1": 0.7624489795918368,
+      "pq": 0.6574031983194352,
+      "recall": 0.6327913279132791
+    },
+    "tunedMixed": {
+      "hits": 438,
+      "nPred": 457,
+      "nTrue": 738,
+      "matchedIoU": 379.1698315062819,
+      "f1": 0.7330543933054393,
+      "pq": 0.6345938602615597,
+      "recall": 0.5934959349593496
+    },
+    "tunedControl": {
+      "hits": 467,
+      "nPred": 487,
+      "nTrue": 738,
+      "matchedIoU": 402.65945897065404,
+      "f1": 0.7624489795918368,
+      "pq": 0.6574031983194352,
+      "recall": 0.6327913279132791
+    },
+    "selected": {
+      "hits": 549,
+      "nPred": 589,
+      "nTrue": 738,
+      "matchedIoU": 489.95529758497105,
+      "f1": 0.827430293896006,
+      "pq": 0.7384405389374092,
+      "recall": 0.7439024390243902
+    }
+  },
+  "rows": {
+    "baseline": [
+      {
+        "frame": 0,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.8037843001920835
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.816684223038713
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.7900107999484787
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.7315675366122742
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.612396650701472
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.751938510273024
+      },
+      {
+        "frame": 6,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.7243496526386073
+      },
+      {
+        "frame": 7,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.8353805874063482
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.549682964418967
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.612998901056243
+      },
+      {
+        "frame": 10,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.395636089059058
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.4652842723606785
+      },
+      {
+        "frame": 12,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.505720256445038
+      },
+      {
+        "frame": 13,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.455576397575227
+      },
+      {
+        "frame": 14,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.4740727614483395
+      },
+      {
+        "frame": 15,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.327663418064598
+      },
+      {
+        "frame": 16,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.321682497249094
+      },
+      {
+        "frame": 17,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.449594588224497
+      },
+      {
+        "frame": 18,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.301520608915315
+      },
+      {
+        "frame": 19,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.228158402524785
+      },
+      {
+        "frame": 20,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.406303934727172
+      },
+      {
+        "frame": 21,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.2973421156246125
+      },
+      {
+        "frame": 22,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.201242904090722
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.467248673799963
+      },
+      {
+        "frame": 24,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 2.46472295761337
+      },
+      {
+        "frame": 25,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.118304391067916
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.283188624095148
+      },
+      {
+        "frame": 27,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 8,
+        "matchedIoU": 2.468833875834829
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.987278812468708
+      },
+      {
+        "frame": 29,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.266095556306242
+      },
+      {
+        "frame": 30,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 9,
+        "matchedIoU": 3.353088488315124
+      },
+      {
+        "frame": 31,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.234457670929704
+      },
+      {
+        "frame": 32,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 3.609012011598404
+      },
+      {
+        "frame": 33,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 3.837581595673565
+      },
+      {
+        "frame": 34,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.4158140541061055
+      },
+      {
+        "frame": 35,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.113407045438647
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.507445673535876
+      },
+      {
+        "frame": 37,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.298539338282107
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.235803006886068
+      },
+      {
+        "frame": 39,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.504159116065334
+      },
+      {
+        "frame": 40,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.280533714340047
+      },
+      {
+        "frame": 41,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.257811616384601
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.663101915376542
+      },
+      {
+        "frame": 43,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.128187213422116
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 5.000336774714906
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.40496858590609
+      },
+      {
+        "frame": 46,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 6.249170037077981
+      },
+      {
+        "frame": 47,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.487659775252411
+      },
+      {
+        "frame": 48,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 5.035696427141338
+      },
+      {
+        "frame": 49,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.178790186981386
+      },
+      {
+        "frame": 50,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.961132288175444
+      },
+      {
+        "frame": 51,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 11,
+        "matchedIoU": 4.574481698805289
+      },
+      {
+        "frame": 52,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.678388032743062
+      },
+      {
+        "frame": 53,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 11,
+        "matchedIoU": 5.004449383876479
+      },
+      {
+        "frame": 54,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.646257131078633
+      },
+      {
+        "frame": 55,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 4.853444548213147
+      },
+      {
+        "frame": 56,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.415214658433465
+      },
+      {
+        "frame": 57,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.554332924273405
+      },
+      {
+        "frame": 58,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 13,
+        "matchedIoU": 4.741846739890951
+      },
+      {
+        "frame": 59,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.42255187225852
+      },
+      {
+        "frame": 60,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.183820182008308
+      },
+      {
+        "frame": 61,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 13,
+        "matchedIoU": 3.958058020238327
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.298494703195961
+      },
+      {
+        "frame": 63,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.261739576813426
+      },
+      {
+        "frame": 64,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 14,
+        "matchedIoU": 4.44376056725973
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.830852131477197
+      },
+      {
+        "frame": 66,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.113367025718863
+      },
+      {
+        "frame": 67,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 14,
+        "matchedIoU": 5.93813220395684
+      },
+      {
+        "frame": 68,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 12,
+        "matchedIoU": 4.108092050558657
+      },
+      {
+        "frame": 69,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 15,
+        "matchedIoU": 5.103047090747941
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.868991494194931
+      },
+      {
+        "frame": 71,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.7053045226238215
+      },
+      {
+        "frame": 72,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.692432211259556
+      },
+      {
+        "frame": 73,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.812629417468465
+      },
+      {
+        "frame": 74,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.61098125948255
+      },
+      {
+        "frame": 75,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.525787397678293
+      },
+      {
+        "frame": 76,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.219210348319493
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.59456929516709
+      }
+    ],
+    "control": [
+      {
+        "frame": 0,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.767561612123351
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.766206334143859
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.7819874391161656
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.689582579258226
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.5654691996757033
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.721888075622339
+      },
+      {
+        "frame": 6,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.6782306185881306
+      },
+      {
+        "frame": 7,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.7600317484287586
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.467946431788428
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.57048215612271
+      },
+      {
+        "frame": 10,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.328711978975251
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.411181481837488
+      },
+      {
+        "frame": 12,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 3.6255354644797015
+      },
+      {
+        "frame": 13,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.328388157181944
+      },
+      {
+        "frame": 14,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.380339838984989
+      },
+      {
+        "frame": 15,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.31561026233728
+      },
+      {
+        "frame": 16,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.240070496841553
+      },
+      {
+        "frame": 17,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.404944494172023
+      },
+      {
+        "frame": 18,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.249544702858989
+      },
+      {
+        "frame": 19,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.367359146104769
+      },
+      {
+        "frame": 20,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.283767747198377
+      },
+      {
+        "frame": 21,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.2746457974953564
+      },
+      {
+        "frame": 22,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.116663690751412
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.408488614276053
+      },
+      {
+        "frame": 24,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 2.428564083909464
+      },
+      {
+        "frame": 25,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.056250850931795
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.142861430701309
+      },
+      {
+        "frame": 27,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 8,
+        "matchedIoU": 2.4547921190780837
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.931641005537106
+      },
+      {
+        "frame": 29,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.174490947457544
+      },
+      {
+        "frame": 30,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 9,
+        "matchedIoU": 3.3266980651268465
+      },
+      {
+        "frame": 31,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.147984252799624
+      },
+      {
+        "frame": 32,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.883950685446554
+      },
+      {
+        "frame": 33,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 3.791079202221481
+      },
+      {
+        "frame": 34,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.320244689331787
+      },
+      {
+        "frame": 35,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.789329953595517
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.30096950105988
+      },
+      {
+        "frame": 37,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.246552740622776
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.198304013029445
+      },
+      {
+        "frame": 39,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.50599250825989
+      },
+      {
+        "frame": 40,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.247585083383542
+      },
+      {
+        "frame": 41,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.199778260813846
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.60337699898346
+      },
+      {
+        "frame": 43,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.0780432042172485
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 4.98083992949355
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.412752068898327
+      },
+      {
+        "frame": 46,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 6.146375889247115
+      },
+      {
+        "frame": 47,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.4694919908383435
+      },
+      {
+        "frame": 48,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 5.0554308829857115
+      },
+      {
+        "frame": 49,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.3833873487906105
+      },
+      {
+        "frame": 50,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.906704125501017
+      },
+      {
+        "frame": 51,
+        "hits": 5,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 4.597846392707156
+      },
+      {
+        "frame": 52,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.74536281582861
+      },
+      {
+        "frame": 53,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.750607922557258
+      },
+      {
+        "frame": 54,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.631783694763922
+      },
+      {
+        "frame": 55,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.178343150541246
+      },
+      {
+        "frame": 56,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.306190722043624
+      },
+      {
+        "frame": 57,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.517115433720873
+      },
+      {
+        "frame": 58,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.6623715084377135
+      },
+      {
+        "frame": 59,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.329725072257447
+      },
+      {
+        "frame": 60,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.166219170926598
+      },
+      {
+        "frame": 61,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 4.752794248126041
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.29747685148212
+      },
+      {
+        "frame": 63,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.1726685379660085
+      },
+      {
+        "frame": 64,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 14,
+        "matchedIoU": 4.401641417622503
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.7753417318530635
+      },
+      {
+        "frame": 66,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.105592685182284
+      },
+      {
+        "frame": 67,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 14,
+        "matchedIoU": 5.875699652518285
+      },
+      {
+        "frame": 68,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.395395408286259
+      },
+      {
+        "frame": 69,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 15,
+        "matchedIoU": 4.990491925286576
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.82432042855998
+      },
+      {
+        "frame": 71,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.6993846471306995
+      },
+      {
+        "frame": 72,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.624572258674203
+      },
+      {
+        "frame": 73,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.742635768033519
+      },
+      {
+        "frame": 74,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.67819690021304
+      },
+      {
+        "frame": 75,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.465690981510693
+      },
+      {
+        "frame": 76,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.562588874843442
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.591949863138897
+      }
+    ],
+    "transfer": [
+      {
+        "frame": 0,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.449155671145514
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.8591732712512683
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.8246923579270025
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.769297252248964
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.6323250197570545
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.7862637549093603
+      },
+      {
+        "frame": 6,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.515414389924096
+      },
+      {
+        "frame": 7,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.208836890375177
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.598393523091596
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.6528328130024015
+      },
+      {
+        "frame": 10,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.472077051323542
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.502348689442746
+      },
+      {
+        "frame": 12,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.576502243371293
+      },
+      {
+        "frame": 13,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.698534396900255
+      },
+      {
+        "frame": 14,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.484728817284797
+      },
+      {
+        "frame": 15,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.379690876152029
+      },
+      {
+        "frame": 16,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.566100629916187
+      },
+      {
+        "frame": 17,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.549841825373309
+      },
+      {
+        "frame": 18,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.605021802414659
+      },
+      {
+        "frame": 19,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.301538535419066
+      },
+      {
+        "frame": 20,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.601213116754274
+      },
+      {
+        "frame": 21,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.203201362014009
+      },
+      {
+        "frame": 22,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.4403737438024224
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.488639217109214
+      },
+      {
+        "frame": 24,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.4125036624809155
+      },
+      {
+        "frame": 25,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.032081818219989
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.3686267885450984
+      },
+      {
+        "frame": 27,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.04548455473539
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.115353881434649
+      },
+      {
+        "frame": 29,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.222493101847682
+      },
+      {
+        "frame": 30,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.157155312895802
+      },
+      {
+        "frame": 31,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.3615992991089625
+      },
+      {
+        "frame": 32,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 8,
+        "matchedIoU": 6.313800370501161
+      },
+      {
+        "frame": 33,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.304747143736177
+      },
+      {
+        "frame": 34,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.188888595458056
+      },
+      {
+        "frame": 35,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.854498660327306
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 4.785858908087624
+      },
+      {
+        "frame": 37,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.12509499188266
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 5.603070384876467
+      },
+      {
+        "frame": 39,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.677162437444071
+      },
+      {
+        "frame": 40,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 7.165474276702141
+      },
+      {
+        "frame": 41,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.219533400600072
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 4.872307134270814
+      },
+      {
+        "frame": 43,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 7.154099854880347
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 5.478974670950613
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.737940310792173
+      },
+      {
+        "frame": 46,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 10,
+        "matchedIoU": 7.829683382755019
+      },
+      {
+        "frame": 47,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.228604966929095
+      },
+      {
+        "frame": 48,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 10,
+        "matchedIoU": 6.181794626880406
+      },
+      {
+        "frame": 49,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.76202980521047
+      },
+      {
+        "frame": 50,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.089859104526663
+      },
+      {
+        "frame": 51,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.871399300538809
+      },
+      {
+        "frame": 52,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.7880796383918725
+      },
+      {
+        "frame": 53,
+        "hits": 6,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 5.474909364397065
+      },
+      {
+        "frame": 54,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 6.955646618860212
+      },
+      {
+        "frame": 55,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.10184179781221
+      },
+      {
+        "frame": 56,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.763576272701346
+      },
+      {
+        "frame": 57,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.799083640057842
+      },
+      {
+        "frame": 58,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.20033083146193
+      },
+      {
+        "frame": 59,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.740697038407492
+      },
+      {
+        "frame": 60,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.288587456073548
+      },
+      {
+        "frame": 61,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 6.777687276515896
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.767559021528659
+      },
+      {
+        "frame": 63,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.135334726589623
+      },
+      {
+        "frame": 64,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.442988086975468
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.325165138371453
+      },
+      {
+        "frame": 66,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.17855970185538
+      },
+      {
+        "frame": 67,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.813460905768742
+      },
+      {
+        "frame": 68,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.89077018518117
+      },
+      {
+        "frame": 69,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 15,
+        "matchedIoU": 7.083303268469358
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.874605298024583
+      },
+      {
+        "frame": 71,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 14,
+        "matchedIoU": 7.86739176852849
+      },
+      {
+        "frame": 72,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 7.930713574821585
+      },
+      {
+        "frame": 73,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 7.862871912952504
+      },
+      {
+        "frame": 74,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 12,
+        "matchedIoU": 7.669937863979522
+      },
+      {
+        "frame": 75,
+        "hits": 10,
+        "nPred": 11,
+        "nTrue": 16,
+        "matchedIoU": 8.904500072168503
+      },
+      {
+        "frame": 76,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 8.24894350853948
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.064518642233825
+      }
+    ],
+    "boundary": [
+      {
+        "frame": 0,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.844505615000585
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.8552408357469488
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.835899881319544
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.767484081023027
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.6266082531958492
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.7849445976143685
+      },
+      {
+        "frame": 6,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.50765816946618
+      },
+      {
+        "frame": 7,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.172058205453204
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.568738462156155
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.6573896626280464
+      },
+      {
+        "frame": 10,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.456040709696098
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.4892026192777035
+      },
+      {
+        "frame": 12,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.6007317601914
+      },
+      {
+        "frame": 13,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.662635526449123
+      },
+      {
+        "frame": 14,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.490714611704081
+      },
+      {
+        "frame": 15,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.37454033094048
+      },
+      {
+        "frame": 16,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.56224008624735
+      },
+      {
+        "frame": 17,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.516625865756768
+      },
+      {
+        "frame": 18,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.584522307732753
+      },
+      {
+        "frame": 19,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 5.796114106585011
+      },
+      {
+        "frame": 20,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.558611060909398
+      },
+      {
+        "frame": 21,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.173059786912028
+      },
+      {
+        "frame": 22,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.466721562608244
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.480266859239058
+      },
+      {
+        "frame": 24,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.421666836558563
+      },
+      {
+        "frame": 25,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.014488785386895
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.370121578991684
+      },
+      {
+        "frame": 27,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.02892299793732
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.114024404598929
+      },
+      {
+        "frame": 29,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.180581259277078
+      },
+      {
+        "frame": 30,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.1615742918184395
+      },
+      {
+        "frame": 31,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.344680388778857
+      },
+      {
+        "frame": 32,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 8,
+        "matchedIoU": 6.321679647358433
+      },
+      {
+        "frame": 33,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.381385919653362
+      },
+      {
+        "frame": 34,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.1745538534776845
+      },
+      {
+        "frame": 35,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.84279545117864
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 4.790962147532677
+      },
+      {
+        "frame": 37,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 5.614498690397979
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 5.5921739690563905
+      },
+      {
+        "frame": 39,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.676322776604748
+      },
+      {
+        "frame": 40,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 7.150641157966587
+      },
+      {
+        "frame": 41,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.213054272054287
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 4.867158586115393
+      },
+      {
+        "frame": 43,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 7.137989339086495
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 5.519846801651217
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.749159921346385
+      },
+      {
+        "frame": 46,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 10,
+        "matchedIoU": 7.8904208134550915
+      },
+      {
+        "frame": 47,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.239110997808539
+      },
+      {
+        "frame": 48,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 10,
+        "matchedIoU": 6.190378655567238
+      },
+      {
+        "frame": 49,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.768306980059845
+      },
+      {
+        "frame": 50,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.238505839457438
+      },
+      {
+        "frame": 51,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.877300604532814
+      },
+      {
+        "frame": 52,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 12,
+        "matchedIoU": 8.039552645705646
+      },
+      {
+        "frame": 53,
+        "hits": 6,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 5.474400180909158
+      },
+      {
+        "frame": 54,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 6.941570769904538
+      },
+      {
+        "frame": 55,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.094016983771996
+      },
+      {
+        "frame": 56,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.7282112122606135
+      },
+      {
+        "frame": 57,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.828075635200168
+      },
+      {
+        "frame": 58,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.252516501056013
+      },
+      {
+        "frame": 59,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.693118781883124
+      },
+      {
+        "frame": 60,
+        "hits": 8,
+        "nPred": 10,
+        "nTrue": 12,
+        "matchedIoU": 7.023899073329073
+      },
+      {
+        "frame": 61,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 6.881793145070151
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.75217222710966
+      },
+      {
+        "frame": 63,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.198317504621905
+      },
+      {
+        "frame": 64,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 14,
+        "matchedIoU": 7.5956760226305065
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.343409861655783
+      },
+      {
+        "frame": 66,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.1665385516735425
+      },
+      {
+        "frame": 67,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.798876370175815
+      },
+      {
+        "frame": 68,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.951300212911149
+      },
+      {
+        "frame": 69,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 15,
+        "matchedIoU": 7.088448425386673
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.865088719091384
+      },
+      {
+        "frame": 71,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 14,
+        "matchedIoU": 7.889495791343138
+      },
+      {
+        "frame": 72,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 7.996979890422912
+      },
+      {
+        "frame": 73,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 7.880601084771175
+      },
+      {
+        "frame": 74,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 12,
+        "matchedIoU": 7.774936871005985
+      },
+      {
+        "frame": 75,
+        "hits": 10,
+        "nPred": 11,
+        "nTrue": 16,
+        "matchedIoU": 8.972434145993166
+      },
+      {
+        "frame": 76,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 8.143037174424483
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.067375980594823
+      }
+    ],
+    "layered": [
+      {
+        "frame": 0,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.481584075543815
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.8612492039128337
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.83237117257608
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.7812083121176583
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.6437436771712903
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.7857736344603983
+      },
+      {
+        "frame": 6,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.5075216793707815
+      },
+      {
+        "frame": 7,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 4.605797454517892
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.583692862007356
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.665481818379271
+      },
+      {
+        "frame": 10,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.476079881874538
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 4.65575978934128
+      },
+      {
+        "frame": 12,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.5825142345255125
+      },
+      {
+        "frame": 13,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.658392048284224
+      },
+      {
+        "frame": 14,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.534340094156476
+      },
+      {
+        "frame": 15,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.470081212035941
+      },
+      {
+        "frame": 16,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.6040720401826984
+      },
+      {
+        "frame": 17,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.535526449326339
+      },
+      {
+        "frame": 18,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.588954818061569
+      },
+      {
+        "frame": 19,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 5.793807214948901
+      },
+      {
+        "frame": 20,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.6105372329249406
+      },
+      {
+        "frame": 21,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.202644733992312
+      },
+      {
+        "frame": 22,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.517141417239905
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.510782025553837
+      },
+      {
+        "frame": 24,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.447773207389234
+      },
+      {
+        "frame": 25,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.02821125864472
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.378664010386794
+      },
+      {
+        "frame": 27,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.017254586194459
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.10122978725741
+      },
+      {
+        "frame": 29,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.213820326934004
+      },
+      {
+        "frame": 30,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.140717188208095
+      },
+      {
+        "frame": 31,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.331549250369479
+      },
+      {
+        "frame": 32,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 8,
+        "matchedIoU": 6.363348301241406
+      },
+      {
+        "frame": 33,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.413155380578283
+      },
+      {
+        "frame": 34,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.214689270443753
+      },
+      {
+        "frame": 35,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.832643393836914
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 4.806406932464948
+      },
+      {
+        "frame": 37,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 5.634803880895165
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 5.6009510181140945
+      },
+      {
+        "frame": 39,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.230318416602984
+      },
+      {
+        "frame": 40,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 7.144059764395745
+      },
+      {
+        "frame": 41,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.199764084500429
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 4.875384735681749
+      },
+      {
+        "frame": 43,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 7.163201805626794
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 5.544966494873555
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.7311762277092315
+      },
+      {
+        "frame": 46,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 10,
+        "matchedIoU": 7.941336056677163
+      },
+      {
+        "frame": 47,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 6.30895582642528
+      },
+      {
+        "frame": 48,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 10,
+        "matchedIoU": 7.5596329769730755
+      },
+      {
+        "frame": 49,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.761326361892429
+      },
+      {
+        "frame": 50,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.2375816887407485
+      },
+      {
+        "frame": 51,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.892832107577279
+      },
+      {
+        "frame": 52,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 12,
+        "matchedIoU": 8.028517753079424
+      },
+      {
+        "frame": 53,
+        "hits": 6,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 5.463298903510373
+      },
+      {
+        "frame": 54,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 6.967708408358902
+      },
+      {
+        "frame": 55,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.106379818488609
+      },
+      {
+        "frame": 56,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.7847692038497405
+      },
+      {
+        "frame": 57,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.6960387403925115
+      },
+      {
+        "frame": 58,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.195506573782548
+      },
+      {
+        "frame": 59,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.686905821684002
+      },
+      {
+        "frame": 60,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.423043649661945
+      },
+      {
+        "frame": 61,
+        "hits": 7,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 6.504200114594339
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.712501438650382
+      },
+      {
+        "frame": 63,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.177929956111019
+      },
+      {
+        "frame": 64,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.448493929203182
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.3085106809872915
+      },
+      {
+        "frame": 66,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.19549033580722
+      },
+      {
+        "frame": 67,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.81347799232767
+      },
+      {
+        "frame": 68,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.919540053440878
+      },
+      {
+        "frame": 69,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 15,
+        "matchedIoU": 7.087827415026545
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.856814975027363
+      },
+      {
+        "frame": 71,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 14,
+        "matchedIoU": 7.886887783007299
+      },
+      {
+        "frame": 72,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 8.001721807428968
+      },
+      {
+        "frame": 73,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 7.9268297408486585
+      },
+      {
+        "frame": 74,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 12,
+        "matchedIoU": 7.747078158698932
+      },
+      {
+        "frame": 75,
+        "hits": 10,
+        "nPred": 11,
+        "nTrue": 16,
+        "matchedIoU": 9.005790041020854
+      },
+      {
+        "frame": 76,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 8.265185762352708
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.0690210015435255
+      }
+    ],
+    "scaledMixed": [
+      {
+        "frame": 0,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.797757951109041
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.803580942457466
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.8430621273387224
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.7305019626589795
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.626192618501102
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.751883635955774
+      },
+      {
+        "frame": 6,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.7301801243649026
+      },
+      {
+        "frame": 7,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.821782075149403
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.4593873709897505
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.612632002049408
+      },
+      {
+        "frame": 10,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.8920713126602395
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.407696242482933
+      },
+      {
+        "frame": 12,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 3.7348119435505596
+      },
+      {
+        "frame": 13,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.445792049359555
+      },
+      {
+        "frame": 14,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.4110419170478625
+      },
+      {
+        "frame": 15,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.391420617720589
+      },
+      {
+        "frame": 16,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.325178435322803
+      },
+      {
+        "frame": 17,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.452777950836027
+      },
+      {
+        "frame": 18,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.283861159975145
+      },
+      {
+        "frame": 19,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.393516504561594
+      },
+      {
+        "frame": 20,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.402070284460046
+      },
+      {
+        "frame": 21,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.323379466535786
+      },
+      {
+        "frame": 22,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.56577452040297
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.444857276114086
+      },
+      {
+        "frame": 24,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 2.457026367948607
+      },
+      {
+        "frame": 25,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.7961678175140525
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.265866694390158
+      },
+      {
+        "frame": 27,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 8,
+        "matchedIoU": 2.461460367356069
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.0103494224789875
+      },
+      {
+        "frame": 29,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.326282598541057
+      },
+      {
+        "frame": 30,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 9,
+        "matchedIoU": 3.331885715250188
+      },
+      {
+        "frame": 31,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.229187024982379
+      },
+      {
+        "frame": 32,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.0333987153749
+      },
+      {
+        "frame": 33,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.323409139365817
+      },
+      {
+        "frame": 34,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.417866012637274
+      },
+      {
+        "frame": 35,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.905178475771779
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.514692059485999
+      },
+      {
+        "frame": 37,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.2812503593532885
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.257602761182294
+      },
+      {
+        "frame": 39,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.530469762659002
+      },
+      {
+        "frame": 40,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.243375141586133
+      },
+      {
+        "frame": 41,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.084810345825821
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.633268397380167
+      },
+      {
+        "frame": 43,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.049793068225514
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 4.886797911372751
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.37433204621918
+      },
+      {
+        "frame": 46,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 6.236281053467585
+      },
+      {
+        "frame": 47,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.445778865036816
+      },
+      {
+        "frame": 48,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 4.53505388647916
+      },
+      {
+        "frame": 49,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.747409320990332
+      },
+      {
+        "frame": 50,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.9746431376278935
+      },
+      {
+        "frame": 51,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.753991991582112
+      },
+      {
+        "frame": 52,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.480058003474993
+      },
+      {
+        "frame": 53,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.77330224902257
+      },
+      {
+        "frame": 54,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.612566966349996
+      },
+      {
+        "frame": 55,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.226273593196542
+      },
+      {
+        "frame": 56,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.519628662548386
+      },
+      {
+        "frame": 57,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.5343172123783235
+      },
+      {
+        "frame": 58,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.752442266559798
+      },
+      {
+        "frame": 59,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.358064660214875
+      },
+      {
+        "frame": 60,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.178124372110504
+      },
+      {
+        "frame": 61,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 13,
+        "matchedIoU": 3.9142914952702643
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.329674012245485
+      },
+      {
+        "frame": 63,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.265598230068352
+      },
+      {
+        "frame": 64,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 14,
+        "matchedIoU": 3.8942898821756358
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.889782817531639
+      },
+      {
+        "frame": 66,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.213712142274051
+      },
+      {
+        "frame": 67,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 14,
+        "matchedIoU": 5.964639512273126
+      },
+      {
+        "frame": 68,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.502295806380389
+      },
+      {
+        "frame": 69,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 15,
+        "matchedIoU": 5.823427952122979
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.939656863533138
+      },
+      {
+        "frame": 71,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 14,
+        "matchedIoU": 7.554088710584137
+      },
+      {
+        "frame": 72,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.662802229014396
+      },
+      {
+        "frame": 73,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.845458052152977
+      },
+      {
+        "frame": 74,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.616674162312839
+      },
+      {
+        "frame": 75,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.442166436495988
+      },
+      {
+        "frame": 76,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.765274259499246
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 6.905006717818159
+      }
+    ],
+    "scaledControl": [
+      {
+        "frame": 0,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.766367353147602
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.76818179781441
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.840646732966129
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.705153740698048
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.578644214677421
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.7390873380696354
+      },
+      {
+        "frame": 6,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.6936189533376043
+      },
+      {
+        "frame": 7,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.7615381987890295
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.393496360510118
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.578385272055724
+      },
+      {
+        "frame": 10,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.8362627340400772
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.343492320400379
+      },
+      {
+        "frame": 12,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.209090881906262
+      },
+      {
+        "frame": 13,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.348460136888335
+      },
+      {
+        "frame": 14,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.339193067710545
+      },
+      {
+        "frame": 15,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.370174537905032
+      },
+      {
+        "frame": 16,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.251904671529463
+      },
+      {
+        "frame": 17,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.397367280210695
+      },
+      {
+        "frame": 18,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.233783803378983
+      },
+      {
+        "frame": 19,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.282282683578549
+      },
+      {
+        "frame": 20,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.295542760132829
+      },
+      {
+        "frame": 21,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.260556914668893
+      },
+      {
+        "frame": 22,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.488450087389999
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.378141010335256
+      },
+      {
+        "frame": 24,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 2.42048655653548
+      },
+      {
+        "frame": 25,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.67865226206104
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.142050345913329
+      },
+      {
+        "frame": 27,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 8,
+        "matchedIoU": 2.440561810967334
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.940551177884622
+      },
+      {
+        "frame": 29,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.213086841426643
+      },
+      {
+        "frame": 30,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 9,
+        "matchedIoU": 3.298348221885836
+      },
+      {
+        "frame": 31,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.126571854371114
+      },
+      {
+        "frame": 32,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.93270053857404
+      },
+      {
+        "frame": 33,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.2898434488871935
+      },
+      {
+        "frame": 34,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.3397131638029505
+      },
+      {
+        "frame": 35,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.851318480820753
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.49789255799754
+      },
+      {
+        "frame": 37,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.228316209452729
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.2151545356282325
+      },
+      {
+        "frame": 39,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.478322935672713
+      },
+      {
+        "frame": 40,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.138871825703539
+      },
+      {
+        "frame": 41,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.003719181052004
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.558501636846305
+      },
+      {
+        "frame": 43,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.015213319237011
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 4.862955620585882
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.357055857459231
+      },
+      {
+        "frame": 46,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 6.12838880196006
+      },
+      {
+        "frame": 47,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 5.973386382688403
+      },
+      {
+        "frame": 48,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 4.480267155641903
+      },
+      {
+        "frame": 49,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.801448301703905
+      },
+      {
+        "frame": 50,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.9245013302437455
+      },
+      {
+        "frame": 51,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.177478376409039
+      },
+      {
+        "frame": 52,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.334985344903845
+      },
+      {
+        "frame": 53,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.2213558772505255
+      },
+      {
+        "frame": 54,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.566632963946134
+      },
+      {
+        "frame": 55,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.619779179051031
+      },
+      {
+        "frame": 56,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.374808948306413
+      },
+      {
+        "frame": 57,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.475762903378349
+      },
+      {
+        "frame": 58,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.679698838780062
+      },
+      {
+        "frame": 59,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.2731627468620115
+      },
+      {
+        "frame": 60,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.10433386915167
+      },
+      {
+        "frame": 61,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 5.701707102832997
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.305870164061554
+      },
+      {
+        "frame": 63,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.170293110956876
+      },
+      {
+        "frame": 64,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 14,
+        "matchedIoU": 4.994463769275274
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.192890420520568
+      },
+      {
+        "frame": 66,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.1941381454571856
+      },
+      {
+        "frame": 67,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 14,
+        "matchedIoU": 5.905469119071098
+      },
+      {
+        "frame": 68,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 4.975082785915087
+      },
+      {
+        "frame": 69,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 15,
+        "matchedIoU": 5.714481759176138
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.85860044048773
+      },
+      {
+        "frame": 71,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 14,
+        "matchedIoU": 7.55322364003316
+      },
+      {
+        "frame": 72,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.59814774253421
+      },
+      {
+        "frame": 73,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.761939826068506
+      },
+      {
+        "frame": 74,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.672962519108307
+      },
+      {
+        "frame": 75,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.47314560568927
+      },
+      {
+        "frame": 76,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.716567852634441
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 6.844772711648033
+      }
+    ],
+    "tunedMixed": [
+      {
+        "frame": 0,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.8037843001920835
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.816684223038713
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.7900107999484787
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.7315675366122742
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.61233472769218
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.751938510273024
+      },
+      {
+        "frame": 6,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.7243496526386073
+      },
+      {
+        "frame": 7,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.8353805874063482
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.556077191537485
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.612998901056243
+      },
+      {
+        "frame": 10,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.400209926474086
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.470827649488689
+      },
+      {
+        "frame": 12,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.505720256445038
+      },
+      {
+        "frame": 13,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.455576397575227
+      },
+      {
+        "frame": 14,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.4740727614483395
+      },
+      {
+        "frame": 15,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.330138732353916
+      },
+      {
+        "frame": 16,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.324583293237735
+      },
+      {
+        "frame": 17,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.449594588224497
+      },
+      {
+        "frame": 18,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.31228224220045
+      },
+      {
+        "frame": 19,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.23040089940242
+      },
+      {
+        "frame": 20,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.407203016929188
+      },
+      {
+        "frame": 21,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.301719507305597
+      },
+      {
+        "frame": 22,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.2066026910249406
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.475431909988934
+      },
+      {
+        "frame": 24,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 2.466328986708379
+      },
+      {
+        "frame": 25,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.119792160925128
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.283823519673174
+      },
+      {
+        "frame": 27,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 8,
+        "matchedIoU": 2.4716228833021874
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.981272922022675
+      },
+      {
+        "frame": 29,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.26641084602105
+      },
+      {
+        "frame": 30,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 9,
+        "matchedIoU": 3.3550755809449293
+      },
+      {
+        "frame": 31,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.234457670929704
+      },
+      {
+        "frame": 32,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 3.6132651267171565
+      },
+      {
+        "frame": 33,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 3.841138330909132
+      },
+      {
+        "frame": 34,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.419272602683463
+      },
+      {
+        "frame": 35,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.115636421669789
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.502045047091706
+      },
+      {
+        "frame": 37,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.298539338282107
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.237769789755592
+      },
+      {
+        "frame": 39,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.504064616920079
+      },
+      {
+        "frame": 40,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.273062744466275
+      },
+      {
+        "frame": 41,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.257992347029774
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.663101915376542
+      },
+      {
+        "frame": 43,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.127046441651307
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 5.004236745428317
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.409362909429654
+      },
+      {
+        "frame": 46,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 6.249170037077981
+      },
+      {
+        "frame": 47,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.487659775252411
+      },
+      {
+        "frame": 48,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 5.034786813950691
+      },
+      {
+        "frame": 49,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.1951620587515865
+      },
+      {
+        "frame": 50,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.960198528027417
+      },
+      {
+        "frame": 51,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 11,
+        "matchedIoU": 4.573625629829511
+      },
+      {
+        "frame": 52,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.684078285435371
+      },
+      {
+        "frame": 53,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 11,
+        "matchedIoU": 5.0052735841940885
+      },
+      {
+        "frame": 54,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.649020759523257
+      },
+      {
+        "frame": 55,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 4.858712098239487
+      },
+      {
+        "frame": 56,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.42296277209238
+      },
+      {
+        "frame": 57,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.5639344695428985
+      },
+      {
+        "frame": 58,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 13,
+        "matchedIoU": 4.74292707869845
+      },
+      {
+        "frame": 59,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.4108033957107065
+      },
+      {
+        "frame": 60,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.197234092902754
+      },
+      {
+        "frame": 61,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 13,
+        "matchedIoU": 3.960554584599298
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.304937294361528
+      },
+      {
+        "frame": 63,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.247026757653025
+      },
+      {
+        "frame": 64,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 14,
+        "matchedIoU": 4.44376056725973
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.835621397756523
+      },
+      {
+        "frame": 66,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.116270174913392
+      },
+      {
+        "frame": 67,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 14,
+        "matchedIoU": 5.9379641704620445
+      },
+      {
+        "frame": 68,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 12,
+        "matchedIoU": 4.108092050558657
+      },
+      {
+        "frame": 69,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 15,
+        "matchedIoU": 5.097820244632608
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.890108948367072
+      },
+      {
+        "frame": 71,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.712948380401488
+      },
+      {
+        "frame": 72,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.694133180241343
+      },
+      {
+        "frame": 73,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.815268198190546
+      },
+      {
+        "frame": 74,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.609790751437179
+      },
+      {
+        "frame": 75,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.53110338733
+      },
+      {
+        "frame": 76,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.213239224869387
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.5908335635863216
+      }
+    ],
+    "tunedControl": [
+      {
+        "frame": 0,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.766367353147602
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.76818179781441
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.840646732966129
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.705153740698048
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.578644214677421
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.7390873380696354
+      },
+      {
+        "frame": 6,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.6936189533376043
+      },
+      {
+        "frame": 7,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.7615381987890295
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.393496360510118
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.578385272055724
+      },
+      {
+        "frame": 10,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.8362627340400772
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.343492320400379
+      },
+      {
+        "frame": 12,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.209090881906262
+      },
+      {
+        "frame": 13,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.348460136888335
+      },
+      {
+        "frame": 14,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.339193067710545
+      },
+      {
+        "frame": 15,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.370174537905032
+      },
+      {
+        "frame": 16,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.251904671529463
+      },
+      {
+        "frame": 17,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.397367280210695
+      },
+      {
+        "frame": 18,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.233783803378983
+      },
+      {
+        "frame": 19,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.282282683578549
+      },
+      {
+        "frame": 20,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.295542760132829
+      },
+      {
+        "frame": 21,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.260556914668893
+      },
+      {
+        "frame": 22,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.488450087389999
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.378141010335256
+      },
+      {
+        "frame": 24,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 2.42048655653548
+      },
+      {
+        "frame": 25,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.67865226206104
+      },
+      {
+        "frame": 26,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.142050345913329
+      },
+      {
+        "frame": 27,
+        "hits": 3,
+        "nPred": 4,
+        "nTrue": 8,
+        "matchedIoU": 2.440561810967334
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.940551177884622
+      },
+      {
+        "frame": 29,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.213086841426643
+      },
+      {
+        "frame": 30,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 9,
+        "matchedIoU": 3.298348221885836
+      },
+      {
+        "frame": 31,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.126571854371114
+      },
+      {
+        "frame": 32,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 4.93270053857404
+      },
+      {
+        "frame": 33,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.2898434488871935
+      },
+      {
+        "frame": 34,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.3397131638029505
+      },
+      {
+        "frame": 35,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 4.851318480820753
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.49789255799754
+      },
+      {
+        "frame": 37,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.228316209452729
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 9,
+        "matchedIoU": 5.2151545356282325
+      },
+      {
+        "frame": 39,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 8,
+        "matchedIoU": 4.478322935672713
+      },
+      {
+        "frame": 40,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.138871825703539
+      },
+      {
+        "frame": 41,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.003719181052004
+      },
+      {
+        "frame": 42,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 7,
+        "matchedIoU": 4.558501636846305
+      },
+      {
+        "frame": 43,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.015213319237011
+      },
+      {
+        "frame": 44,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 4.862955620585882
+      },
+      {
+        "frame": 45,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.357055857459231
+      },
+      {
+        "frame": 46,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 10,
+        "matchedIoU": 6.12838880196006
+      },
+      {
+        "frame": 47,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 5.973386382688403
+      },
+      {
+        "frame": 48,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 10,
+        "matchedIoU": 4.480267155641903
+      },
+      {
+        "frame": 49,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.801448301703905
+      },
+      {
+        "frame": 50,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.9245013302437455
+      },
+      {
+        "frame": 51,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.177478376409039
+      },
+      {
+        "frame": 52,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.334985344903845
+      },
+      {
+        "frame": 53,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.2213558772505255
+      },
+      {
+        "frame": 54,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 11,
+        "matchedIoU": 5.566632963946134
+      },
+      {
+        "frame": 55,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.619779179051031
+      },
+      {
+        "frame": 56,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 11,
+        "matchedIoU": 6.374808948306413
+      },
+      {
+        "frame": 57,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.475762903378349
+      },
+      {
+        "frame": 58,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 13,
+        "matchedIoU": 5.679698838780062
+      },
+      {
+        "frame": 59,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.2731627468620115
+      },
+      {
+        "frame": 60,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.10433386915167
+      },
+      {
+        "frame": 61,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 5.701707102832997
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 12,
+        "matchedIoU": 6.305870164061554
+      },
+      {
+        "frame": 63,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.170293110956876
+      },
+      {
+        "frame": 64,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 14,
+        "matchedIoU": 4.994463769275274
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.192890420520568
+      },
+      {
+        "frame": 66,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.1941381454571856
+      },
+      {
+        "frame": 67,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 14,
+        "matchedIoU": 5.905469119071098
+      },
+      {
+        "frame": 68,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 4.975082785915087
+      },
+      {
+        "frame": 69,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 15,
+        "matchedIoU": 5.714481759176138
+      },
+      {
+        "frame": 70,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 13,
+        "matchedIoU": 6.85860044048773
+      },
+      {
+        "frame": 71,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 14,
+        "matchedIoU": 7.55322364003316
+      },
+      {
+        "frame": 72,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.59814774253421
+      },
+      {
+        "frame": 73,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 16,
+        "matchedIoU": 6.761939826068506
+      },
+      {
+        "frame": 74,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 12,
+        "matchedIoU": 5.672962519108307
+      },
+      {
+        "frame": 75,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.47314560568927
+      },
+      {
+        "frame": 76,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 7.716567852634441
+      },
+      {
+        "frame": 77,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 16,
+        "matchedIoU": 6.844772711648033
+      }
+    ],
+    "selected": [
+      {
+        "frame": 0,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.9567866147040625
+      },
+      {
+        "frame": 1,
+        "hits": 4,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 3.904357321948472
+      },
+      {
+        "frame": 2,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 4,
+        "matchedIoU": 3.901169236101917
+      },
+      {
+        "frame": 3,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.7747237697670863
+      },
+      {
+        "frame": 4,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 6,
+        "matchedIoU": 3.638158999014711
+      },
+      {
+        "frame": 5,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 5,
+        "matchedIoU": 3.7925900253586744
+      },
+      {
+        "frame": 6,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 6,
+        "matchedIoU": 4.541616043390027
+      },
+      {
+        "frame": 7,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.2110179618655454
+      },
+      {
+        "frame": 8,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 4.687533908154669
+      },
+      {
+        "frame": 9,
+        "hits": 4,
+        "nPred": 4,
+        "nTrue": 7,
+        "matchedIoU": 3.673148198591955
+      },
+      {
+        "frame": 10,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 4.595330282758938
+      },
+      {
+        "frame": 11,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 4.670915330076386
+      },
+      {
+        "frame": 12,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.5879575583082035
+      },
+      {
+        "frame": 13,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.6604924547571835
+      },
+      {
+        "frame": 14,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.448025283570017
+      },
+      {
+        "frame": 15,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.413488116508813
+      },
+      {
+        "frame": 16,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 5.702672390607831
+      },
+      {
+        "frame": 17,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 6,
+        "matchedIoU": 5.52579680046377
+      },
+      {
+        "frame": 18,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.544486954566249
+      },
+      {
+        "frame": 19,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 5.803111063499884
+      },
+      {
+        "frame": 20,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.583089656204202
+      },
+      {
+        "frame": 21,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 5.623324511391934
+      },
+      {
+        "frame": 22,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.455113338806533
+      },
+      {
+        "frame": 23,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.522107793080273
+      },
+      {
+        "frame": 24,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.320713588981591
+      },
+      {
+        "frame": 25,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.0028194408435205
+      },
+      {
+        "frame": 26,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 7,
+        "matchedIoU": 6.39099108482961
+      },
+      {
+        "frame": 27,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.182192770821648
+      },
+      {
+        "frame": 28,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.114180463964628
+      },
+      {
+        "frame": 29,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 8,
+        "matchedIoU": 6.351578657419263
+      },
+      {
+        "frame": 30,
+        "hits": 5,
+        "nPred": 5,
+        "nTrue": 9,
+        "matchedIoU": 4.173954002653535
+      },
+      {
+        "frame": 31,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 5.236876657284568
+      },
+      {
+        "frame": 32,
+        "hits": 7,
+        "nPred": 9,
+        "nTrue": 8,
+        "matchedIoU": 6.421424000608549
+      },
+      {
+        "frame": 33,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 5.469191457859024
+      },
+      {
+        "frame": 34,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 6.244234258994702
+      },
+      {
+        "frame": 35,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 5.757923957729659
+      },
+      {
+        "frame": 36,
+        "hits": 5,
+        "nPred": 6,
+        "nTrue": 7,
+        "matchedIoU": 4.785339853044539
+      },
+      {
+        "frame": 37,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 8,
+        "matchedIoU": 5.693860562976833
+      },
+      {
+        "frame": 38,
+        "hits": 6,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 5.589616731875348
+      },
+      {
+        "frame": 39,
+        "hits": 6,
+        "nPred": 6,
+        "nTrue": 8,
+        "matchedIoU": 5.2108770230325385
+      },
+      {
+        "frame": 40,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 7.16249929862009
+      },
+      {
+        "frame": 41,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.182616170975296
+      },
+      {
+        "frame": 42,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 7,
+        "matchedIoU": 6.293672044234497
+      },
+      {
+        "frame": 43,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 9,
+        "matchedIoU": 7.140232356166123
+      },
+      {
+        "frame": 44,
+        "hits": 7,
+        "nPred": 8,
+        "nTrue": 10,
+        "matchedIoU": 6.099723147053437
+      },
+      {
+        "frame": 45,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.305119208561777
+      },
+      {
+        "frame": 46,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 10,
+        "matchedIoU": 7.94374511922853
+      },
+      {
+        "frame": 47,
+        "hits": 7,
+        "nPred": 7,
+        "nTrue": 9,
+        "matchedIoU": 6.199188685784874
+      },
+      {
+        "frame": 48,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 10,
+        "matchedIoU": 7.5873054728879215
+      },
+      {
+        "frame": 49,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.786864753072981
+      },
+      {
+        "frame": 50,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.206792296025047
+      },
+      {
+        "frame": 51,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.748429574659951
+      },
+      {
+        "frame": 52,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 12,
+        "matchedIoU": 8.061034425549064
+      },
+      {
+        "frame": 53,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.363346356781341
+      },
+      {
+        "frame": 54,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.041364564547866
+      },
+      {
+        "frame": 55,
+        "hits": 8,
+        "nPred": 10,
+        "nTrue": 11,
+        "matchedIoU": 7.308234161475926
+      },
+      {
+        "frame": 56,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 11,
+        "matchedIoU": 7.795084521019044
+      },
+      {
+        "frame": 57,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.876525970258227
+      },
+      {
+        "frame": 58,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.144275945261826
+      },
+      {
+        "frame": 59,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.668200088821067
+      },
+      {
+        "frame": 60,
+        "hits": 7,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.513100263954568
+      },
+      {
+        "frame": 61,
+        "hits": 10,
+        "nPred": 10,
+        "nTrue": 13,
+        "matchedIoU": 8.293192166067806
+      },
+      {
+        "frame": 62,
+        "hits": 7,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 6.669385510207524
+      },
+      {
+        "frame": 63,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.195005040367237
+      },
+      {
+        "frame": 64,
+        "hits": 8,
+        "nPred": 8,
+        "nTrue": 14,
+        "matchedIoU": 6.428578638681463
+      },
+      {
+        "frame": 65,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.293783247107015
+      },
+      {
+        "frame": 66,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.152234415583596
+      },
+      {
+        "frame": 67,
+        "hits": 8,
+        "nPred": 9,
+        "nTrue": 14,
+        "matchedIoU": 7.044605842213602
+      },
+      {
+        "frame": 68,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 12,
+        "matchedIoU": 7.883408226742745
+      },
+      {
+        "frame": 69,
+        "hits": 10,
+        "nPred": 11,
+        "nTrue": 15,
+        "matchedIoU": 8.459884414982644
+      },
+      {
+        "frame": 70,
+        "hits": 9,
+        "nPred": 9,
+        "nTrue": 13,
+        "matchedIoU": 7.69037764343478
+      },
+      {
+        "frame": 71,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 14,
+        "matchedIoU": 8.06777036487938
+      },
+      {
+        "frame": 72,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 7.999076539044443
+      },
+      {
+        "frame": 73,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 7.879379127793119
+      },
+      {
+        "frame": 74,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 12,
+        "matchedIoU": 7.9470150429374735
+      },
+      {
+        "frame": 75,
+        "hits": 11,
+        "nPred": 12,
+        "nTrue": 16,
+        "matchedIoU": 9.746283474050758
+      },
+      {
+        "frame": 76,
+        "hits": 10,
+        "nPred": 11,
+        "nTrue": 16,
+        "matchedIoU": 8.986794241265772
+      },
+      {
+        "frame": 77,
+        "hits": 9,
+        "nPred": 10,
+        "nTrue": 16,
+        "matchedIoU": 7.628381098255463
+      }
+    ]
+  }
+}

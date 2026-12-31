@@ -1,0 +1,137 @@
+{
+  "id": "layered/0.32/1/0/88",
+  "passed": true,
+  "mask": {
+    "min": 90,
+    "cut": 0.72,
+    "keep": 0.06
+  },
+  "configs": {
+    "baseline": {
+      "name": "mixed",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "control": {
+      "name": "control",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "transfer": {
+      "name": "transfer",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "boundary": {
+      "name": "boundary",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "layered": {
+      "name": "layered",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 76
+    },
+    "scaledMixed": {
+      "name": "mixed",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 88
+    },
+    "scaledControl": {
+      "name": "control",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 88
+    },
+    "tunedMixed": {
+      "name": "mixed",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": true,
+      "span": 76
+    },
+    "tunedControl": {
+      "name": "control",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 88
+    },
+    "selected": {
+      "name": "layered",
+      "passes": 2,
+      "cut": 0.32,
+      "refine": true,
+      "trim": 0.4,
+      "shift": 0.94,
+      "radius": 8,
+      "smooth": false,
+      "span": 88
+    }
+  },
+  "eligible": [
+    "layered/0.32/1/0/88",
+    "transfer/0.32/1/0/88",
+    "boundary/0.32/1/0/88",
+    "mixed/0.32/1/1",
+    "mixed/0.32/1/0",
+    "mixed/0.2/1/1",
+    "mixed/0.2/1/0",
+    "control/0.32/1/0/88",
+    "boundary/0.32/1/0",
+    "boundary/0.32/1/1",
+    "control/0.2/1/0/88",
+    "mixed/0.32/0/1",
+    "mixed/0.32/0/0",
+    "control/0.2/1/0/60"
+  ]
+}
