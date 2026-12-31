@@ -1,0 +1,2592 @@
+{
+  "selection": {
+    "localizer": "B/4/peak",
+    "strength": 0
+  },
+  "scores": {
+    "geometry": {
+      "all": {
+        "plants": 34,
+        "matchedPlants": 29,
+        "closeHubs": 13,
+        "leaves": 142,
+        "matchedLeaves": 52,
+        "closeBases": 41,
+        "both": 19,
+        "hubMAE": 9.2004817,
+        "baseMAE": 5.7549456,
+        "normHub": 0.9623235,
+        "normBase": 0.7248657
+      },
+      "maize": {
+        "plants": 22,
+        "matchedPlants": 18,
+        "closeHubs": 4,
+        "leaves": 93,
+        "matchedLeaves": 29,
+        "closeBases": 26,
+        "both": 6,
+        "hubMAE": 13.4910744,
+        "baseMAE": 7.2948366,
+        "normHub": 1.2345367,
+        "normBase": 0.6197271
+      },
+      "weed": {
+        "plants": 12,
+        "matchedPlants": 11,
+        "closeHubs": 9,
+        "leaves": 49,
+        "matchedLeaves": 23,
+        "closeBases": 15,
+        "both": 13,
+        "hubMAE": 2.1795118,
+        "baseMAE": 3.8133439,
+        "normHub": 0.5168838,
+        "normBase": 0.8574317
+      },
+      "clear": {
+        "plants": 16,
+        "matchedPlants": 14,
+        "closeHubs": 6,
+        "leaves": 67,
+        "matchedLeaves": 26,
+        "closeBases": 25,
+        "both": 13,
+        "hubMAE": 10.2152257,
+        "baseMAE": 5.6620965,
+        "normHub": 0.9880602,
+        "normBase": 0.5487239
+      },
+      "inferred": {
+        "plants": 18,
+        "matchedPlants": 15,
+        "closeHubs": 7,
+        "leaves": 75,
+        "matchedLeaves": 26,
+        "closeBases": 16,
+        "both": 6,
+        "hubMAE": 8.2533873,
+        "baseMAE": 5.8477946,
+        "normHub": 0.9383026,
+        "normBase": 0.9010075
+      },
+      "ownership": {
+        "all": {
+          "plants": 87,
+          "points": 277,
+          "covered": 275,
+          "noMatch": 42,
+          "correct": 229,
+          "pairs": 346,
+          "distinct": 310,
+          "success": 251
+        },
+        "maize": {
+          "plants": 53,
+          "points": 156,
+          "covered": 155,
+          "noMatch": 24,
+          "correct": 127,
+          "pairs": 173,
+          "distinct": 160,
+          "success": 121
+        },
+        "weed": {
+          "plants": 34,
+          "points": 121,
+          "covered": 120,
+          "noMatch": 18,
+          "correct": 102,
+          "pairs": 173,
+          "distinct": 150,
+          "success": 130
+        },
+        "original": {
+          "plants": 0,
+          "points": 0,
+          "covered": 0,
+          "noMatch": 0,
+          "correct": 0,
+          "pairs": 0,
+          "distinct": 0,
+          "success": 0
+        },
+        "dense": {
+          "vegetation": 683821,
+          "assigned": 645574,
+          "correct": 336247,
+          "tinyWeeds": 1321,
+          "tinyMatched": 566
+        },
+        "overlap": 0.5058647,
+        "pointRate": 0.8267148,
+        "pairRate": 0.7254335,
+        "mask": 0.5368809,
+        "box": 0.5684932,
+        "maskPQ": 0.3643315,
+        "maizeMask": 0.7169179,
+        "weedMask": 0.5032823,
+        "tinyRecall": 0.4284633,
+        "mae": 22.3846154,
+        "iou": {
+          "background": 0.9794371,
+          "maize": 0.6945283,
+          "weed": 0.7299313
+        },
+        "objective": 0.6792577
+      }
+    },
+    "stem": {
+      "all": {
+        "plants": 34,
+        "matchedPlants": 29,
+        "closeHubs": 26,
+        "leaves": 142,
+        "matchedLeaves": 52,
+        "closeBases": 47,
+        "both": 45,
+        "hubMAE": 2.9135869,
+        "baseMAE": 4.6446371,
+        "normHub": 0.4555428,
+        "normBase": 0.5632414
+      },
+      "maize": {
+        "plants": 22,
+        "matchedPlants": 18,
+        "closeHubs": 18,
+        "leaves": 93,
+        "matchedLeaves": 29,
+        "closeBases": 28,
+        "both": 28,
+        "hubMAE": 2.40886,
+        "baseMAE": 5.9379245,
+        "normHub": 0.2479808,
+        "normBase": 0.4852623
+      },
+      "weed": {
+        "plants": 12,
+        "matchedPlants": 11,
+        "closeHubs": 8,
+        "leaves": 49,
+        "matchedLeaves": 23,
+        "closeBases": 19,
+        "both": 17,
+        "hubMAE": 3.7395036,
+        "baseMAE": 3.0139704,
+        "normHub": 0.7951898,
+        "normBase": 0.6615629
+      },
+      "clear": {
+        "plants": 16,
+        "matchedPlants": 14,
+        "closeHubs": 14,
+        "leaves": 67,
+        "matchedLeaves": 26,
+        "closeBases": 26,
+        "both": 26,
+        "hubMAE": 1.9326714,
+        "baseMAE": 4.764015,
+        "normHub": 0.2067034,
+        "normBase": 0.440378
+      },
+      "inferred": {
+        "plants": 18,
+        "matchedPlants": 15,
+        "closeHubs": 12,
+        "leaves": 75,
+        "matchedLeaves": 26,
+        "closeBases": 21,
+        "both": 19,
+        "hubMAE": 3.829108,
+        "baseMAE": 4.5252592,
+        "normHub": 0.6877929,
+        "normBase": 0.6861048
+      },
+      "ownership": {
+        "all": {
+          "plants": 87,
+          "points": 277,
+          "covered": 275,
+          "noMatch": 42,
+          "correct": 229,
+          "pairs": 346,
+          "distinct": 310,
+          "success": 251
+        },
+        "maize": {
+          "plants": 53,
+          "points": 156,
+          "covered": 155,
+          "noMatch": 24,
+          "correct": 127,
+          "pairs": 173,
+          "distinct": 160,
+          "success": 121
+        },
+        "weed": {
+          "plants": 34,
+          "points": 121,
+          "covered": 120,
+          "noMatch": 18,
+          "correct": 102,
+          "pairs": 173,
+          "distinct": 150,
+          "success": 130
+        },
+        "original": {
+          "plants": 0,
+          "points": 0,
+          "covered": 0,
+          "noMatch": 0,
+          "correct": 0,
+          "pairs": 0,
+          "distinct": 0,
+          "success": 0
+        },
+        "dense": {
+          "vegetation": 683821,
+          "assigned": 645574,
+          "correct": 336247,
+          "tinyWeeds": 1321,
+          "tinyMatched": 566
+        },
+        "overlap": 0.5058647,
+        "pointRate": 0.8267148,
+        "pairRate": 0.7254335,
+        "mask": 0.5368809,
+        "box": 0.5684932,
+        "maskPQ": 0.3643315,
+        "maizeMask": 0.7169179,
+        "weedMask": 0.5032823,
+        "tinyRecall": 0.4284633,
+        "mae": 22.3846154,
+        "iou": {
+          "background": 0.9794371,
+          "maize": 0.6945283,
+          "weed": 0.7299313
+        },
+        "objective": 0.6792577
+      }
+    }
+  },
+  "details": {
+    "geometry": [
+      {
+        "file": "2023-06-06_0736",
+        "id": 40,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 16.7,
+        "hub": [
+          306,
+          442
+        ],
+        "error": 19.10497,
+        "close": false,
+        "leaves": [
+          null,
+          {
+            "id": 128,
+            "iou": 0.50906,
+            "base": [
+              308,
+              442
+            ],
+            "px": 10,
+            "close": true,
+            "both": false
+          },
+          {
+            "id": 126,
+            "iou": 0.66408,
+            "base": [
+              306,
+              442
+            ],
+            "px": 1,
+            "close": true,
+            "both": false
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0736",
+        "id": 39,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 12.7,
+        "hub": [
+          445,
+          434
+        ],
+        "error": 14.31782,
+        "close": false,
+        "leaves": [
+          {
+            "id": 109,
+            "iou": 0.50115,
+            "base": [
+              455,
+              453
+            ],
+            "px": 23.02173,
+            "close": false,
+            "both": false
+          },
+          null,
+          null,
+          {
+            "id": 112,
+            "iou": 0.72241,
+            "base": [
+              449,
+              419
+            ],
+            "px": 12.64911,
+            "close": true,
+            "both": false
+          },
+          {
+            "id": 135,
+            "iou": 0.60897,
+            "base": [
+              457,
+              420
+            ],
+            "px": 6.7082,
+            "close": true,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-05-30_0720",
+        "id": 15,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 10.1,
+        "hub": [
+          430,
+          455
+        ],
+        "error": 15.29706,
+        "close": false,
+        "leaves": [
+          {
+            "id": 45,
+            "iou": 0.53731,
+            "base": [
+              458,
+              456
+            ],
+            "px": 4,
+            "close": true,
+            "both": false
+          },
+          {
+            "id": 44,
+            "iou": 0.52,
+            "base": [
+              447,
+              459
+            ],
+            "px": 5.65685,
+            "close": true,
+            "both": false
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0720",
+        "id": 8,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 8.9,
+        "hub": [
+          500,
+          122
+        ],
+        "error": 9.48683,
+        "close": false,
+        "leaves": [
+          null,
+          {
+            "id": 7,
+            "iou": 0.57754,
+            "base": [
+              497,
+              132
+            ],
+            "px": 3.16228,
+            "close": true,
+            "both": false
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0720",
+        "id": 12,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3,
+        "hub": [
+          484,
+          472
+        ],
+        "error": 1,
+        "close": true,
+        "leaves": [
+          {
+            "id": 53,
+            "iou": 0.53521,
+            "base": [
+              486,
+              469
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 54,
+            "iou": 0.63514,
+            "base": [
+              486,
+              473
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0720",
+        "id": 32,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3,
+        "hub": [
+          56,
+          526
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          {
+            "id": 56,
+            "iou": 0.58442,
+            "base": [
+              57,
+              525
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          },
+          null,
+          null,
+          {
+            "id": 58,
+            "iou": 0.55556,
+            "base": [
+              54,
+              522
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-05-25_0750",
+        "id": 15,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 3.7,
+        "hub": [
+          15,
+          159
+        ],
+        "error": 4.12311,
+        "close": false,
+        "leaves": [
+          {
+            "id": 5,
+            "iou": 0.64103,
+            "base": [
+              15,
+              159
+            ],
+            "px": 4.12311,
+            "close": false,
+            "both": false
+          },
+          {
+            "id": 6,
+            "iou": 0.65957,
+            "base": [
+              13,
+              162
+            ],
+            "px": 2,
+            "close": true,
+            "both": false
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0770",
+        "id": 18,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 16.7,
+        "hub": [
+          148,
+          327
+        ],
+        "error": 27.85678,
+        "close": false,
+        "leaves": [
+          {
+            "id": 138,
+            "iou": 0.67872,
+            "base": [
+              149,
+              327
+            ],
+            "px": 14.03567,
+            "close": true,
+            "both": false
+          },
+          {
+            "id": 141,
+            "iou": 0.5443,
+            "base": [
+              136,
+              323
+            ],
+            "px": 10.04988,
+            "close": true,
+            "both": false
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0770",
+        "id": 34,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 14.2,
+        "hub": [
+          362,
+          319
+        ],
+        "error": 20,
+        "close": false,
+        "leaves": [
+          null,
+          {
+            "id": 119,
+            "iou": 0.67556,
+            "base": [
+              358,
+              326
+            ],
+            "px": 8.24621,
+            "close": true,
+            "both": false
+          },
+          null,
+          null,
+          {
+            "id": 121,
+            "iou": 0.55464,
+            "base": [
+              351,
+              312
+            ],
+            "px": 6.7082,
+            "close": true,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0770",
+        "id": 1,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 4.6,
+        "hub": [
+          85,
+          56
+        ],
+        "error": 3.16228,
+        "close": true,
+        "leaves": [
+          null,
+          {
+            "id": 12,
+            "iou": 0.53793,
+            "base": [
+              83,
+              56
+            ],
+            "px": 5.09902,
+            "close": false,
+            "both": false
+          },
+          null,
+          null,
+          {
+            "id": 13,
+            "iou": 0.69143,
+            "base": [
+              86,
+              50
+            ],
+            "px": 6.40312,
+            "close": false,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0770",
+        "id": 23,
+        "cls": 2,
+        "quality": "clear",
+        "tol": 5.2,
+        "hub": [
+          75,
+          440
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          {
+            "id": 176,
+            "iou": 0.64356,
+            "base": [
+              82,
+              440
+            ],
+            "px": 5,
+            "close": true,
+            "both": true
+          },
+          null,
+          {
+            "id": 180,
+            "iou": 0.63139,
+            "base": [
+              72,
+              440
+            ],
+            "px": 4.12311,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 178,
+            "iou": 0.61111,
+            "base": [
+              72,
+              430
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0750",
+        "id": 22,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 8.8,
+        "hub": [
+          365,
+          487
+        ],
+        "error": 8.544,
+        "close": true,
+        "leaves": [
+          {
+            "id": 83,
+            "iou": 0.60252,
+            "base": [
+              365,
+              487
+            ],
+            "px": 6.7082,
+            "close": true,
+            "both": true
+          },
+          null,
+          null,
+          {
+            "id": 84,
+            "iou": 0.5,
+            "base": [
+              355,
+              476
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-05-30_0750",
+        "id": 9,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 7.7,
+        "hub": [
+          332,
+          167
+        ],
+        "error": 9.05539,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          {
+            "id": 42,
+            "iou": 0.54419,
+            "base": [
+              321,
+              168
+            ],
+            "px": 5,
+            "close": true,
+            "both": false
+          },
+          {
+            "id": 36,
+            "iou": 0.5375,
+            "base": [
+              324,
+              165
+            ],
+            "px": 5.83095,
+            "close": true,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-05-30_0750",
+        "id": 47,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3,
+        "hub": [
+          238,
+          267
+        ],
+        "error": 0,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          {
+            "id": 54,
+            "iou": 0.525,
+            "base": [
+              237,
+              263
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 68,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 15.3,
+        "hub": [
+          52,
+          437
+        ],
+        "error": 13.0384,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          {
+            "id": 174,
+            "iou": 0.60762,
+            "base": [
+              51,
+              436
+            ],
+            "px": 19.0263,
+            "close": false,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 69,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 19.7,
+        "hub": [
+          131,
+          459
+        ],
+        "error": 14.03567,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          {
+            "id": 171,
+            "iou": 0.50844,
+            "base": [
+              123,
+              453
+            ],
+            "px": 12.20656,
+            "close": true,
+            "both": true
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 41,
+        "cls": 2,
+        "quality": "clear",
+        "tol": 7.5,
+        "hub": [
+          432,
+          80
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          {
+            "id": 15,
+            "iou": 0.64217,
+            "base": [
+              435,
+              78
+            ],
+            "px": 4.47214,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 16,
+            "iou": 0.63008,
+            "base": [
+              445,
+              84
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 14,
+            "iou": 0.52289,
+            "base": [
+              432,
+              80
+            ],
+            "px": 5,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 17,
+            "iou": 0.63303,
+            "base": [
+              423,
+              81
+            ],
+            "px": 4.12311,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 36,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 5.7,
+        "hub": [
+          386,
+          225
+        ],
+        "error": 6.32456,
+        "close": false,
+        "leaves": [
+          null,
+          {
+            "id": 94,
+            "iou": 0.66181,
+            "base": [
+              379,
+              231
+            ],
+            "px": 4.47214,
+            "close": true,
+            "both": false
+          },
+          null,
+          {
+            "id": 96,
+            "iou": 0.61092,
+            "base": [
+              381,
+              217
+            ],
+            "px": 3.16228,
+            "close": true,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 34,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 4.9,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0649",
+        "id": 50,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 9.2,
+        "hub": [
+          190,
+          333
+        ],
+        "error": 11.6619,
+        "close": false,
+        "leaves": [
+          null,
+          {
+            "id": 59,
+            "iou": 0.7316,
+            "base": [
+              179,
+              341
+            ],
+            "px": 8.24621,
+            "close": true,
+            "both": false
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0649",
+        "id": 8,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3,
+        "hub": [
+          237,
+          537
+        ],
+        "error": 1,
+        "close": true,
+        "leaves": [
+          {
+            "id": 102,
+            "iou": 0.54118,
+            "base": [
+              238,
+              537
+            ],
+            "px": 4.12311,
+            "close": false,
+            "both": false
+          },
+          {
+            "id": 104,
+            "iou": 0.6,
+            "base": [
+              237,
+              539
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 103,
+            "iou": 0.68932,
+            "base": [
+              237,
+              537
+            ],
+            "px": 5,
+            "close": false,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0667",
+        "id": 88,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 15.8,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0667",
+        "id": 89,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 14.6,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0667",
+        "id": 49,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 5.6,
+        "hub": [
+          166,
+          97
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          null,
+          {
+            "id": 85,
+            "iou": 0.65799,
+            "base": [
+              171,
+              102
+            ],
+            "px": 6.08276,
+            "close": false,
+            "both": false
+          },
+          null,
+          null,
+          {
+            "id": 86,
+            "iou": 0.54185,
+            "base": [
+              161,
+              92
+            ],
+            "px": 7.2111,
+            "close": false,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-05-30_0652",
+        "id": 13,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 8.5,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0652",
+        "id": 12,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 7.9,
+        "hub": [
+          498,
+          335
+        ],
+        "error": 8.60233,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0652",
+        "id": 11,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3.1,
+        "hub": [
+          562,
+          375
+        ],
+        "error": 1,
+        "close": true,
+        "leaves": [
+          {
+            "id": 47,
+            "iou": 0.75397,
+            "base": [
+              563,
+              375
+            ],
+            "px": 5.09902,
+            "close": false,
+            "both": false
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-15_0169",
+        "id": 65,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 18.2,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-15_0169",
+        "id": 33,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 19.1,
+        "hub": [
+          227,
+          391
+        ],
+        "error": 16.03122,
+        "close": true,
+        "leaves": [
+          {
+            "id": 176,
+            "iou": 0.57731,
+            "base": [
+              236,
+              362
+            ],
+            "px": 10.19804,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 212,
+            "iou": 0.75081,
+            "base": [
+              232,
+              386
+            ],
+            "px": 12.16553,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 211,
+            "iou": 0.61944,
+            "base": [
+              227,
+              391
+            ],
+            "px": 5.09902,
+            "close": true,
+            "both": true
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-25_0170",
+        "id": 4,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 3.7,
+        "hub": [
+          361,
+          344
+        ],
+        "error": 4.47214,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          {
+            "id": 11,
+            "iou": 0.55738,
+            "base": [
+              359,
+              338
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0161",
+        "id": 33,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 9.9,
+        "hub": [
+          516,
+          122
+        ],
+        "error": 13.34166,
+        "close": false,
+        "leaves": [
+          {
+            "id": 18,
+            "iou": 0.64017,
+            "base": [
+              520,
+              117
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": false
+          },
+          null,
+          {
+            "id": 30,
+            "iou": 0.62344,
+            "base": [
+              505,
+              126
+            ],
+            "px": 5,
+            "close": true,
+            "both": false
+          },
+          {
+            "id": 27,
+            "iou": 0.59627,
+            "base": [
+              494,
+              119
+            ],
+            "px": 2,
+            "close": true,
+            "both": false
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0044",
+        "id": 10,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 5.6,
+        "hub": [
+          222,
+          187
+        ],
+        "error": 7,
+        "close": false,
+        "leaves": [
+          {
+            "id": 12,
+            "iou": 0.52542,
+            "base": [
+              228,
+              198
+            ],
+            "px": 2,
+            "close": true,
+            "both": false
+          },
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0231",
+        "id": 61,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 10.9,
+        "hub": [
+          252,
+          531
+        ],
+        "error": 26.87006,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0166",
+        "id": 76,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3.4,
+        "hub": [
+          325,
+          143
+        ],
+        "error": 5.83095,
+        "close": false,
+        "leaves": [
+          null,
+          {
+            "id": 32,
+            "iou": 0.50855,
+            "base": [
+              328,
+              148
+            ],
+            "px": 5.38516,
+            "close": false,
+            "both": false
+          },
+          null,
+          null
+        ]
+      }
+    ],
+    "stem": [
+      {
+        "file": "2023-06-06_0736",
+        "id": 40,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 16.7,
+        "hub": [
+          320,
+          429
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          null,
+          {
+            "id": 128,
+            "iou": 0.50906,
+            "base": [
+              318,
+              439
+            ],
+            "px": 3,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 126,
+            "iou": 0.66408,
+            "base": [
+              307,
+              434
+            ],
+            "px": 8.24621,
+            "close": true,
+            "both": true
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0736",
+        "id": 39,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 12.7,
+        "hub": [
+          449,
+          426
+        ],
+        "error": 5.38516,
+        "close": true,
+        "leaves": [
+          {
+            "id": 109,
+            "iou": 0.50115,
+            "base": [
+              455,
+              453
+            ],
+            "px": 23.02173,
+            "close": false,
+            "both": false
+          },
+          null,
+          null,
+          {
+            "id": 112,
+            "iou": 0.72241,
+            "base": [
+              449,
+              419
+            ],
+            "px": 12.64911,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 135,
+            "iou": 0.60897,
+            "base": [
+              457,
+              420
+            ],
+            "px": 6.7082,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-05-30_0720",
+        "id": 15,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 10.1,
+        "hub": [
+          446,
+          459
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          {
+            "id": 45,
+            "iou": 0.53731,
+            "base": [
+              458,
+              457
+            ],
+            "px": 4.12311,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 44,
+            "iou": 0.52,
+            "base": [
+              449,
+              460
+            ],
+            "px": 3.60555,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0720",
+        "id": 8,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 8.9,
+        "hub": [
+          493,
+          125
+        ],
+        "error": 2,
+        "close": true,
+        "leaves": [
+          null,
+          {
+            "id": 7,
+            "iou": 0.57754,
+            "base": [
+              494,
+              132
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0720",
+        "id": 12,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3,
+        "hub": [
+          485,
+          473
+        ],
+        "error": 1,
+        "close": true,
+        "leaves": [
+          {
+            "id": 53,
+            "iou": 0.53521,
+            "base": [
+              486,
+              469
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 54,
+            "iou": 0.63514,
+            "base": [
+              486,
+              474
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0720",
+        "id": 32,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3,
+        "hub": [
+          56,
+          526
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          {
+            "id": 56,
+            "iou": 0.58442,
+            "base": [
+              58,
+              525
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": true
+          },
+          null,
+          null,
+          {
+            "id": 58,
+            "iou": 0.55556,
+            "base": [
+              54,
+              522
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-05-25_0750",
+        "id": 15,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 3.7,
+        "hub": [
+          13,
+          158
+        ],
+        "error": 2,
+        "close": true,
+        "leaves": [
+          {
+            "id": 5,
+            "iou": 0.64103,
+            "base": [
+              14,
+              156
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 6,
+            "iou": 0.65957,
+            "base": [
+              10,
+              161
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0770",
+        "id": 18,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 16.7,
+        "hub": [
+          141,
+          302
+        ],
+        "error": 3.16228,
+        "close": true,
+        "leaves": [
+          {
+            "id": 138,
+            "iou": 0.67872,
+            "base": [
+              147,
+              304
+            ],
+            "px": 9.05539,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 141,
+            "iou": 0.5443,
+            "base": [
+              137,
+              309
+            ],
+            "px": 4.47214,
+            "close": true,
+            "both": true
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0770",
+        "id": 34,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 14.2,
+        "hub": [
+          344,
+          317
+        ],
+        "error": 2.82843,
+        "close": true,
+        "leaves": [
+          null,
+          {
+            "id": 119,
+            "iou": 0.67556,
+            "base": [
+              347,
+              321
+            ],
+            "px": 7.61577,
+            "close": true,
+            "both": true
+          },
+          null,
+          null,
+          {
+            "id": 121,
+            "iou": 0.55464,
+            "base": [
+              346,
+              309
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0770",
+        "id": 1,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 4.6,
+        "hub": [
+          83,
+          54
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          null,
+          {
+            "id": 12,
+            "iou": 0.53793,
+            "base": [
+              80,
+              57
+            ],
+            "px": 2,
+            "close": true,
+            "both": true
+          },
+          null,
+          null,
+          {
+            "id": 13,
+            "iou": 0.69143,
+            "base": [
+              88,
+              48
+            ],
+            "px": 3.60555,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0770",
+        "id": 23,
+        "cls": 2,
+        "quality": "clear",
+        "tol": 5.2,
+        "hub": [
+          74,
+          441
+        ],
+        "error": 0,
+        "close": true,
+        "leaves": [
+          {
+            "id": 176,
+            "iou": 0.64356,
+            "base": [
+              82,
+              439
+            ],
+            "px": 4.24264,
+            "close": true,
+            "both": true
+          },
+          null,
+          {
+            "id": 180,
+            "iou": 0.63139,
+            "base": [
+              70,
+              439
+            ],
+            "px": 2,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 178,
+            "iou": 0.61111,
+            "base": [
+              72,
+              430
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0750",
+        "id": 22,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 8.8,
+        "hub": [
+          355,
+          485
+        ],
+        "error": 2.23607,
+        "close": true,
+        "leaves": [
+          {
+            "id": 83,
+            "iou": 0.60252,
+            "base": [
+              358,
+              483
+            ],
+            "px": 4.47214,
+            "close": true,
+            "both": true
+          },
+          null,
+          null,
+          {
+            "id": 84,
+            "iou": 0.5,
+            "base": [
+              352,
+              477
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-05-30_0750",
+        "id": 9,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 7.7,
+        "hub": [
+          324,
+          164
+        ],
+        "error": 2.23607,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          {
+            "id": 42,
+            "iou": 0.54419,
+            "base": [
+              319,
+              168
+            ],
+            "px": 3.60555,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 36,
+            "iou": 0.5375,
+            "base": [
+              321,
+              162
+            ],
+            "px": 2,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-05-30_0750",
+        "id": 47,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3,
+        "hub": [
+          237,
+          268
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          {
+            "id": 54,
+            "iou": 0.525,
+            "base": [
+              233,
+              263
+            ],
+            "px": 3.16228,
+            "close": false,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 68,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 15.3,
+        "hub": [
+          40,
+          439
+        ],
+        "error": 3.16228,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          {
+            "id": 174,
+            "iou": 0.60762,
+            "base": [
+              59,
+              417
+            ],
+            "px": 7,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 69,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 19.7,
+        "hub": [
+          131,
+          447
+        ],
+        "error": 2.23607,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          {
+            "id": 171,
+            "iou": 0.50844,
+            "base": [
+              129,
+              445
+            ],
+            "px": 13.15295,
+            "close": true,
+            "both": true
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 41,
+        "cls": 2,
+        "quality": "clear",
+        "tol": 7.5,
+        "hub": [
+          432,
+          77
+        ],
+        "error": 2.23607,
+        "close": true,
+        "leaves": [
+          {
+            "id": 15,
+            "iou": 0.64217,
+            "base": [
+              437,
+              76
+            ],
+            "px": 2,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 16,
+            "iou": 0.63008,
+            "base": [
+              445,
+              84
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 14,
+            "iou": 0.52289,
+            "base": [
+              434,
+              81
+            ],
+            "px": 4.47214,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 17,
+            "iou": 0.63303,
+            "base": [
+              423,
+              78
+            ],
+            "px": 4.47214,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 36,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 5.7,
+        "hub": [
+          382,
+          223
+        ],
+        "error": 4.47214,
+        "close": true,
+        "leaves": [
+          null,
+          {
+            "id": 94,
+            "iou": 0.66181,
+            "base": [
+              375,
+              232
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          },
+          null,
+          {
+            "id": 96,
+            "iou": 0.61092,
+            "base": [
+              381,
+              214
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0670",
+        "id": 34,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 4.9,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0649",
+        "id": 50,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 9.2,
+        "hub": [
+          179,
+          338
+        ],
+        "error": 1.41421,
+        "close": true,
+        "leaves": [
+          null,
+          {
+            "id": 59,
+            "iou": 0.7316,
+            "base": [
+              178,
+              344
+            ],
+            "px": 5.09902,
+            "close": true,
+            "both": true
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0649",
+        "id": 8,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3,
+        "hub": [
+          236,
+          538
+        ],
+        "error": 2.23607,
+        "close": true,
+        "leaves": [
+          {
+            "id": 102,
+            "iou": 0.54118,
+            "base": [
+              239,
+              537
+            ],
+            "px": 3.16228,
+            "close": false,
+            "both": false
+          },
+          {
+            "id": 104,
+            "iou": 0.6,
+            "base": [
+              237,
+              539
+            ],
+            "px": 1,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 103,
+            "iou": 0.68932,
+            "base": [
+              235,
+              535
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0667",
+        "id": 88,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 15.8,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0667",
+        "id": 89,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 14.6,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0667",
+        "id": 49,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 5.6,
+        "hub": [
+          149,
+          89
+        ],
+        "error": 19.31321,
+        "close": false,
+        "leaves": [
+          null,
+          {
+            "id": 85,
+            "iou": 0.65799,
+            "base": [
+              180,
+              98
+            ],
+            "px": 4.24264,
+            "close": true,
+            "both": false
+          },
+          null,
+          null,
+          {
+            "id": 86,
+            "iou": 0.54185,
+            "base": [
+              150,
+              87
+            ],
+            "px": 15.0333,
+            "close": false,
+            "both": false
+          }
+        ]
+      },
+      {
+        "file": "2023-05-30_0652",
+        "id": 13,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 8.5,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0652",
+        "id": 12,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 7.9,
+        "hub": [
+          494,
+          342
+        ],
+        "error": 1,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0652",
+        "id": 11,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3.1,
+        "hub": [
+          563,
+          379
+        ],
+        "error": 3.16228,
+        "close": false,
+        "leaves": [
+          {
+            "id": 47,
+            "iou": 0.75397,
+            "base": [
+              563,
+              379
+            ],
+            "px": 1.41421,
+            "close": true,
+            "both": false
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-15_0169",
+        "id": 65,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 18.2,
+        "hub": null,
+        "error": null,
+        "close": false,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-15_0169",
+        "id": 33,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 19.1,
+        "hub": [
+          228,
+          375
+        ],
+        "error": 2,
+        "close": true,
+        "leaves": [
+          {
+            "id": 176,
+            "iou": 0.57731,
+            "base": [
+              236,
+              362
+            ],
+            "px": 10.19804,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 212,
+            "iou": 0.75081,
+            "base": [
+              235,
+              379
+            ],
+            "px": 12.72792,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 211,
+            "iou": 0.61944,
+            "base": [
+              228,
+              386
+            ],
+            "px": 10,
+            "close": true,
+            "both": true
+          },
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-05-25_0170",
+        "id": 4,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 3.7,
+        "hub": [
+          360,
+          340
+        ],
+        "error": 1,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          {
+            "id": 11,
+            "iou": 0.55738,
+            "base": [
+              359,
+              338
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          }
+        ]
+      },
+      {
+        "file": "2023-06-06_0161",
+        "id": 33,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 9.9,
+        "hub": [
+          507,
+          117
+        ],
+        "error": 4.47214,
+        "close": true,
+        "leaves": [
+          {
+            "id": 18,
+            "iou": 0.64017,
+            "base": [
+              519,
+              116
+            ],
+            "px": 2.23607,
+            "close": true,
+            "both": true
+          },
+          null,
+          {
+            "id": 30,
+            "iou": 0.62344,
+            "base": [
+              504,
+              124
+            ],
+            "px": 6.32456,
+            "close": true,
+            "both": true
+          },
+          {
+            "id": 27,
+            "iou": 0.59627,
+            "base": [
+              494,
+              119
+            ],
+            "px": 2,
+            "close": true,
+            "both": true
+          },
+          null
+        ]
+      },
+      {
+        "file": "2023-05-30_0044",
+        "id": 10,
+        "cls": 1,
+        "quality": "clear",
+        "tol": 5.6,
+        "hub": [
+          221,
+          192
+        ],
+        "error": 2.23607,
+        "close": true,
+        "leaves": [
+          {
+            "id": 12,
+            "iou": 0.52542,
+            "base": [
+              228,
+              198
+            ],
+            "px": 2,
+            "close": true,
+            "both": true
+          },
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0231",
+        "id": 61,
+        "cls": 1,
+        "quality": "inferred",
+        "tol": 10.9,
+        "hub": [
+          236,
+          513
+        ],
+        "error": 3.16228,
+        "close": true,
+        "leaves": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "file": "2023-06-06_0166",
+        "id": 76,
+        "cls": 2,
+        "quality": "inferred",
+        "tol": 3.4,
+        "hub": [
+          324,
+          144
+        ],
+        "error": 4.47214,
+        "close": false,
+        "leaves": [
+          null,
+          {
+            "id": 32,
+            "iou": 0.50855,
+            "base": [
+              328,
+              148
+            ],
+            "px": 5.38516,
+            "close": false,
+            "both": false
+          },
+          null,
+          null
+        ]
+      }
+    ]
+  }
+}

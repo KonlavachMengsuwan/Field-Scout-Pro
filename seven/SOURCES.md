@@ -1,6 +1,6 @@
 # Data sources, model provenance and reuse
 
-Konlavach Mengsuwan releases the original three browser models and four leaf-matching candidates below, the accompanying sample photo adaptations, illustrated masks, blade and landmark annotations, and derived data for this experiment under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
+Konlavach Mengsuwan releases the nine model weight files listed below, the accompanying sample photo adaptations, illustrated masks, AI-assisted leaf and junction annotations and derived study data under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
 
 | Model file | Training inputs | Intended interpretation |
 |---|---|---|
@@ -11,10 +11,12 @@ Konlavach Mengsuwan releases the original three browser models and four leaf-mat
 | [B](association/B/parent.f16) | WeedsGalore training plants, initialized from the same field checkpoint | Emphasis on adjacent plants |
 | [C](association/C/parent.f16) | WeedsGalore training plants, initialized randomly | Adjacent plant training from scratch |
 | [D](association/D/leaves.f16) | The project’s field leaf checkpoint, scaled training windows and WeedsGalore training masks | Leaf foreground and scale adaptation |
+| [Attachment model B](stem/B/stem.f16) | Plant checkpoint B, fine-tuned on WeedsGalore RGB, plant masks and supplemental junction, blade and base annotations | Projected plant junctions and visible leaf bases |
+| [Attachment model D](stem/D/stem.f16) | Leaf checkpoint D, which descends from the SoyCotton network, fine-tuned on the same WeedsGalore material as attachment model B | Projected plant junctions and visible leaf bases |
 
 For the [paired comparison](association/README.md), AI assistants added location annotations to WeedsGalore plant masks. The [validation panel](association/validation.json) contains 131 marked locations. Separate [May](association/early.json) and [June](association/late.json) test panels contain 277 new locations. The original plant classes and instance IDs come from Celikkan et al. The new points and within-plant pairings describe visually inferred leaves. They have no expert review. All new annotations and derived reports follow the CC BY 4.0 terms above. The [study protocol](association/methods.md) describes the modifications, selection and evaluation.
 
-The [training procedure](README.md) started the two base networks from independent random initializations. All seven weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
+The [training procedure](README.md) started the two base networks from independent random initializations. All nine weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
 
 ## WeedsGalore
 
@@ -28,6 +30,8 @@ The [field preparation script](prepare.py) preserves the supplied spatial split 
 
 Before viewing predictions, an AI assistant selected [47 leaf landmarks](landmarks.json) on 15 plants in five test tiles. These points were excluded from training. They favor conspicuous plants and support only a qualitative check of parent links.
 
+**Leaf attachment records.** AI assistants used the RGB images and plant masks of Celikkan et al. to mark projected whorls or rosettes, approximate blade outlines, visible proximal ends and interior points. The [training records](stem/train.json) cover 190 plants. Of these, 167 have 626 marked blades in total and 23 have only a junction marked. Separate [validation](stem/val.json) and [test](stem/test.json) records cover 27 plants with 100 blades and 34 plants with 142 blades, respectively. The [training methods](stem/training.md) document tracing, partitioning and clipping to the source plant masks. The marks are visual estimates without independent anatomical verification. These records, their derived data and both attachment weight files share the CC BY 4.0 terms above.
+
 ## SoyCotton v3
 
 Thiago Henrique Segreto Silva (2025). [A Leaf-Level Dataset for Soybean–Cotton Detection and Segmentation](https://doi.org/10.6084/m9.figshare.28466636.v3). Figshare, version 3. [Version-specific license record](https://api.datacite.org/dois/10.6084/m9.figshare.28466636.v3) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -40,7 +44,7 @@ The archive supplies no fixed split or parent plant IDs. All 640 image hashes we
 
 ## Photographs in the browser
 
-The three examples come from validation partitions. The [maize row](row.png) and [dense weeds](../figures/maize.png) use WeedsGalore tiles `2023-06-06_0463` and `2023-06-15_0956`. We combined the three RGB bands and rounded their values after dividing by 257. The [broad leaves](cotton.png) example uses SoyCotton photograph `134dc001-de71-456f-88e8-28f3a2de2382.jpg` resized to 544 × 408 pixels. We saved these adaptations as PNGs. The browser draws all overlays from the released models.
+The three examples come from validation partitions. The [maize row](row.png) and [dense weeds](../figures/maize.png) use WeedsGalore tiles `2023-06-06_0463` and `2023-06-15_0956`. We combined the three RGB bands and rounded their values after dividing by 257. The [broad leaves](cotton.png) example uses SoyCotton photograph `134dc001-de71-456f-88e8-28f3a2de2382.jpg` resized to 544 × 408 pixels. We saved these adaptations as PNGs. The browser draws all overlays from the released models. The [Stem links figure](stem/connections.png) captures the browser canvas for the maize row with the predicted masks and landmark overlay. This adaptation of Celikkan et al. (2025) uses the same CC BY 4.0 terms.
 
 ## Verify the source archives
 

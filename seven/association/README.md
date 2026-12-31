@@ -2,6 +2,8 @@
 
 [Try the live comparison](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) · [Methods and reproduction](methods.md) · [Weights, data and credits](../SOURCES.md)
 
+The [Stem links study](../stem/README.md) adds projected leaf bases and plant junctions to the updated masks below. Select **Updated** to reproduce this earlier system without the endpoint overlay.
+
 **The updated browser models linked 229 of 277 marked leaf locations to the correct plant. The original linked 135.** We tested both systems on the same images. A second check required two apparent leaves to receive separate IDs and the same correct parent.
 
 Select **Leaf instances** and choose a leaf. **Show parent plant** opens the hierarchy with that plant selected. The numbered controls lead back to its leaves. Switch **Leaf matching** between **Updated** and **Original** to run either model on the same photo. Compare positions in the image because object numbers can change between runs.
@@ -84,7 +86,7 @@ Tiny weed recall and plant count error changed little. Both paired intervals inc
 ## What to try next
 
 1. **Check complete leaves.** Outline every visible leaf on a deliberately sampled set of openly licensed field photos and record its parent. Include ambiguous overlaps and mark uncertainty. Measure whole-leaf mask IoU and false splits alongside the point and pair checks.
-2. **Trace leaf bases.** Compare center voting with a network trained to locate where a blade meets its stem. Score crossing leaves and partially hidden plants separately.
+2. **Trace leaf bases.** The [first comparison](../stem/README.md) covers visible bases and clear or inferred plant junctions. Next, measure performance specifically on crossing leaves and partially hidden plants.
 3. **Test a second site.** Reserve a new openly licensed field with verified plant IDs and different lighting, crop spacing and growth stages. Keep the model locked before evaluation.
 4. **Reduce browser processing time.** Train a single-pass model to reproduce the four-orientation predictions on training photos only. Retest both parent links and tiny weed recall before deploying it.
 

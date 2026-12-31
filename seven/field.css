@@ -133,3 +133,11 @@ footer p{max-width:1080px;font-size:13px;color:#e3efdf;margin-top:7px}
 .study{max-width:920px;color:#405a4f;margin:13px 0 18px;font-size:16px}
 .study a{font-weight:600}
 @media(min-width:901px) and (max-width:1080px){.samples span{display:none}}
+#stemKey{display:flex;align-items:center;gap:6px 15px;flex-wrap:wrap;font-size:13px;color:#294a3d;margin:6px 0}
+#stemKey label,#stemKey span{display:inline-flex;align-items:center;gap:6px}
+#stemKey label{font-weight:650;cursor:pointer;margin:0}
+#stemKey input{accent-color:#17563e;width:16px;height:16px;margin:0;cursor:pointer}
+.marker{display:inline-block;width:10px;height:10px;border:1.6px solid #082c25;background:white;border-radius:50%}
+.marker.base{background:#ff7566}
+.marker.hub{background:#ffe04b;border-radius:0;transform:rotate(45deg);margin:0 2px}
+#stemInfo{background:#edf5ee;color:#204b37;padding:9px 11px;font-size:13px;border-left:3px solid #437a53;margin:8px 0 12px;line-height:1.55}

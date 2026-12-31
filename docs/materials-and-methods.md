@@ -4,6 +4,8 @@
 
 The [seven-view browser study](../seven/README.md) describes the separate networks trained on WeedsGalore and SoyCotton v3, the additional leaf outlines and the evaluation of parent links. [Leaf matching methods](../seven/association/methods.md) describe the later paired comparison, its validation selection and the supplementary landmarks.
 
+For the [leaf attachment study](../seven/stem/training.md), we marked 251 projected plant junctions and 868 blade outlines in the WeedsGalore spatial partitions. We fitted two networks to the 190 training plants and selected a decoder on 27 validation plants. The [evaluation protocol](../seven/stem/README.md#evaluation-and-selection) required both class-correct parent and leaf mask matches. Each endpoint had to fall within 10% of the longer reference plant dimension, with a minimum tolerance of three pixels.
+
 [v1.1 study](#v11-tiny-weed-study) · [Data](#image-sources-and-annotations) · [Field models](#plant-and-leaf-analysis) · [Field evaluation](#paired-field-evaluation) · [Browser analysis](#semantic-segmentation-in-the-public-analyzer) · [Reproducibility](#reproducibility-and-data-access) · [Technical supplement](model-specifications.md) · [Results and Discussion](results-and-discussion.md)
 
 ## Study design

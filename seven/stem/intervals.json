@@ -1,0 +1,41 @@
+{
+  "baseline": "geometry",
+  "selected": {
+    "localizer": "B/4/peak",
+    "strength": 0
+  },
+  "photos": 15,
+  "seed": 8881,
+  "repetitions": 10000,
+  "contrast": "Selected minus geometry. Hub and base distances in pixels on matched plants and leaves. Both-end success as a fraction of all annotated leaves, with unmatched leaves counted as failures.",
+  "method": "Paired image bootstrap, 95% percentile limits on finite differences of pooled means. Descriptive only for this selected panel.",
+  "metrics": {
+    "hubMAE": {
+      "denominator": 29,
+      "baseline": 9.20048172413793,
+      "selected": 2.9135868965517244,
+      "difference": -6.286894827586206,
+      "low": -9.159917468894008,
+      "high": -3.267313095647773,
+      "valid": 10000
+    },
+    "baseMAE": {
+      "denominator": 52,
+      "baseline": 5.754945576923077,
+      "selected": 4.644637115384615,
+      "difference": -1.1103084615384615,
+      "low": -1.8856077054115847,
+      "high": -0.02542916968749996,
+      "valid": 10000
+    },
+    "bothRate": {
+      "denominator": 142,
+      "baseline": 0.13380281690140844,
+      "selected": 0.31690140845070425,
+      "difference": 0.1830985915492958,
+      "low": 0.10317099567099566,
+      "high": 0.27499999999999997,
+      "valid": 10000
+    }
+  }
+}

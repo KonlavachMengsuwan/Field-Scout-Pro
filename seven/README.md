@@ -2,6 +2,8 @@
 
 [Open the browser tool](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) · [Page source](../field.html) · [Training code](train.py) · [Evaluation code](evaluate.cjs) · [Credits and reuse](SOURCES.md)
 
+**Stem links** is now the default for maize and weeds. It uses the updated masks and adds an estimated leaf base and shared plant junction. See the [interactive example and test results](stem/README.md) and [annotation and training protocol](stem/training.md).
+
 **Updated leaf matching.** [Open the paired comparison and experiment plan](association/README.md) for the new weights and field results. Choose **Original** in the field tool to reproduce the first release described below. The soybean and cotton mode is unchanged.
 
 **How many plants are visible, and which leaves belong to each plant?** The maize and weed tool combines two compact networks to answer those questions from an RGB photograph. A separate mode outlines individual soybean and cotton leaves. The browser runs inference on the visitor’s device.

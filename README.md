@@ -10,6 +10,12 @@ The seven views cover plant and leaf detection, semantic segmentation, plant pan
 
 Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. The seven-view models use only WeedsGalore and SoyCotton v3. Both datasets and the released browser weights use [CC BY 4.0](seven/SOURCES.md).
 
+**Follow a leaf toward its stem.** The new **Stem links** view draws a white point inside a blade, a coral dot at its estimated visible base and a yellow diamond where leaves appear to meet. Click a plant to isolate its connections. Export coordinates and distances in analysis pixels. The stem itself can be hidden.
+
+On 15 test photos, the model placed both endpoints within tolerance for **45 of 142** marked leaves, compared with **19 of 142** using mask geometry. Only 52 marked leaves had both a matching leaf and plant mask. Junction error fell for maize and rose for weeds. The AI-assisted reference marks are approximate. **Stem links** preserves the previous plant assignments.
+
+[See the example and results](seven/stem/README.md) · [How we annotated and trained](seven/stem/training.md) · [Test records](seven/stem/results.json)
+
 **Compare leaf matching.** Choose **Leaf instances**, select a leaf and click **Show parent plant**. Choose **Original** or **Updated** to compare the two pipelines. The update linked **229/277** marked leaf locations to the correct plant, compared with **135/277** previously. On the 179 locations both models covered, correct links changed from 135 to 141. Most of the gain came from finding additional leaves. These are AI-selected points on 87 plants in 18 test images. They favor visible leaves and cannot establish whole-leaf accuracy.
 
 [Paired results and next experiments](seven/association/README.md) · [Matching methods](seven/association/methods.md) · [Original models](seven/README.md) · [Sources, credits and reuse](seven/SOURCES.md) · [Browser engine](seven/engine.md)

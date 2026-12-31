@@ -36,7 +36,10 @@
  const nameOf=cls=>(isField()?fields:broad)[cls];
  const objects=()=>leafMode()?leaves:data;
  const setError=s=>{$('error').hidden=!s;$('error').textContent=s;};
+ const profileName=()=>$('profile').selectedOptions[0].textContent;
+ const tracing=()=>isField()&&$('profile').value==='stem'&&['leaves','links','hier'].includes(view);
  function activeView(){
+   $('stemKey').hidden=!tracing();
    $('methodRow').hidden=!isField();
    if(!isField()&&!leafMode())view='leaves';
    for(const button of modes){
@@ -46,7 +49,7 @@
    $('viewTitle').textContent=views[view][0];
    $('whyTitle').textContent=views[view][1];
    $('why').textContent=views[view][2];
-   $('scope').textContent=isField()?($('profile').value==='updated'?'Updated matching. ':'Original matching. ')+'Select a leaf to find its plant. Links are experimental.':'Leaf study only. The training photos have leaf labels without parent plant IDs.';
+   $('scope').textContent=isField()?profileName()+'. '+'Select a leaf to find its plant. Links are experimental.':'Leaf study only. The training photos have leaf labels without parent plant IDs.';
    $('key').textContent=isField()?(view==='links'?'Colors group leaves by plant. Data exports include class names.':view==='leaves'||view==='boxes'?'Individual leaf colors repeat. Parent links are experimental.':'Teal marks maize. Orange marks possible weeds.'):'Teal marks soybean leaves. Orange marks cotton leaves. The two species can be confused.';
  }
  function setBusy(value,text=''){
@@ -109,6 +112,14 @@
    const focus=parent||(isField()&&!leafMode()&&view!=='semantic'?o:null);
    const chips=$('siblings');
    chips.replaceChildren();
+   const note=$('stemInfo');
+   note.hidden=!tracing()||!leaves.list.length;
+   if(!note.hidden){
+     const fmt=p=>'('+p.join(', ')+')';
+     note.textContent=o?.base?'Visible base '+fmt(o.base)+' · Junction '+fmt(o.junction)+' · Gap '+o.gapPx.toFixed(1)+' px':
+       o?.junction?'Estimated junction '+fmt(o.junction)+' on the analysis grid.':
+       'Preview of up to four large plants. Select a plant or leaf to isolate its connections.';
+   }
    $('relations').hidden=!focus||!focus.count;
    $('trace').hidden=!parent;
    if(focus&&focus.count){
@@ -225,6 +236,35 @@
    }
    dst.putImageData(image,0,0);
    ctx.drawImage(layer,0,0);
+   if(tracing()&&$('showStem').checked)drawConnections(alpha);
+ }
+ $('showStem').onchange=draw;
+ function drawConnections(alpha){
+   const parents=chosen?null:new Set(data.list.filter(p=>p.count).sort((a,b)=>b.area-a.area).slice(0,4).map(p=>p.id));
+   const parts=leaves.list.filter(o=>chosen?(leafMode()?o.id:o.parent)===chosen:parents.has(o.parent));
+   const hubs=new Set(parts.map(o=>o.parent));
+   if(chosen&&!leafMode())hubs.add(chosen);
+   ctx.save();
+   ctx.globalAlpha=Math.min(1,1.65*alpha);
+   ctx.translate(.5,.5);
+   ctx.lineCap=ctx.lineJoin='round';
+   const ink='#092821';
+   for(const o of parts){
+     ctx.beginPath();ctx.moveTo(...o.interior);ctx.lineTo(...o.base);ctx.lineTo(...o.junction);
+     ctx.lineWidth=chosen?4:3;ctx.strokeStyle=ink;ctx.stroke();
+     ctx.lineWidth=chosen?2:1.4;ctx.strokeStyle='#fffef0';ctx.stroke();
+   }
+   function point([x,y],r,color,diamond=false){
+     ctx.beginPath();
+     if(diamond){
+       ctx.moveTo(x,y-r);ctx.lineTo(x+r,y);ctx.lineTo(x,y+r);ctx.lineTo(x-r,y);ctx.closePath();
+     }else ctx.arc(x,y,r,0,2*Math.PI);
+     ctx.fillStyle=color;ctx.fill();ctx.strokeStyle=ink;ctx.lineWidth=1.35;ctx.stroke();
+   }
+   for(const o of parts)point(o.interior,chosen?2.8:2,'white');
+   for(const o of parts)point(o.base,chosen?3.6:2.7,'#ff7566');
+   for(const id of hubs)point(data.list[id-1].junction,chosen?5.5:4.5,'#ffe04b',true);
+   ctx.restore();
  }
  function analyze(pic,key,seq){
    if(seq!==serial)return;
@@ -238,8 +278,8 @@
    input.imageSmoothingQuality='high';input.drawImage(pic,0,0,w,h);
    ctx.drawImage(raw,0,0);resize(true);
    const pixels=input.getImageData(0,0,w,h).data;
-   $('caption').textContent=(key?examples[key][1]:'Your photo')+' · '+ow+' × '+oh+' px · Analysis grid '+w+' × '+h+' px'+(isField()?' · '+($('profile').value==='updated'?'Updated':'Original')+' matching':'');
-   if(!worker)worker=new Worker('seven/worker.js?v=2');
+   $('caption').textContent=(key?examples[key][1]:'Your photo')+' · '+ow+' × '+oh+' px · Analysis grid '+w+' × '+h+' px'+(isField()?' · '+profileName():'');
+   if(!worker)worker=new Worker('seven/worker.js?v=3');
    worker.onerror=()=>failure(seq,'The browser worker could not start. Open the live site in a current browser and try again.');
    worker.onmessage=({data:reply})=>{
      if(seq!==serial)return;
@@ -273,7 +313,7 @@
    $('domain').value=kind;
    for(const b of samples)b.setAttribute('aria-pressed',String(b.dataset.photo===key));
    data=null;leaves=null;chosen=0;zoom=1;
-   $('relations').hidden=true;$('siblings').replaceChildren();
+   $('stemInfo').hidden=true;$('relations').hidden=true;$('siblings').replaceChildren();
    ctx.clearRect(0,0,cv.width,cv.height);raw.width=0;layer.width=0;
    $('summary').replaceChildren();$('item').replaceChildren();$('caption').textContent='';
    $('detail').textContent='Waiting for results…';
@@ -314,9 +354,9 @@
 
  const help={
    view:'Saves the current overlay or original at analysis resolution.',
-   csv:'All objects, scores and areas. Boxes use excluded right and bottom edges.',
+   csv:'Objects, scores and areas. Stem links adds estimated points and gaps in grid pixels.',
    labels:'Plant and leaf instances. Red stores class, green + 256 × blue stores ID. For all semantic pixels, use JSON.',
-   json:'All IDs, parent links, boxes and mask runs in row order. Coordinates start at zero.'
+   json:'All IDs, parent links, available endpoints and mask runs. Grid coordinates start at zero.'
  };
  $('output').onchange=()=>{
    const value=$('output').value;
@@ -352,12 +392,13 @@
      semantic:runs(data.semantic),plants:isField()?pack(data):null,leaves:pack(leaves)});
  }
  function csv(){
-   const rows=[['mode','pipeline','grid_w','grid_h','plants','leaves','type','id','class','parent_id','leaf_count','area_px','mean_score','left','top','right_exclusive','bottom_exclusive']];
+   const rows=[['mode','pipeline','grid_w','grid_h','plants','leaves','type','id','class','parent_id','leaf_count','area_px','mean_score','left','top','right_exclusive','bottom_exclusive','junction_x','junction_y','base_x','base_y','interior_x','interior_y','gap_px']];
    const common=[kind,pipeline,w,h,isField()?data.list.length:'',leaves.list.length];
    for(const [name,parts] of [['plant',isField()?data.list:[]],['leaf',leaves.list]]){
-     for(const o of parts)rows.push([...common,name,o.id,nameOf(o.cls),o.parent||'',o.count??'',o.area,o.score.toFixed(5),...o.box]);
+     for(const o of parts)rows.push([...common,name,o.id,nameOf(o.cls),o.parent||'',o.count??'',o.area,o.score.toFixed(5),...o.box,
+       ...(o.junction||['','']),...(o.base||['','']),...(o.interior||['','']),o.gapPx??'']);
    }
-   if(rows.length===1)rows.push([...common,'none',...Array(10).fill('')]);
+   if(rows.length===1)rows.push([...common,'none',...Array(rows[0].length-common.length-1).fill('')]);
    return rows.map(a=>a.join(',')).join('\r\n')+'\r\n';
  }
  $('save').onclick=async()=>{
