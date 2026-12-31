@@ -1,0 +1,48 @@
+{
+  "classes": [
+    "background",
+    "crop",
+    "weed"
+  ],
+  "patch": 48,
+  "context": 2,
+  "seed": 993,
+  "optimizer": "AdamW",
+  "max_lr": 0.002,
+  "weight_decay": 0.001,
+  "schedule": "OneCycleLR",
+  "epochs": 14,
+  "batch": 256,
+  "draws_per_class_per_epoch": 8192,
+  "data": {
+    "training_frames": 2505,
+    "contributing_frames": 2228,
+    "contributing_sessions": 488,
+    "sources": {
+      "annotated": 17386,
+      "mined": 8328
+    },
+    "classes": {
+      "background": {
+        "total": 8328,
+        "lt30": 7037,
+        "le46": 8328
+      },
+      "crop": {
+        "total": 3482,
+        "lt30": 501,
+        "le46": 1534
+      },
+      "weed": {
+        "total": 13904,
+        "lt30": 4511,
+        "le46": 9765
+      }
+    }
+  },
+  "hard_sha256": "b245d9729066c0cd632c1a09c81085a4218bc0bcb9be70f322bf4278dc0006af",
+  "parameters": 110323,
+  "torch": "2.8.0+cu128",
+  "opencv": "4.11.0",
+  "numpy": "1.26.4"
+}

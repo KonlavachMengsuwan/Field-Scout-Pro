@@ -1,5 +1,11 @@
 # Training and reproducibility
 
+## Field Scout Pro v1.1
+
+The [v1.1 training guide](../training/v11/README.md) provides the five candidate logs, environment and replay command. The new tiny weed model uses COCO-initialized YOLO11s-seg. The remaining ten components carry over from v1.0. For the selection criteria, augmentation, mining and patch classifier, see the [tiny weed study](materials-and-methods.md#v11-tiny-weed-study). For inference alone, see [Build v1.1](../app/README.md).
+
+## Reproduce the original v1.0 specialists
+
 See [Materials and Methods](materials-and-methods.md) for the study design and [model specifications](model-specifications.md) for the complete sequence of training and calibration steps.
 
 The v1.0 Detail release fine-tunes two YOLO11n-seg models from the preceding field and multi-crop checkpoints. The commands below require the **separate v1.0 training kit**, including all four archives, the data directory and the starting weights. A public checkout alone cannot run these experiments.

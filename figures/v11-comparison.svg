@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="630" viewBox="0 0 1180 630" role="img" aria-labelledby="title description">
+<title id="title">Tiny weed performance, v1.1 Standard versus v1.0</title>
+<desc id="description">On 224 photographs, precision rose and the number of unmatched boxes and absolute count error per photograph fell. Intervals for recall and F1 cross zero. The two panels use separate units.</desc>
+<rect width="1180" height="630" fill="#f8f8f0" rx="18"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#123f34">
+<text x="32.00" y="49" text-anchor="start" font-size="32" font-weight="650" fill="#143e34">Tiny weeds  /  v1.1 Standard compared with v1.0</text>
+<text x="32.00" y="84" text-anchor="start" font-size="20" font-weight="400" fill="#456356">224 field photos  ·  58 recording sessions  ·  432 annotated weeds under 30 pixels</text>
+<text x="32.00" y="133" text-anchor="start" font-size="22" font-weight="700" fill="#143e34">Percentage points</text>
+<text x="349.00" y="133" text-anchor="end" font-size="18" font-weight="600" fill="#143e34">v1.0</text>
+<text x="454.00" y="133" text-anchor="end" font-size="18" font-weight="600" fill="#143e34">v1.1</text>
+<text x="1144.00" y="133" text-anchor="end" font-size="18" font-weight="600" fill="#143e34">Change [95% interval]</text>
+<path d="M32.00 147 L1146.00 147" stroke="#cad7c9" stroke-width="1" fill="none"/>
+<path d="M497.00 152 L497.00 318" stroke="#d7e1d6" stroke-width="1" fill="none"/>
+<text x="497.00" y="340" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">−6</text>
+<path d="M576.00 152 L576.00 318" stroke="#d7e1d6" stroke-width="1" fill="none"/>
+<text x="576.00" y="340" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">−3</text>
+<path d="M655.00 152 L655.00 318" stroke="#678276" stroke-width="2" fill="none"/>
+<text x="655.00" y="340" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">0</text>
+<path d="M734.00 152 L734.00 318" stroke="#d7e1d6" stroke-width="1" fill="none"/>
+<text x="734.00" y="340" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">3</text>
+<path d="M813.00 152 L813.00 318" stroke="#d7e1d6" stroke-width="1" fill="none"/>
+<text x="813.00" y="340" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">6</text>
+<text x="32.00" y="187" text-anchor="start" font-size="20" font-weight="400" fill="#143e34">Recall</text>
+<text x="349.00" y="187" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">60.4%</text>
+<text x="454.00" y="187" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">58.8%</text>
+<path d="M542.94 180 L698.71 180" stroke="#905217" stroke-width="4" fill="none"/>
+<path d="M542.94 172 L542.94 188" stroke="#905217" stroke-width="2.5" fill="none"/>
+<path d="M698.71 172 L698.71 188" stroke="#905217" stroke-width="2.5" fill="none"/>
+<circle cx="612.33" cy="180" r="8" fill="#905217" stroke="#fff" stroke-width="2"/>
+<text x="1144.00" y="187" text-anchor="end" font-size="19" font-weight="600" fill="#905217">−1.62  [−4.26, +1.66]</text>
+<text x="32.00" y="242" text-anchor="start" font-size="20" font-weight="400" fill="#143e34">Precision</text>
+<text x="349.00" y="242" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">40.4%</text>
+<text x="454.00" y="242" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">43.2%</text>
+<path d="M664.01 235 L788.61 235" stroke="#006c55" stroke-width="4" fill="none"/>
+<path d="M664.01 227 L664.01 243" stroke="#006c55" stroke-width="2.5" fill="none"/>
+<path d="M788.61 227 L788.61 243" stroke="#006c55" stroke-width="2.5" fill="none"/>
+<circle cx="729.37" cy="235" r="8" fill="#006c55" stroke="#fff" stroke-width="2"/>
+<text x="1144.00" y="242" text-anchor="end" font-size="19" font-weight="600" fill="#006c55">+2.82  [+0.34, +5.07]</text>
+<text x="32.00" y="297" text-anchor="start" font-size="20" font-weight="400" fill="#143e34">F1</text>
+<text x="349.00" y="297" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">48.4%</text>
+<text x="454.00" y="297" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">49.8%</text>
+<path d="M650.91 290 L737.37 290" stroke="#905217" stroke-width="4" fill="none"/>
+<path d="M650.91 282 L650.91 298" stroke="#905217" stroke-width="2.5" fill="none"/>
+<path d="M737.37 282 L737.37 298" stroke="#905217" stroke-width="2.5" fill="none"/>
+<circle cx="691.87" cy="290" r="8" fill="#905217" stroke="#fff" stroke-width="2"/>
+<text x="1144.00" y="297" text-anchor="end" font-size="19" font-weight="600" fill="#905217">+1.40  [−0.16, +3.13]</text>
+<text x="32.00" y="397" text-anchor="start" font-size="22" font-weight="700" fill="#143e34">Per photograph</text>
+<text x="349.00" y="397" text-anchor="end" font-size="18" font-weight="600" fill="#143e34">v1.0</text>
+<text x="454.00" y="397" text-anchor="end" font-size="18" font-weight="600" fill="#143e34">v1.1</text>
+<text x="1144.00" y="397" text-anchor="end" font-size="18" font-weight="600" fill="#143e34">Change [95% interval]</text>
+<path d="M32.00 411 L1146.00 411" stroke="#cad7c9" stroke-width="1" fill="none"/>
+<path d="M497.00 416 L497.00 527" stroke="#d7e1d6" stroke-width="1" fill="none"/>
+<text x="497.00" y="549" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">−0.5</text>
+<path d="M576.00 416 L576.00 527" stroke="#d7e1d6" stroke-width="1" fill="none"/>
+<text x="576.00" y="549" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">−0.25</text>
+<path d="M655.00 416 L655.00 527" stroke="#678276" stroke-width="2" fill="none"/>
+<text x="655.00" y="549" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">0</text>
+<path d="M734.00 416 L734.00 527" stroke="#d7e1d6" stroke-width="1" fill="none"/>
+<text x="734.00" y="549" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">0.25</text>
+<path d="M813.00 416 L813.00 527" stroke="#d7e1d6" stroke-width="1" fill="none"/>
+<text x="813.00" y="549" text-anchor="middle" font-size="17" font-weight="400" fill="#526b60">0.5</text>
+<text x="32.00" y="451" text-anchor="start" font-size="20" font-weight="400" fill="#143e34">Unmatched boxes</text>
+<text x="349.00" y="451" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">1.942</text>
+<text x="454.00" y="451" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">1.723</text>
+<path d="M511.85 444 L653.47 444" stroke="#006c55" stroke-width="4" fill="none"/>
+<path d="M511.85 436 L511.85 452" stroke="#006c55" stroke-width="2.5" fill="none"/>
+<path d="M653.47 436 L653.47 452" stroke="#006c55" stroke-width="2.5" fill="none"/>
+<circle cx="585.88" cy="444" r="8" fill="#006c55" stroke="#fff" stroke-width="2"/>
+<text x="1144.00" y="451" text-anchor="end" font-size="19" font-weight="600" fill="#006c55">−0.219  [−0.453, −0.005]</text>
+<text x="32.00" y="506" text-anchor="start" font-size="20" font-weight="400" fill="#143e34">Mean absolute error</text>
+<text x="349.00" y="506" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">1.804</text>
+<text x="454.00" y="506" text-anchor="end" font-size="20" font-weight="400" fill="#143e34">1.554</text>
+<path d="M503.12 499 L640.31 499" stroke="#006c55" stroke-width="4" fill="none"/>
+<path d="M503.12 491 L503.12 507" stroke="#006c55" stroke-width="2.5" fill="none"/>
+<path d="M640.31 491 L640.31 507" stroke="#006c55" stroke-width="2.5" fill="none"/>
+<circle cx="576.00" cy="499" r="8" fill="#006c55" stroke="#fff" stroke-width="2"/>
+<text x="1144.00" y="506" text-anchor="end" font-size="19" font-weight="600" fill="#006c55">−0.250  [−0.481, −0.046]</text>
+<text x="32.00" y="598" text-anchor="start" font-size="20" font-weight="400" fill="#395749">Dots show v1.1 minus v1.0. Lines show paired 95% bootstrap intervals. Brown intervals include zero.</text>
+</g></svg>

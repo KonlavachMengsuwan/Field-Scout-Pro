@@ -1,0 +1,20 @@
+{
+  "train": {
+    "tiny": 4511,
+    "positive_frames": 962,
+    "frames": 1237,
+    "windows": 2151,
+    "weed_instances": 9162,
+    "tiny_instances": 3762,
+    "crop_instances": 2360
+  },
+  "val": {
+    "tiny": 295,
+    "positive_frames": 63,
+    "frames": 145,
+    "windows": 184,
+    "weed_instances": 597,
+    "crop_instances": 162,
+    "tiny_instances": 185
+  }
+}

@@ -1,5 +1,19 @@
 # Reproduce the field comparison
 
+## v1.1 against v1.0
+
+Use Python 3.12 and NumPy 1.26.4 to recalculate the nine test configurations and all 152 paired intervals. The plot generator uses only the Python standard library.
+
+```sh
+python analysis/v11.py
+python analysis/v11_figure.py
+python v11/bundle.py
+```
+
+The first command validates [post-matching counts](../data/v11/README.md) against the [reference summary](../data/v11/summary.json), including 5,000 session resamples with seed 6259. The next two regenerate [Figure 1A](../figures/v11-comparison.svg) and the [interactive comparison](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#study). The image in the interactive example comes from PhenoBench and contributes no records to this test. [Image and box provenance](../docs/rights.md).
+
+## Earlier Multi-Crop and v1.0 comparison
+
 From the repository root, run these checks with Python 3.10 or later. They need no model files, network access or third-party packages.
 
 ```sh

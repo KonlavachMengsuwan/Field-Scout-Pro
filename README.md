@@ -1,11 +1,38 @@
 # [![Field Scout Pro — Try the live demo. Sugar beet detection and a separate weed close-up with 12 predicted leaf masks.](figures/field-scout-pro.jpg)](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)
 
-**[Analyze your photo ↗](https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html)** &nbsp; · &nbsp; [Live demo](https://konlavachmengsuwan.github.io/Field-Scout-Pro/) &nbsp; · &nbsp; [Guide](https://konlavachmengsuwan.github.io/Field-Scout-Pro/guide.html) &nbsp; · &nbsp; [Research poster (PDF)](docs/poster.pdf) &nbsp; · &nbsp; [Download ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip)
+**[Try the v1.1 demo ↗](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)** &nbsp; · &nbsp; [Analyze your photo](https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html) &nbsp; · &nbsp; [Guide](https://konlavachmengsuwan.github.io/Field-Scout-Pro/guide.html) &nbsp; · &nbsp; [Research poster (PDF)](docs/poster.pdf) &nbsp; · &nbsp; [Download ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip)
 
-**Field Scout Pro** detects crops and weeds, counts plants and segments individual leaves in field photographs. Explore eight interactive views and 231 test cases in your browser. The public analyzer maps your own images in the browser. The original seven field views and the close-up example show saved predictions.
+## Field Scout Pro v1.1
 
-Research prototype · v1.0 Detail Edition · Konlavach Mengsuwan  
-**[Materials and Methods](docs/materials-and-methods.md)** · **[Results and Discussion](docs/results-and-discussion.md)** · [Counting guide](docs/methods.md) · [Training guide](docs/training.md) · [Reproduce the results](analysis/README.md) · [Banner credits](docs/rights.md)
+**Can we reduce false alarms without missing more tiny weeds?** We tested five alternatives on field photographs. The selected detector produced **49 fewer false alarms** for tiny weeds than v1.0, but found **seven fewer labeled tiny weeds**. The average absolute error in the count fell by a quarter of a weed per photo.
+
+Field Scout Pro detects crops and weeds, counts plants and segments individual leaves. In v1.1 you can change how many possible weeds to inspect while keeping the same model. A tiny weed has a box measuring **less than 30 pixels on its longer side** at the analyzed resolution.
+
+| What would you like to try? | Where to start |
+|---|---|
+| Look for a weed among the sugar beets | [Inspect a weed](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#v11), then switch between **Standard** and **Wider search**. These are saved outputs on a separate PhenoBench photo. |
+| Check whether the change held across the field test | [Compare all five candidates and the control](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#study) on 224 photos from 58 recording sessions. Inspect individual counts or download the [anonymous records](data/v11/paired.csv). |
+| Estimate visible cover in your own photo | [Open the public analyzer](https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html). It uses the two compact segmenters or a green pixel rule, without a separate kit. |
+| Count individual plants in your own photo | [Load the full kit](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#load). The v1.0 ZIP runs Detail. Add the v1.1 detector to use the three new settings. |
+
+Research prototype by **Konlavach Mengsuwan**
+
+**[Materials and Methods](docs/materials-and-methods.md#v11-tiny-weed-study)** · **[Results and Discussion](docs/results-and-discussion.md#v11-compared-with-v10)** · [Training](training/v11/README.md) · [Reproduce the results](analysis/README.md) · [Image credits](docs/rights.md)
+
+## Tiny weed detection in v1.1 versus v1.0
+
+| Review setting | Tiny weeds found / 432 | Recall | Precision | Unmatched tiny boxes | Count MAE |
+|---|---:|---:|---:|---:|---:|
+| v1.0 Detail | 261 | 60.42% | 40.41% | 435 | 1.804 |
+| **v1.1 Standard** | **254** | **58.80%** | **43.24%** | **386** | **1.554** |
+| v1.1 Fewer alerts | 242 | 56.02% | 46.42% | 322 | 1.388 |
+| v1.1 Wider search | 271 | 62.73% | 39.70% | 480 | 1.902 |
+
+Start with **Standard** for routine review. Choose **Fewer alerts** to reduce the number of boxes you need to inspect. Choose **Wider search** when a missed plant matters more. Even with Fewer alerts, over half of tiny predictions lacked a match. Check each suggestion against the photo.
+
+![Paired changes from v1.0 to v1.1 with 95% intervals. Tiny weed precision increased and count error fell. The intervals for recall and F1 include zero.](figures/v11-comparison.svg)
+
+*Tiny weed outcomes on the 224 CropAndWeed test photographs. Count MAE is the mean absolute difference between predicted and labeled counts per photo. Boxes were matched before applying the size cutoff. Recall uses label size and precision uses prediction size. The intervals reflect 5,000 paired resamples of recording sessions.* [Recreate the figure](analysis/v11_figure.py) · [Compare all five candidates](docs/results-and-discussion.md#v11-compared-with-v10)
 
 ## Bring your own field photo
 
@@ -15,25 +42,19 @@ Research prototype · v1.0 Detail Edition · Konlavach Mengsuwan
 
 The two compact networks were trained from scratch. On 771 PhenoBench validation photos, pixel overlap (IoU) was **94.4% for sugar beet** and **64.8% for weeds**. On 26 WeedsGalore test images it was **58.3% for maize** and **65.6% for weeds**. These measurements concern pixel classes, not plant counts. The maize test comes from one drone survey field. Phone camera performance is unknown. The beet model is for noncommercial evaluation. [Training, measurements and terms](scout/README.md).
 
-## Research question for the full v1.0 kit
+## Explore the seven field views
 
-A small weed can disappear when a field photo is resized. Two potato plants can look like one canopy. Field Scout Pro takes a second look at those difficult parts of a photograph, then lets a scout inspect the plants, check suggested names and export the results.
-
-**What did the second look change?** On 224 held-out field photos, the Detail scan found **261 of 432 tiny weeds**, up from 200. It also produced **72 more unmatched tiny predictions**. The extra detections give a scout more places to inspect. They also made automatic weed counts less accurate on average.
+The full application combines whole-photo detection, closer scans of small plants and a review of overlapping crops. The gallery below preserves the v1.0 examples. The [v1.1 comparison](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#v11) uses a second sugar beet photo so you can switch between actual outputs on the same image.
 
 ![The Field Scout Pro interface with seven selectable views, a sugar beet's individual leaves highlighted in the center and plant counts on the right](figures/workspace.jpg)
 
 *Figure 1. The offline application on a PhenoBench validation image. The colored leaves belong to one selected sugar beet. The right panel reports model predictions for the whole photo. [Image credits and terms](docs/rights.md).*
 
-## Explore the original seven views
-
-1. **[Open the live demo](https://konlavachmengsuwan.github.io/Field-Scout-Pro/)** and drag the divider across the sugar beet row. Switch between plant detection, leaf masks and the other field views. Select **Weed close-up** for an individual plant.
+1. **[Open the gallery](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#views)** and drag the divider across the sugar beet row. Switch between plant detection, leaf masks and the other field views. Select **Weed close-up** for an individual plant.
 2. **[Check the counts](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#evidence)** and compare photos **088** and **197**. Look at how many potato suggestions matched the labels. A closer count can still include incorrect detections.
-3. **[Run all seven views on your own photos](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#load)** if you have the separate v1.0 Training folder. In desktop Chrome or Edge, choose **Choose local model kit** and select `Field-Scout-Detail-Models-and-Tests.zip`. After verification, choose **Open Field Scout Pro → Open photos**. The browser processes your files on your device.
+3. **[Run all seven views on your own photos](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#load)** in desktop Chrome or Edge. Click **Choose v1.0 kit** and select `Training/Field-Scout-Detail-Models-and-Tests.zip` from v1.0. Choose **Add v1.1 detector** and select `Training/trained/B.onnx` from v1.1. Open Field Scout Pro and select **Open photos**. Keep **Detail scan** enabled to switch tiny weed settings.
 
-For offline use, extract the [project ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip) and open `index.html` or `guide.html` from the extracted folder.
-
-The public download includes the interactive examples, anonymized measurements, application source, training scripts and analysis code. **The two compact model files are included.** The original 11-model kit and training datasets are separate. The examples and quantitative analysis also work offline. For independently trained compatible models, see the [local build and tensor specifications](app/README.md). [Why the original kit is separate](docs/rights.md).
+For offline examples and documentation, extract the [project ZIP](https://github.com/KonlavachMengsuwan/Field-Scout-Pro/archive/refs/heads/main.zip) and open `index.html` or `guide.html`. The download includes the compact segmenters, interactive examples, anonymized counts, application source, training scripts and analysis code. The full inference kit, v1.1 detector weights and training datasets are separate. [Local build and tensor specifications](app/README.md) · [Distribution and image credits](docs/rights.md)
 
 ## What can I do with the full kit?
 
@@ -83,9 +104,9 @@ The [class definitions](app/labels.json) include scientific names. The model ran
 
 ## Materials and Methods
 
-We compared two versions of Field Scout Pro on the same CropAndWeed photographs to determine whether additional high-resolution scans improved weed localization and crop counting. The primary panel comprised 224 photographs from 58 recording sessions. We expanded the panel to 231 photographs for potato identification, including scenes without potatoes so that false suggestions contributed to precision.
+We retained ten of the eleven v1.0 models and varied the tiny weed component. We compared a retrained small detector, a larger YOLO11s-seg detector, a finer prediction grid, additional training on false detections and a patch classifier. We also recalibrated v1.0 to measure the effect of changing decision rules alone.
 
-We fine-tuned two YOLO11n-seg models using overlapping image regions and simulated potato groups. We selected operating thresholds on 204 validation photographs from separate sessions. In the field comparison, we matched final detections to reference boxes once per plant at intersection over union ≥ 0.50. We estimated uncertainty in paired changes by resampling whole recording sessions 5,000 times. Earlier development used these test panels, which limits conclusions about transfer to new farms.
+We selected **candidate B** on 204 validation photographs from 53 sessions. The selection rule prioritized settings meeting the accuracy and false alarm criteria, then ranked them by F<sub>1.25</sub>, which gives more weight to recall than precision. We froze the settings before comparing all candidates on 224 test photographs from 58 sessions. The same test panel had been used during earlier development. Performance on new farms remains uncertain.
 
 We evaluated the public photo analyzer separately. Two compact networks estimated crop and weed cover using PhenoBench and WeedsGalore. We compared predicted and labeled pixels and measured the absolute error in visible cover per photograph.
 
@@ -96,10 +117,11 @@ We evaluated the public photo analyzer separately. Two compact networks estimate
 ```mermaid
 flowchart TD
     A["Field photograph"] --> B["Whole-scene crop and weed detection"]
-    A --> C["Overlapping windows for tiny weeds"]
+    A --> C["YOLO11s-seg windows for tiny weeds"]
     A --> D["Potato and neighboring crop checks"]
     B --> E["Merge candidate boxes and masks"]
-    C --> E
+    C --> L["Fewer alerts, Standard or Wider search"]
+    L --> E
     D --> E
     E --> F["Check identities with DINOv2 features"]
     E --> G["Resolve shared pixels and link beet leaves"]
@@ -113,7 +135,7 @@ flowchart TD
     class C,D,J special
 ```
 
-The browser coordinates **11 ONNX models**. Nine YOLO11n-seg models cover plant and leaf tasks at different scales. A refinement model and a multi-output identity model complete the pipeline. The same predictions support several views. Identity scores also help reject conflicting proposals during processing. See the [inference rules](docs/model-specifications.md#d-inference-and-instance-assembly) and [model inventory](app/README.md).
+The browser coordinates **11 ONNX models**. Eight YOLO11n-seg models and one YOLO11s-seg model cover plant and leaf tasks at different scales. A refinement model and a multi-output identity model complete the pipeline. The same predictions support several views. Identity scores also help reject conflicting proposals during processing. See the [inference rules](docs/model-specifications.md#d-inference-and-instance-assembly) and [model inventory](app/README.md).
 
 ## Results on held-out field photographs
 
@@ -121,7 +143,13 @@ The browser coordinates **11 ONNX models**. Nine YOLO11n-seg models cover plant 
 
 The main comparison covers **224 CropAndWeed photos from 58 recording sessions**, with **2,128 labeled weeds** and **1,013 labeled crops**. We matched predicted boxes to reference boxes once within each plant group at intersection over union (IoU) ≥ 0.50. Recall measures the fraction of labels found. Precision measures the fraction of predictions that matched.
 
-| Outcome | Multi-Crop | Detail |
+For all weed sizes combined, count MAE fell from **2.808 to 2.594** per photo with v1.1 Standard. The crop totals were unchanged. The new evaluation addresses detection and counting. It did not retest species identification, leaf segmentation or the two public cover models.
+
+### Earlier comparison of Multi-Crop and v1.0 Detail
+
+The original experiment asked what changed when two specialist scans were added to Multi-Crop. Its potato extension included seven additional photographs. These results provide the baseline for v1.1.
+
+| Outcome | Multi-Crop | v1.0 Detail |
 |---|---:|---:|
 | Tiny weed recall | 46.3% (200/432) | **60.4% (261/432)** |
 | Tiny weed precision | 39.3% (235/598) | 40.4% (295/730) |
@@ -152,7 +180,9 @@ In case 197 the count moved closer to eight while the number of correct matches 
 
 ## Discussion
 
-The Detail scan helped most with weeds below 30 pixels. It found 61 more labeled weeds in that size group and produced 72 more unmatched tiny predictions. Across all weed sizes, the absolute count error fell on 32 photographs, rose on 60 and stayed the same on 132. A scout looking for missed weeds may benefit from the extra locations. A stand count still requires checking individual plants.
+The v1.1 detector found 17 tiny weeds missed by v1.0 and lost 24 earlier matches. Precision improved by 2.82 percentage points (95% interval +0.34 to +5.07), while the interval for the recall change included both a loss and a gain (−4.26 to +1.66 points). Standard reduced both the number of unmatched boxes and the average count error.
+
+In the earlier comparison with Multi-Crop, the Detail scan helped most with weeds below 30 pixels. It found 61 more labeled weeds in that size group and produced 72 more unmatched tiny predictions. Across all weed sizes, the absolute count error fell on 32 photographs, rose on 60 and stayed the same on 132. A scout looking for missed weeds may benefit from the extra locations. A stand count still requires checking individual plants.
 
 The browser models illustrate a related distinction between finding plants and measuring cover. On 771 sugar beet validation images, the compact network estimated total weed cover more closely than ERFNet and DeepLabV3+ on average, while both reference models located a larger fraction of the weed pixels. An accurate total can hide mistakes in the map.
 
@@ -168,17 +198,22 @@ From the repository root, use Python 3.10 or later. These checks require no GPU,
 python analysis/reproduce.py
 python -m unittest discover -s analysis
 python training/check_records.py
+python training/v11/run_study.py
 ```
 
-The [analysis guide](analysis/README.md) includes the optional NumPy replay of 5,000 paired session resamples. Anonymized counts let readers verify the calculations after box matching. Repeating the original image analysis requires the licensed inputs.
+For the v1.1 metrics and 152 paired intervals, install NumPy 1.26.4 in a Python 3.12 environment and run `python analysis/v11.py`. Run `python analysis/v11_figure.py` to regenerate the comparison plot. The [analysis guide](analysis/README.md) explains how to verify the post-matching calculations. Repeating the original image analysis requires the licensed inputs.
 
 ### Run or retrain the models
 
-The browser can build the app directly from a local kit. For the equivalent Python command, replace the path with your copy of the kit and choose a new output file outside this checkout.
+The [local builder](app/README.md) accepts the same two files as the browser. Choose a new output file outside this checkout.
 
 ```sh
-python app/build.py "../Training/Field-Scout-Detail-Models-and-Tests.zip" -o "../Field-Scout-Pro.html"
+python app/build.py "../Field Scout Pro v1.0/Training/Field-Scout-Detail-Models-and-Tests.zip" --detector-v11 "../Field Scout Pro v1.1/Training/trained/B.onnx" -o "../Field-Scout-Pro-v1.1.html"
 ```
+
+**v1.1 detector B** started from a COCO-pretrained YOLO11s-seg checkpoint. We trained for 17 epochs on 2,151 windows with batch size 12, initial learning rate 0.00085 and seed 993. Training used 608-pixel inputs and inference used 672-pixel inputs. We exported the best validation checkpoint. See the [five training logs and replay commands](training/v11/README.md) for all candidates.
+
+**Earlier v1.0 training runs** supplied the baseline detector and the potato component retained in v1.1.
 
 | Fine-tuning parameter | Tiny weed specialist | Potato specialist |
 |---|---:|---:|
@@ -209,4 +244,4 @@ Use the outputs to prioritize field inspection. Verify uncertain plants and coun
 - [CropAndWeedAndLeaf](https://doi.org/10.5281/zenodo.20116408) by Martinko et al., © AIT 2026, supplied the weed close-up and leaf supervision.
 - [WeedsGalore](https://github.com/GFZ/weedsgalore) by Celikkan et al., WACV 2025, supplied the maize training images and maize example under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The sugar beet and amaranth illustrations are resized browser captures with original or predicted views. They follow [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) as described in the [image credits, licensing notes and dependency references](docs/rights.md). Those terms apply to the credited illustrations. This project has no blanket software license.
+The sugar beet and amaranth illustrations include browser captures, a converted field photograph, reference boxes and predicted views. They follow [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) as described in the [image credits, licensing notes and dependency references](docs/rights.md). Those terms apply to the credited illustrations. This project has no blanket software license.

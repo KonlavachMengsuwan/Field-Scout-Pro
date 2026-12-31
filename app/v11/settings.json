@@ -1,0 +1,107 @@
+{
+  "detail": {
+    "tiny": {
+      "cut": 0.32,
+      "matched": 0.25,
+      "blend": 1,
+      "minArea": 225,
+      "floor": 0.72,
+      "limit": 30,
+      "verify": 0
+    },
+    "potato": {
+      "group": 0.31,
+      "single": 0.7,
+      "seed": 0.35,
+      "raw": 0.2,
+      "geo": 0.5
+    }
+  },
+  "multiview": {
+    "size": 1216,
+    "second": 960,
+    "geometry": 0.4,
+    "link": 0.37,
+    "keep": 0.53,
+    "dup": 0.47,
+    "solo": 0.58,
+    "add": 0.29,
+    "far": 0.45,
+    "local": false
+  },
+  "multicrop": {
+    "size": 1024,
+    "verify": 0.8,
+    "cut": 0.3,
+    "keep": 1.01,
+    "species": 0.5
+  },
+  "overlap": {
+    "size": 1280,
+    "verify": 0.45,
+    "pair": 0.19,
+    "keep": 0.56,
+    "single": 0.31,
+    "geometry": 0.45,
+    "local": true
+  },
+  "check": {
+    "small": 0.7,
+    "large": 0.5,
+    "reverse": 0.2
+  },
+  "distanceSize": 1280,
+  "distanceThreshold": 0.32,
+  "pc": 0.4,
+  "lc": 0.4,
+  "refine": true,
+  "plant": {
+    "offset": -0.5,
+    "weight": 1.25,
+    "bias": 0.944,
+    "limit": 4.0,
+    "weedThreshold": 0.4
+  },
+  "leaf": {
+    "offset": 0,
+    "weight": 1.6,
+    "bias": 0.944,
+    "limit": 6.0
+  },
+  "count_lc": 0.22,
+  "fieldSize": 960,
+  "closeScore": 0.48,
+  "closeOffset": 0,
+  "v11": {
+    "model": "B",
+    "profiles": {
+      "standard": {
+        "cut": 0.32,
+        "matched": 0.25,
+        "blend": 1,
+        "minArea": 225,
+        "floor": 0.72,
+        "limit": 30,
+        "verify": 0
+      },
+      "strict": {
+        "cut": 0.44,
+        "matched": 0.25,
+        "blend": 1,
+        "minArea": 144,
+        "floor": 0.72,
+        "limit": 30,
+        "verify": 0
+      },
+      "wide": {
+        "cut": 0.26,
+        "matched": 0.15,
+        "blend": 1,
+        "minArea": 225,
+        "floor": 0.72,
+        "limit": 30,
+        "verify": 0
+      }
+    }
+  }
+}

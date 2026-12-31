@@ -1,5 +1,5 @@
 /* Build a private offline page in recent desktop Chrome or Edge. No uploads. */
-async function buildFromKit(file, bundle, report) {
+async function buildFromKit(file, bundle, report, detector) {
   "use strict";
   const expectedSize = 178767626;
   const expectedHash = "159af61a0bee634f921e240e433ddbc4377453ba1aa45285fbfb06b8079728b0";
@@ -16,6 +16,27 @@ async function buildFromKit(file, bundle, report) {
     return Array.from(hash, byte => byte.toString(16).padStart(2, "0")).join("");
   }
 
+  function source(name) {
+    if (detector && ["detail.js", "settings.json", "styles.css", "ui.html", "ui.js"].includes(name)) {
+      name = "v11/" + name;
+    }
+    if (typeof bundle?.[name] !== "string") {
+      throw new Error("The page is missing " + name + ". Reopen the complete build page.");
+    }
+    return bundle[name].replace(/\r\n?/g, "\n");
+  }
+  let replacement;
+  if (detector) {
+    const required = JSON.parse(source("v11/detector.json"));
+    if (detector.size !== required.size) {
+      throw new Error("Choose B.onnx from the v1.1 Training/trained folder.");
+    }
+    progress("Checking the v1.1 tiny weed detector…");
+    replacement = new Uint8Array(await detector.arrayBuffer());
+    if (replacement.length !== required.size || await sha256(replacement) !== required.sha256) {
+      throw new Error("The v1.1 detector failed its SHA-256 check. Use the original B.onnx.");
+    }
+  }
   progress("Checking the original v1.0 archive…");
   let bytes;
   try {
@@ -25,13 +46,6 @@ async function buildFromKit(file, bundle, report) {
   }
   if (bytes.length !== expectedSize || await sha256(bytes) !== expectedHash) {
     throw new Error("The ZIP failed its SHA-256 check. " + wrongKit);
-  }
-
-  function source(name) {
-    if (typeof bundle?.[name] !== "string") {
-      throw new Error("The page is missing " + name + ". Reopen the complete build page.");
-    }
-    return bundle[name].replace(/\r\n?/g, "\n");
   }
 
   const assets = Object.entries(JSON.parse(source("assets.json")));
@@ -121,7 +135,11 @@ async function buildFromKit(file, bundle, report) {
   let ort;
   for (const [name, meta] of assets) {
     progress("Verifying " + name + "…");
-    const data = await unpack(name, meta);
+    let data = await unpack(name, meta);
+    if (replacement && name === "tiny.onnx") {
+      data = replacement;
+      replacement = null;
+    }
     if (name.endsWith(".onnx") || name === "ort-wasm-simd.wasm") {
       const stem = name === "field.onnx" ? "plant" : name === "identity.onnx" ? "species" : name.slice(0,-5);
       const id = name.endsWith(".onnx") ? stem + "-model" : "ort-wasm";

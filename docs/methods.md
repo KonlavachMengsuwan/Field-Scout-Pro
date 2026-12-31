@@ -1,5 +1,9 @@
 # How Field Scout Pro counts plants
 
+**Field Scout Pro v1.1** replaces the v1.0 tiny weed detector with YOLO11s-seg. With Detail scan on, choose **Standard** for the validation-selected operating point, **Fewer alerts** for fewer boxes to inspect or **Wider search** to investigate possible misses. The three settings filter the same detections. [Compare the counts](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#study) · [Decision rules](model-specifications.md#e-v11-tiny-weed-review) · [v1.1 results](results-and-discussion.md#v11-compared-with-v10)
+
+## Original v1.0 field study
+
 For the academic account, see [Materials and Methods](materials-and-methods.md) and the [technical supplement](model-specifications.md).
 
 **What changes when the camera sees a whole row?** A small weed may occupy only a few pixels after resizing. Two neighboring potato plants can look like one connected canopy. Field Scout Pro tests whether a second look at selected scales helps resolve both problems. Each photograph is one observation. The app does not track plants between photographs.

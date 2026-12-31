@@ -1,14 +1,80 @@
 # Results and Discussion
 
-*Field Scout Pro v1.0, Detail Edition and public browser analyzer*
+*Field Scout Pro v1.1 · Tiny weed detection, the v1.0 field study and the public browser analyzer*
 
-[Field detection](#field-detection-and-counts) · [Crop identification](#crop-identification) · [Potato overlap](#overlapping-potatoes) · [Earlier component tests](#earlier-component-tests) · [Browser models](#segmentation-and-cover-in-the-browser) · [Previous studies](#comparison-with-previous-studies) · [Discussion](#discussion) · [Reproduction](#evidence-and-reproduction)
+[v1.1 versus v1.0](#v11-compared-with-v10) · [Earlier field study](#field-detection-and-counts) · [Crop identification](#crop-identification) · [Potato overlap](#overlapping-potatoes) · [Earlier component tests](#earlier-component-tests) · [Browser models](#segmentation-and-cover-in-the-browser) · [Previous studies](#comparison-with-previous-studies) · [Discussion](#discussion) · [Reproduction](#evidence-and-reproduction)
 
-Detail located **261 of 432 tiny weeds**, compared with 200 for Multi-Crop on the same field photographs. A tiny weed had a reference box measuring less than 30 pixels on its longer side. The gain in recall was accompanied by more unmatched predictions. Crop count error was unchanged on average, although individual photographs revealed errors that the average concealed. In the separate browser evaluation, the compact sugar beet model had the smallest mean absolute error in weed cover per image among the three models compared. It also missed the largest proportion of labeled weed pixels.
+On 224 test photographs, **v1.1 Standard produced 49 fewer unmatched tiny weed detections and found seven fewer labeled tiny weeds** than v1.0 Detail. Precision increased from 40.41% to 43.24%, while recall decreased from 60.42% to 58.80%. Mean absolute error in tiny weed counts fell from 1.804 to 1.554 weeds per photograph. The data support a reduction in counting error. They leave the change in recall uncertain.
+
+These results describe the full field application. The public photo analyzer uses separately trained models to measure visible cover. Its [pixel results](#segmentation-and-cover-in-the-browser) answer a different question.
 
 ## Results
 
+### v1.1 compared with v1.0
+
+#### Selection on validation photographs
+
+We compared five [candidate systems](materials-and-methods.md#v11-tiny-weed-study) on 204 validation photographs from 53 sessions. A tiny box measured less than 30 pixels on its longer side. Of 358 labeled tiny weeds, v1.0 found 182 and produced 382 unmatched tiny predictions. Only B and C increased the number of matches and reduced unmatched predictions while satisfying all safeguards. B found 185 with 362 unmatched predictions. C found 184 with 368 unmatched predictions. Their respective F<sub>1.25</sub> scores were 45.14% and 44.86%. We selected **B (YOLO11s-seg)** and fixed its review settings before testing.
+
+E had the highest validation F1 among the five finalists (44.21%), with only 273 unmatched tiny predictions. It recovered 168 tiny references, 14 fewer than v1.0. The selection rule prioritized simultaneous improvement in both outcomes over a higher F1 alone.
+
+#### Paired test results
+
+The test set comprised 224 photographs from 58 other sessions, with 432 tiny weeds, 2,128 weeds of all sizes and 1,013 crops. We matched detections within each photograph at box intersection over union (IoU) ≥ 0.50. We counted a prediction as a false positive when it remained unmatched to an eligible reference in its category.
+
+**Table 1A. Tiny weed detection on the primary test set.** Each candidate used its validation-selected settings. The retuned control used the original v1.0 weights with new thresholds. “Found” counts matched tiny references. False positives (FP) count unmatched tiny predictions. Mean absolute error (MAE) is in tiny weeds per photograph. [Full measurements](../data/v11/summary.json)
+
+| System | Found / 432 | Recall | Precision | F1 | FP | MAE |
+|---|---:|---:|---:|---:|---:|---:|
+| v1.0 Detail | 261 | 60.42% | 40.41% | 48.43% | 435 | 1.804 |
+| v1.0 retuned control | 261 | 60.42% | 40.92% | 48.79% | 426 | 1.772 |
+| A · Retrained YOLO11n-seg | 239 | 55.32% | 43.38% | 48.63% | 342 | 1.455 |
+| **B · YOLO11s-seg, v1.1 Standard** | **254** | **58.80%** | **43.24%** | **49.83%** | **386** | **1.554** |
+| C · Additional P2 prediction level | 256 | 59.26% | 41.60% | 48.89% | 393 | 1.612 |
+| D · C with hard negatives | 245 | 56.71% | 39.83% | 46.79% | 417 | 1.629 |
+| E · D with patch verification | 231 | 53.47% | 45.86% | 49.38% | 301 | 1.339 |
+
+None of the five finalists both increased tiny weed recall and reduced false positives relative to v1.0 on the test photographs. B had the highest tiny F1 among these finalists. E produced the fewest tiny false positives and the lowest tiny count MAE, but it missed 201 of 432 reference weeds in that size group. Retuning v1.0 alone removed nine unmatched predictions with no net change in matches.
+
+**Table 1B. Paired changes for the selected release.** Changes are Standard minus v1.0 Detail, calculated before rounding. Rate differences are percentage points (pp). Count outcomes are per photograph. The 95% intervals use 5,000 paired, stratified recording-session resamples and are unadjusted for multiple outcomes.
+
+| Outcome | v1.0 | v1.1 Standard | Change | 95% paired interval |
+|---|---:|---:|---:|---:|
+| Tiny weed recall | 60.42% | 58.80% | −1.62 pp | −4.26 to +1.66 |
+| Tiny weed precision | 40.41% | 43.24% | +2.82 pp | +0.34 to +5.07 |
+| Tiny weed F1 | 48.43% | 49.83% | +1.40 pp | −0.16 to +3.13 |
+| Unmatched tiny detections | 1.942 | 1.723 | −0.219 | −0.453 to −0.005 |
+| Tiny weed count MAE | 1.804 | 1.554 | −0.250 | −0.481 to −0.046 |
+| All weed recall | 69.13% | 68.47% | −0.66 pp | −1.62 to +0.45 |
+| All weed precision | 63.27% | 64.38% | +1.11 pp | −0.04 to +2.14 |
+| All weed F1 | 66.07% | 66.36% | +0.30 pp | −0.43 to +1.24 |
+| All weed count MAE | 2.808 | 2.594 | −0.214 | −0.401 to −0.042 |
+
+![Standard versus v1.0. Tiny precision increased while unmatched predictions and count error decreased. Intervals for recall and F1 include zero.](../figures/v11-comparison.svg)
+
+*Figure 1A. Changes in tiny weed detection and counting from v1.0 to v1.1 Standard. The intervals quantify variation across sampled sessions with the trained systems and settings held fixed. Positive changes favor detection rates and negative changes favor lower error counts.* [Paired counts](../data/v11/paired.csv) · [Analysis code](../analysis/v11.py)
+
+Both versions matched 237 of the same tiny weeds. Standard gained 17 matches and lost 24. The number of photographs with at least one successful tiny match remained 74 of 93. Of 680 tiny predictions from Standard, 294 matched a weed of any size. In 231 pairs, both boxes were tiny. Another 23 tiny references matched larger predictions and 63 tiny predictions matched larger references. These boundary crossings explain why the numerator for recall (254) differs from that for precision (294).
+
+The smallest labeled weeds remained difficult to locate. Among 56 references measuring 10–19 pixels, v1.0 matched 29 and Standard matched 28. Only 28 of Standard’s 136 predictions in that size band matched any weed. Among 376 references measuring 20–29 pixels, the versions matched 232 and 226, respectively. No reference weed measured less than 10 pixels. Of the 386 unmatched tiny predictions from Standard, 12 could be paired spatially with crop annotations, compared with 20 of 435 for v1.0. Overlap alone cannot establish that the detector confused a crop with a weed.
+
+Absolute tiny count error decreased in 53 photographs, increased in 33 and remained unchanged in 138. Across all weed sizes, the corresponding counts were 55, 33 and 136. The five candidates preserved the v1.0 crop boxes in every primary test photograph. They matched 842 of 1,013 labeled crops from 962 predictions, with crop count MAE of 0.603. We did not reassess species identification, leaf segmentation or parent assignment in this comparison.
+
+#### Alternative review settings
+
+**Table 1C. Review settings for the same v1.1 detector.** We held the Weeds slider at 32%. The settings changed which proposals were retained during review. All three used the same 224 photographs. [Explore the comparison](https://konlavachmengsuwan.github.io/Field-Scout-Pro/#study)
+
+| Setting | Found / 432 | Recall | Precision | F1 | FP | Tiny count MAE |
+|---|---:|---:|---:|---:|---:|---:|
+| Fewer alerts | 242 | 56.02% | 46.42% | 50.77% | 322 | 1.388 |
+| Standard | 254 | 58.80% | 43.24% | 49.83% | 386 | 1.554 |
+| Wider search | 271 | 62.73% | 39.70% | 48.63% | 480 | 1.902 |
+
+Relative to Standard, Fewer alerts produced 64 fewer unmatched tiny boxes and found 12 fewer tiny weeds. Wider search found 17 more and produced 94 more unmatched boxes. Fewer alerts had the highest F1 of the three on this test panel. We retained Standard as the default chosen on validation photographs.
+
 ### Field detection and counts
+
+The remaining field comparisons describe the earlier Multi-Crop and v1.0 Detail editions. In Tables 1–3 and Figures 1–2, **Detail** refers to v1.0. The additional potato photographs belong only to that earlier study.
 
 The paired analysis included 224 CropAndWeed photographs from 58 recording sessions, with 2,128 labeled weeds and 1,013 labeled crops. We matched the final application outputs to reference boxes at intersection over union (IoU) ≥ 0.50. We calculated recall from labeled plants and precision from predictions. [Materials and Methods](materials-and-methods.md#paired-field-evaluation) describes the sampling, matching and session bootstrap.
 
@@ -174,9 +240,17 @@ The compact model's mean IoU was 5.44 percentage points below DeepLabv3+ and 5.3
 
 ## Discussion
 
+### Interpreting the v1.1 tradeoff
+
+The clearest change in Standard was a reduction in unmatched tiny boxes, from 435 to 386 (11.3%). Of the 50 fewer tiny predictions, 49 were accounted for by the net decrease in unmatched boxes and one by the decrease in matched predictions. Precision therefore rose even though the number of tiny references recovered fell. Both the recall and F1 intervals included zero. The data leave open the possibility of a small benefit or a loss in these rates across recording sessions.
+
+The intended use determines which errors matter most. For a scout inspecting every alert, the 10–19 pixel predictions warrant particular scrutiny. Fewer alerts may reduce the number of boxes requiring inspection, whereas Wider search may help when missed plants are costly. No setting improved both tiny recall and the number of false positives relative to v1.0 on the test panel. We did not measure review time or the cost of a missed weed in the field.
+
+The original detector benefited modestly from revised thresholds. This control shows that decision rules contributed to the results. Candidate B also differed from A in model size, initial weights, batch size and learning rate. D received extra training as well as added windows, and E had more settings available for selection. The data compare complete systems and do not isolate the causal effect of a larger model, a finer feature grid or a particular training example.
+
 ### When more detections help a scout
 
-The clearest benefit of Detail was the increase in correctly located tiny weeds. A plausible explanation is that resizing a small window preserves more detail around a weed than resizing an entire photograph to a similar input width. The concentration of gains below 80 pixels is consistent with that mechanism. The paired experiment changed two specialists and their decision rules together, so the contribution of any one component remains unresolved.
+In the earlier comparison with Multi-Crop, v1.0 Detail increased the number of correctly located tiny weeds. A plausible explanation is that resizing a small window preserves more detail around a weed than resizing an entire photograph to a similar input width. The concentration of gains below 80 pixels is consistent with that mechanism. The earlier paired experiment changed two specialists and their decision rules together, so the contribution of any one component remains unresolved.
 
 [Steininger et al. (2023), Table 3](https://doi.org/10.1109/WACV56688.2023.00372) also observed a size gradient on CropAndWeed. Their binary YOLOv5l6 model achieved average precision (AP) of 33.0%, 61.1% and 82.4% for small, medium and large instances. Their size bands used box area, and their AP integrated multiple confidence and IoU thresholds across crop and weed classes. Field Scout Pro used the longer side, a single operating point and an enriched image sample. The earlier evaluation also ignored detections overlapping unclassified vegetation. Our scorer retained predictions in unsupported regions. These differences preclude a direct ranking of the two systems.
 
@@ -184,7 +258,9 @@ For field inspection, the practical question is how much additional review the e
 
 ### Why counts can conceal localization errors
 
-Only two primary photographs changed total crop count. In case 197 the count rose from five to eight against eight reference crops, while only four crops matched in either edition. In case 032 the count rose from zero to three against zero references. The absolute errors changed by three in opposite directions, leaving the mean unchanged. These cases distinguish total crop counts from the potato suggestions discussed above.
+Standard returned the exact all-weed count on 51 photographs, as did v1.0. Among those exact counts, at least one missed weed was offset by an unmatched prediction on 23 photographs for Standard and 19 for v1.0. A reduction in average counting error can therefore coexist with incorrect locations.
+
+Only two primary photographs changed total crop count between Multi-Crop and v1.0 Detail. In case 197 the count rose from five to eight against eight reference crops, while only four crops matched in either edition. In case 032 the count rose from zero to three against zero references. The absolute errors changed by three in opposite directions, leaving the mean unchanged. These cases distinguish total crop counts from the potato suggestions discussed above.
 
 [Mhango et al. (2021)](https://www.mdpi.com/2072-4292/13/14/2705) reported greater counting difficulty in dense potato stands with merged canopies. Their Faster R-CNN achieved a root mean squared error of 1.59 plants per subimage across 248 aerial test images. The present analysis used mean absolute error in first-ranked potato suggestions on seven positive photographs. Differences in error measure, image footprint and sample selection rule out a numerical performance ranking. The disappearance of the pair-recovery gain at the stricter overlap threshold further limits the evidence for improved separation of crowded potatoes.
 
@@ -204,9 +280,11 @@ A useful next experiment would reserve entire farms and acquisition dates before
 
 ## Evidence and reproduction
 
-[Materials and Methods](materials-and-methods.md) · [Model specifications](model-specifications.md) · [Analysis instructions](../analysis/README.md#results-and-discussion) · [Field data](../data/paired_counts.csv) · [Project overview](../README.md)
+[Materials and Methods](materials-and-methods.md) · [Model specifications](model-specifications.md) · [v1.1 data guide](../data/v11/README.md) · [Earlier analyses](../analysis/README.md#results-and-discussion) · [v1.0 field data](../data/paired_counts.csv) · [Project overview](../README.md)
 
-The public counts support the paired analyses after box matching. The [additional aggregate records](../data/component_results.json) retain the separate evaluation stages and denominators. Repeating the original image-level field evaluation requires the separate kit. The browser comparison uses the [published model files and evaluation code](../scout/README.md#training-and-verification), original benchmark data and the authors' validation outputs. All earlier component scores refer to their respective development stages.
+The [v1.1 public counts](../data/v11/paired.csv) support paired analyses after box matching. The [summary](../data/v11/summary.json) records the validation choices and test outcomes. The [v1.1 analysis script](../analysis/v11.py) recomputes the count-based estimates. Reconstructing which individual weeds changed match status requires the separate annotations and detections.
+
+The [earlier aggregate records](../data/component_results.json) retain the separate evaluation stages and denominators. Repeating the original image-level field evaluation requires the separate kit. The browser comparison uses the [published model files and evaluation code](../scout/README.md#training-and-verification), original benchmark data and the authors' validation outputs. All earlier component scores refer to their respective development stages.
 
 ### References
 

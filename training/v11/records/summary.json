@@ -1,0 +1,19 @@
+{
+  "parent": "73a8d2ac6b7c180968e68304ae9960716210aaf08246c041ef635c0ee16762a5",
+  "train_frames": 2505,
+  "tiles": 20040,
+  "eligible": {
+    "background": 8328,
+    "crop": 1663
+  },
+  "selected": {
+    "background": 420,
+    "crop": 140
+  },
+  "added_labels": {
+    "weed": 1034,
+    "crop": 793,
+    "tiny": 225
+  },
+  "windows": 2711
+}

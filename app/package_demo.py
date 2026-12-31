@@ -4,10 +4,17 @@ import base64
 import csv
 import json
 from pathlib import Path
+import re
+
+if __package__:
+    from .build import V11_COMPONENTS
+else:
+    from build import V11_COMPONENTS
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 REMOTE = "https://github.com/KonlavachMengsuwan/Field-Scout-Pro/blob/main/"
+SITE = "https://konlavachmengsuwan.github.io/Field-Scout-Pro/"
 COMPONENTS = ("ui.html", "styles.css", "assets.json", "labels.json", "settings.json",
               "browser.js", "core.js", "ui.js", "detail.js", "mix.js", "overlap.js", "rows.js")
 PICTURES = ("field", "plants", "leaves", "sem", "pan", "leaf", "hier", "agn",
@@ -30,6 +37,8 @@ def make():
     with (ROOT / "data/paired_counts.csv").open(encoding="utf-8-sig", newline="") as stream:
         rows = [{key: int(n) for key, n in row.items()} for row in csv.DictReader(stream)]
     bundle = {name: content(HERE / name) for name in COMPONENTS}
+    for name in (*V11_COMPONENTS, "detector.json"):
+        bundle["v11/" + name] = content(HERE / "v11" / name)
     data = {"bundle": bundle, "records": rows}
     (HERE / "review-data.js").write_text(script(data), encoding="utf-8", newline="\n")
     if args.standalone:
@@ -40,16 +49,21 @@ def make():
             (ROOT / "figures" / (name + ".jpg")).read_bytes()).decode() for name in PICTURES}
         for name in ("field", "hier"):
             page = page.replace('src="figures/' + name + '.jpg"', "")
-        for name in ("guide.html#credits", "guide.html#methods", "docs/poster.pdf", "guide.html#app"):
-            ref = {"guide.html#credits": "docs/rights.md", "guide.html#methods": "docs/methods.md",
-                   "guide.html#app": "app/README.md"}.get(name, name)
-            page = page.replace('href="' + name + '"', 'href="' + REMOTE + ref + '"')
-        page = page.replace('href="analyze.html"', 'href="https://konlavachmengsuwan.github.io/Field-Scout-Pro/analyze.html"')
-        for name in ("review-data.js", "kit.js", "review.js"):
-            body = script(data) if name == "review-data.js" else content(HERE / name)
+        if 'src="figures/scouting.jpg"' in page:
+            cover = base64.b64encode((ROOT / "figures/scouting.jpg").read_bytes()).decode()
+            page = page.replace('src="figures/scouting.jpg"', 'src="data:image/jpeg;base64,' + cover + '"')
+        # Keep links to the guide, analyzer and downloadable data usable outside the repository.
+        page = re.sub(r'href="((?:(?:guide|analyze)\.html|data/v11/paired\.csv)(?:[#?][^"]*)?)"',
+                      lambda m: 'href="' + SITE + m.group(1) + '"', page)
+        page = page.replace('href="docs/poster.pdf"', 'href="' + REMOTE + 'docs/poster.pdf"')
+        for name in ("app/review-data.js", "app/kit.js", "app/review.js", "v11/data.js", "v11/explore.js"):
+            marker = re.search(r'<script src="' + re.escape(name) + r'(?:\?[^"]*)?"></script>', page)
+            if not marker:
+                raise ValueError(f"Missing script tag in index.html for {name}")
+            body = script(data) if name == "app/review-data.js" else content(ROOT / name)
             if "</script" in body.lower():
                 raise ValueError(f"Unexpected closing script tag in {name}")
-            page = page.replace(f'<script src="app/{name}"></script>', "<script>\n" + body + "\n</script>")
+            page = page.replace(marker.group(0), "<script>\n" + body + "\n</script>")
         args.standalone.write_text(page, encoding="utf-8", newline="\n")
     print(f"Bundled {len(bundle)} source files and {len(rows)} paired records. No model weights.")
 

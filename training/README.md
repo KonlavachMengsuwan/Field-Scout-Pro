@@ -1,5 +1,7 @@
 # Training the two Detail models
 
+For the current release, see [Training the v1.1 tiny weed detector](v11/README.md). It covers all five candidates, the retuned v1.0 control and the locked comparison. The following instructions reproduce the two earlier v1.0 specialists.
+
 The final Field Scout Pro v1.0 experiments asked two questions. Can a closer view recover weeds lost when a full image is resized? Can a model trained on groups of potato plants separate neighboring plants without counting the same plant twice?
 
 This directory contains the project scripts for those experiments, the original training curves and aggregate validation records. **Two checks run directly from this repository.** Training and browser evaluation require the separately held v1.0 Training kit, including earlier checkpoints and licensed field data.

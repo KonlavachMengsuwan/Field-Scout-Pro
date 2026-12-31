@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; img-src blob: data:; connect-src blob:; worker-src blob:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f5ee">
+<title>Field Scout Pro · v1.1 · Tiny weeds</title>
+<style><!--STYLES--></style>
+</head>
+<body>
+<main>
+ <header>
+   <div class="brand">
+    <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" stroke="none" fill="#174d38"/><path fill="#cfe9a5" stroke="none" d="M26 33C13 35 12 25 10 18c13 0 18 6 16 15M29 27c0-12 8-16 17-17-1 13-7 19-17 17"/><path stroke="#eff9e0" stroke-width="2.2" d="M28 42V31l9-12m-9 16-9-9M11 45q17-9 34 0"/></svg>
+    <div><h1>Field Scout Pro</h1><p class="muted">v1.1 · Tiny weeds</p></div>
+   </div>
+   <div class="controls">
+    <span class="lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v3"/></svg>Photos stay on this device</span>
+    <button id="open" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Open photos</button>
+    <input id="files" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/bmp" multiple hidden>
+    <div class="dl">
+      <button id="download" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Export<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div id="menu" hidden>
+       <div class="over">Current photo</div>
+       <button id="png" disabled>Save this view <span>PNG</span></button>
+       <div class="over">All photos</div>
+       <button id="summaryCSV" disabled>Photo summary <span>CSV</span></button>
+       <button id="countCSV" disabled hidden>Crop counts <span>CSV</span></button>
+       <button id="plantCSV" disabled>Individual plants <span>CSV</span></button>
+       <button id="leafCSV" disabled>Individual leaves <span>CSV</span></button>
+       <p id="exportNote" class="muted"></p>
+       <div class="over">Current photo · raw masks</div>
+       <button id="classPNG" disabled>Class IDs <span>PNG</span></button>
+       <button id="cropPNG" disabled hidden>Crop species <span>PNG</span></button>
+       <button id="plantPNG" disabled>Plant IDs <span>PNG</span></button>
+       <button id="leafPNG" disabled>Leaf IDs <span>PNG</span></button>
+       <p class="muted">16-bit label maps can look black in a photo viewer.</p>
+      </div>
+    </div>
+   </div>
+ </header>
+ <div id="notice" role="alert" hidden><span id="message"></span><button class="flat" id="dismiss" aria-label="Dismiss message">✕</button></div>
+ <div class="panel">
+  <div class="modes">
+   <nav class="group-holder" aria-label="Analysis views">
+    <div class="group"><div class="over">Detect</div>
+     <button data-view="plants" aria-pressed="false"><span>01</span>Plant detection</button>
+     <button data-view="leaves" aria-pressed="false"><span>02</span>Leaf detection</button>
+    </div>
+    <div class="group"><div class="over">Segment</div>
+     <button data-view="sem" aria-pressed="false" aria-label="Semantic segmentation"><span>03</span>Semantic</button>
+     <button data-view="pan" aria-pressed="false" aria-label="Panoptic segmentation"><span>04</span>Panoptic</button>
+     <button data-view="leaf" aria-pressed="false" aria-label="Leaf instance segmentation"><span>05</span>Leaf instances</button>
+    </div>
+    <div class="group"><div class="over">Link leaves to plants</div>
+     <button data-view="hier" aria-pressed="true" aria-label="Hierarchical panoptic segmentation"><span>06</span>Hierarchical panoptic</button>
+     <button data-view="agn" aria-pressed="false" aria-label="Hierarchical class-agnostic plant-leaf segmentation"><span>07</span>Class-agnostic hierarchy</button>
+    </div>
+    <div class="weedTools">
+     <div class="scanOptions" role="group" aria-label="Field scan settings">
+     <label class="scanSwitch" title="Changing this setting rescans every field photo in the current batch.">
+      <span>Distant weeds</span>
+      <input id="distantWeeds" type="checkbox" role="switch" aria-label="Distant weeds" aria-describedby="scanHelp" checked>
+      <span id="scanHelp" class="scanHelp">Look for small plants</span>
+     </label>
+     <label class="scanSwitch" title="Check each detection for a crop. Changing this setting rescans the current batch.">
+      <span>Crop check</span>
+      <input id="cropCheck" type="checkbox" role="switch" aria-label="Crop check" aria-describedby="cropHelp" checked>
+      <span id="cropHelp" class="scanHelp">Identify crop species</span>
+     </label>
+     <label class="scanSwitch" title="Scan for eight crops across the full image. Changing this setting rescans every photo.">
+      <span>Crop detector</span>
+      <input id="cropDetector" type="checkbox" role="switch" aria-label="Crop detector" aria-describedby="detectorHelp" checked>
+      <span id="detectorHelp" class="scanHelp">Find and count crops</span>
+     </label>
+     <label class="scanSwitch" title="Check for crops growing close together. Changing this setting rescans every photo.">
+      <span>Overlapping crops</span>
+      <input id="overlap" type="checkbox" role="switch" aria-label="Overlapping crops" aria-describedby="overlapHelp" checked>
+      <span id="overlapHelp" class="scanHelp">Check neighboring crops</span>
+     </label>
+     <label class="scanSwitch" title="Look for tiny weeds in closer views and review potato plants. This takes additional time.">
+      <span>Detail scan</span>
+      <input id="detail" type="checkbox" role="switch" aria-label="Detail scan" aria-describedby="detailHelp" checked>
+      <span id="detailHelp" class="scanHelp">Potatoes &amp; tiny weeds</span>
+     </label>
+     </div>
+     <button id="weedTool" disabled aria-haspopup="dialog" aria-controls="weedDialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18C1 7 11 5 21 3c-1 12-4 18-14 16M3 22 15 10"/></svg>Plant ID &amp; leaves<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6m-10 0h10v10"/></svg></button>
+    </div>
+   </nav>
+   <section class="confidence" aria-label="Minimum confidence">
+    <div class="row"><span>Minimum confidence</span><button id="reset" class="flat" aria-label="Restore defaults" title="Restore defaults"><svg viewBox="0 0 24 24"><path d="M4 5v5h5m-5 0a8 8 0 1 1 1 7"/></svg></button></div>
+    <div class="presets" role="group" aria-label="Confidence presets" id="presets"><button id="balanced" title="Default settings for boxes, outlines and links">Balanced</button><button id="countMode" title="Optimize leaf counts. Extra leaf outlines are possible.">Leaf count</button></div>
+    <div class="sliders">
+     <div><div class="row"><label id="pcLabel" for="pc">Crops</label><output id="pcValue" for="pc"></output></div><input id="pc" type="range" min="8" max="95" step="1"></div>
+     <div><div class="row"><label for="wc">Weeds</label><output id="wcValue" for="wc"></output></div><input id="wc" type="range" min="8" max="95" step="1"></div>
+     <div><div class="row"><label for="lc">Beet leaves</label><output id="lcValue" for="lc"></output></div><input id="lc" type="range" min="8" max="95" step="1"></div>
+    </div>
+    <div id="tinyFilterRow" class="row tinyfilter">
+     <label for="tinyFilter">Tiny weeds</label>
+     <select id="tinyFilter" title="Adjust the tiny weed review for all open photos. No new scan is needed."></select>
+    </div>
+   </section>
+   <p class="reference"><span id="countsHelp"><b>Save a crop count table.</b> Choose Export → Crop counts for estimates by species and photo.</span><span id="singleHelp" hidden><b>Check a single plant.</b> Choose Plant ID &amp; leaves to open a close-up of one crop or weed.</span></p>
+  </div>
+  <section class="view" aria-label="Field photograph">
+   <div class="tools">
+    <div class="filename">
+     <button id="prev" aria-label="Previous photo" hidden><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+     <select id="photo" aria-label="Field photo" disabled><option>No photo selected</option></select>
+     <button id="next" aria-label="Next photo" hidden><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+    <span id="displayStatus" class="status" role="status">Loading on device…</span>
+   </div>
+   <div class="row viewTitle"><h2 id="heading">Plants and their leaves</h2><div class="cropActions"><button id="selectWeed" aria-pressed="false" title="Drag a box around one weed to check its species and leaves" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5M9 12h6m-3-3v6"/></svg><span>Select weed</span></button><label class="compare"><input type="checkbox" id="raw"> Original</label></div></div>
+   <div class="frame"><canvas id="scene" width="1024" height="1024" aria-label="Analyzed image. Choose a plant here or from the inspector."></canvas><div id="cropBox" hidden></div><div id="status" role="status" hidden></div>
+     <div id="welcome">
+      <svg viewBox="0 0 94 60" aria-hidden="true">
+       <g stroke="#174d38" stroke-width="2.2"><path d="M2 19V5h14m62 0h14v14M2 41v14h14m62 0h14V41"/>
+       <path fill="#b9dd86" d="M47 36C32 37 23 30 21 17c15-1 25 6 26 19Z"/>
+       <path fill="#689b60" d="M47 31C47 17 55 9 73 9c-1 14-9 22-26 22Z"/>
+       <path d="m32 25 15 11v17m0-16v-6l15-14M23 51q24-9 48 0"/></g>
+      </svg>
+      <h3>Scan a field photo</h3>
+      <p>Drop up to 24 overhead photos here. Your browser analyzes each photo on this device.</p>
+      <button id="choosePhotos" disabled>Choose photos</button>
+     </div></div>
+   <div class="below">
+    <div class="row"><div class="keys" id="keys"></div><label class="range" for="opacity">Opacity<input type="range" min="0" max="100" step="1" value="70" id="opacity"><output id="opacityValue" for="opacity">70%</output></label></div>
+    <p id="caption" class="caption"></p>
+   </div>
+  </section>
+  <aside class="info" aria-label="Predictions">
+   <section id="stats" hidden>
+    <div class="over">Whole photo</div>
+    <div class="counts" id="counts"></div>
+    <div id="cropTally" hidden></div>
+    <button id="inspectTiny" hidden title="Show the next weed with a box shorter than 30 pixels"></button>
+    <button id="nearbyCrops" hidden title="Review crops with overlapping boxes">
+     <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="12" height="12" rx="2"/><rect x="9" y="9" width="12" height="12" rx="2"/></svg><span>Nearby crops</span><strong id="nearbyCount"></strong><svg class="forward" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+    </button>
+    <details id="comparison" hidden>
+      <summary>Compare counts <span id="countDelta"></span></summary>
+      <div class="measure"><span id="comparedVersion">Multi-Crop Edition</span> <strong id="previousCrops"></strong></div>
+      <div class="measure">This scan <strong id="currentCrops"></strong></div>
+      <div class="measure">New crop boxes <strong id="addedCrops"></strong></div>
+      <p class="muted">Both counts use the same photo and filters. A new box can replace an earlier one. Check each plant before using the total.</p>
+      <button id="inspectAdded" hidden>Inspect new crop →</button>
+    </details>
+    <button id="reviewCrops" class="flat" hidden title="Go to the next uncertain crop name"></button>
+    <p class="muted" id="match"></p>
+    <div class="bar" aria-hidden="true"><span id="cb" class="beet"></span><span id="co" class="otherCrop"></span><span id="cw" class="weed"></span></div>
+    <div id="coverage"></div>
+   </section>
+   <div id="empty">Open a photo to see plant counts and inspect individual predictions.</div>
+   <section id="inspector" hidden>
+    <div><div class="inspectorHead"><label class="over" for="plant">Plant inspector</label><button id="nextCrop" class="flat" title="Inspect the next detected crop in this photo" hidden>Next crop <span aria-hidden="true">→</span></button><button id="nextWeed" class="flat" title="Inspect the next detected weed in this photo" hidden>Next weed <span aria-hidden="true">→</span></button></div><select id="plant"></select></div>
+    <div class="loupe"><canvas id="zoom" width="540" height="540" aria-label="Selected plant"></canvas></div>
+     <div id="nearbyNote" hidden><span>Dashed lines mark nearby crop boxes. Check for duplicate counts.</span><button class="flat" id="neighbor"></button></div>
+    <section id="fieldCrop" hidden aria-live="polite">
+     <div id="cropStatus"></div>
+     <div id="cropLead"><strong id="cropCommon"></strong><strong id="cropScore" title="Crop species score"></strong><em id="cropLatin"></em></div>
+     <p id="cropReason" hidden></p>
+     <details id="cropMore"><summary>Other possible crops</summary><div id="cropAlternatives"></div></details>
+    </section>
+    <div id="plantRead"></div>
+    <div id="leafPicker" hidden><label class="over" for="leafChoice">Leaf inspector</label><select id="leafChoice"></select><div id="leafRead"></div></div>
+    <div id="fieldSpecies" hidden aria-live="polite">
+     <div id="fieldSpeciesStatus"></div>
+     <div id="fieldSpeciesMatch">
+      <strong id="fieldCommon"></strong>
+      <em id="fieldLatin"></em>
+      <div class="reading"><span>Model score</span><strong id="fieldScore"></strong></div>
+      <p class="muted" style="font-size:12px;margin:6px 0 0">Only 12 species are covered. Check uncertain matches with a close-up.</p>
+     </div>
+    </div>
+    <button id="inspectWeed" aria-haspopup="dialog" aria-controls="weedDialog" hidden>Identify weed &amp; leaves</button>
+    <p class="muted" id="tip"></p>
+   </section>
+  </aside>
+ </div>
+ <footer>
+  <span id="hint">Drop up to 24 photos here · Runs offline</span>
+  <button class="flat link" id="about">Field guide &amp; credits</button>
+ </footer>
+</main>
+<dialog id="weedDialog" aria-labelledby="weedTitle">
+ <div class="row dialogtop">
+  <h2 id="weedTitle">Plant ID &amp; leaves</h2>
+  <div class="weedActions">
+   <button id="weedOpen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Open weed photo</button>
+   <button id="cropOpen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Open crop photo</button>
+   <input type="file" id="weedFile" accept="image/jpeg,image/png,image/webp,image/avif,image/bmp" hidden>
+   <input type="file" id="cropFile" accept="image/jpeg,image/png,image/webp,image/avif,image/bmp" hidden>
+  </div>
+  <button id="weedClose">Close</button>
+ </div>
+ <div class="weedGrid">
+  <section class="weedView">
+   <div class="row"><span id="weedSource"></span><span class="muted" id="weedSize"></span><label class="compare"><input type="checkbox" id="weedRaw">Original</label></div>
+   <div class="weedStage"><canvas id="weedScene" aria-label="Close-up weed leaf predictions. Tap a leaf to inspect it."></canvas><div id="weedStatus" role="status">Open a close-up of one crop or weed</div></div>
+   <p id="weedWarning" role="status" hidden></p>
+   <p class="muted weedCaption">Use a close-up of <b>one crop or broadleaf weed</b>. Distant or overlapping plants can give unreliable results.</p>
+  </section>
+  <aside class="weedInspect">
+   <div id="speciesPanel" aria-live="polite">
+    <div class="row"><div class="over" id="speciesHeading">Species</div><span id="speciesStatus"></span></div>
+    <div id="speciesLead" hidden>
+     <div><h3 id="speciesCommon"></h3><em id="speciesLatin"></em></div>
+     <div class="modelScore"><strong id="speciesScore"></strong>Model score</div>
+    </div>
+    <p id="speciesReason" hidden></p>
+    <div id="speciesAlternatives"></div>
+    <p id="speciesNote">The model compares 12 species and may misidentify other plants. Scores rank the suggestions. Even a high score can be wrong.</p>
+   </div>
+   <div class="leafControls">
+    <div><div class="over">Weed leaves</div><div id="weedCount" aria-live="polite">—</div></div>
+    <div><div class="row"><label for="weedLC">Leaf confidence</label><output id="weedLevel" for="weedLC"></output></div>
+    <input id="weedLC" type="range" min="8" max="95" step="1"></div>
+   </div>
+   <div>
+    <label class="over" for="weedChoice">Leaf inspector</label>
+    <select id="weedChoice"></select>
+    <div id="weedPicks"></div>
+    <div id="weedRead" aria-live="polite" class="muted"></div>
+   </div>
+  </aside>
+   <div class="weedDownloads">
+    <button id="speciesCSV">Species CSV</button>
+    <button id="weedCSV">Individual leaves CSV</button>
+    <button id="weedPNG">Overlay PNG</button>
+    <button id="weedMask">ID mask PNG</button>
+    <p class="muted" id="closeupNote">Close-up results are separate from field totals. The 16-bit mask can look black. Its IDs match the leaf table.</p>
+   </div>
+ </div>
+</dialog>
+<dialog id="details" aria-labelledby="dialogTitle">
+ <div class="row dialogtop"><h2 id="dialogTitle">Field Scout Pro v1.1</h2><form method="dialog"><button>Close</button></form></div>
+ <div id="aboutText">
+  <div class="study"><h3>Tiny weed review · Model B</h3><p>YOLO11s-seg. Each close view of the field covers up to 608 × 608 pixels. Duplicate detections from overlapping views are combined before counting.</p><p>On 224 held-out field photos, Standard found <b>254 of 432</b> annotated weeds under 30 pixels. It produced <b>386</b> unmatched tiny boxes. The v1.0 totals were 261 found and 435 unmatched.</p>
+        <p>These are pooled counts for this test set. Precision was 43.2% among predicted tiny weed boxes. Accuracy varies with the field, camera and crop stage. See the accompanying comparison report for the full results.</p></div>
+  <p>Keep <b>Detail scan</b> on to use the new detector. Start with <b>Standard</b>. The <b>Tiny weeds</b> menu changes which candidates the app keeps across open photos. Switching filters reuses the same scan. Choose <b>Balanced</b> to restore the defaults.</p>
+  <p>Inspect highlighted weeds against the photo before using a count. At this scale a box may cover soil, part of a larger plant or a distant seedling. A closer photo can help resolve an uncertain observation.</p>
+  <p>Field CSV files record <b>app_version</b>, <b>tiny_model</b> and <b>tiny_filter</b>. The last two columns read “off” when Detail scan is disabled.</p>
+  <h3>Working with field photos</h3>
+  <p>Open one to 24 overhead photos at a time. Choose views with individual plants and leaves visible. Opening a new batch replaces the current photos. Export first to keep your results.</p>
+  <p><b>Crop detector</b> scans the full photo for eight crops. <b>Crop check</b> reviews individual plants. Under Whole photo, select a crop name to cycle through its plants or use <b>Next crop</b> to see every crop. Choose Review to inspect uncertain names. Counts and scores are estimates. Check the original image for misses and duplicate detections.</p>
+  <p><b>Overlapping crops</b> compares multiple views of crowded plants. Select <b>Nearby crops</b> to step through crop boxes that overlap in the photo. The inspector highlights the selected plant and uses dashed lines for neighboring boxes. Check the original photo for missed plants or two boxes on one plant.</p>
+  <p>A crop is flagged as nearby when its box shares at least 10% of the smaller box with another estimated crop. Each flagged plant contributes once to the nearby count even if several boxes overlap. These plants are already included in the crop total. Overlapping boxes can also occur when leaves are separate.</p>
+  <p>Open <b>Compare counts</b> under Whole photo to see the previous estimate beside this scan. With Detail scan on, it compares against Multi-Crop Edition. With Detail scan off, it compares against Overlap Edition. <b>Inspect new crop</b> steps through additional boxes. The Crop counts CSV includes <b>previous_crops</b> and <b>count_change</b>, the new total minus the previous estimate. Both totals use your current filters.</p>
+  <p><b>Detail scan</b> is on by default. It runs only with the four other field switches on. Turn it off to use the previous Multi-Crop Edition. <b>Inspect tiny weeds</b> steps through weed boxes under 30 pixels on the long side. This refers to the analyzed image, which can be resized to 2,048 pixels along its long side. A small box does not establish a plant’s distance from the camera.</p>
+  <p>The CSV column <b>detail_scan</b> records the setting. In Individual plants, <b>tiny_weed</b> marks predicted weeds below 30 pixels. <b>potato_review</b> marks boxes added or refined by the potato model. Tiny weeds from the extra scan need a closer photo for identification. Potato suggestions can be uncertain, especially when foliage touches.</p>
+  <p>Turn off Overlapping crops to compare with Crop Detector Edition. Turn off Crop detector for Crop ID Edition. Turn off Crop check for the previous Distant weeds scan. Turn off Distant weeds for the faster Standard scan. Distant weeds alone and Standard recognize only sugar beets and weeds. Changing any switch rescans all open photos. Export first to keep the current results.</p>
+  <p>With Crop detector on, the Crops and Weeds sliders filter the proposed plants in each group. In earlier modes, the Beets and Weeds sliders filter the initial predictions. Plant confidence measures detection strength. Crop score estimates whether a plant belongs to either crop group. Some tiny plants may have too little detail for a second check.</p>
+  <p>Filters apply to the entire batch. Raising the minimum confidence removes less certain predictions. Plant and leaf IDs start over in each photo and can change with the filters. Overlapping photos may show the same plant more than once.</p>
+  <p>The field leaf model learned from sugar beet leaves. Some leaves may have no matching beet. Leaf detection and leaf instances include these unlinked predictions. The two hierarchical views show only linked leaves. The class-agnostic view ignores plant classes when making links. Links to species other than sugar beet are experimental.</p>
+  <h3>Plant ID &amp; leaves</h3>
+  <p>Use <b>Open crop photo</b> for a close-up of a single crop or <b>Open weed photo</b> for a single weed. Each compares the photo only with the selected group. Opening a separate photo does not change field totals. Choose Species CSV to save the result and alternatives.</p>
+  <p>With Crop check on, <b>Select plant</b> lets you draw a box around a crop or weed in the field. For a crop, the table lists suggested crop names and leaves the weed name and leaf count blank. For a weed, the app also estimates individual leaves.</p>
+  <p>Open a close-up of one broadleaf weed, or select a weed in a field photo and choose <b>Identify weed &amp; leaves</b>. The tool includes a small margin around the plant. Nearby leaves may also be counted. Weed leaf estimates and downloads stay separate from the field tables.</p>
+  <p>The species models compare eight crop names and 12 weed names. Plants outside these lists can get high scores for a wrong name. Check the original image and the alternative names before relying on a suggestion.</p>
+  <p>The species CSV records one result even if the leaf model finds no leaves. It includes alternatives, uncertainty and model scores from zero to one. Changing the leaf confidence filter leaves the species result unchanged.</p>
+  <p>Leaf boxes and mask IDs use the close-up image. For a weed selected in a field photo, add the CSV crop offsets to the box coordinates to locate the leaf in the resized field image.</p>
+  <h3>Reading the exports</h3>
+  <p><b>Crop counts</b> exports one row per photo. Each crop is counted under its first suggested name or under <b>unidentified</b>. The <b>uncertain</b> column shows how many named crops have an uncertain suggestion. These are already included in the species counts and <b>total_crops</b>. Failed photos have blank counts. Crop counts are available with Crop check on in all views except class-agnostic hierarchy.</p>
+  <p>The <b>scan_mode</b> column shows <b>overlap</b> when Overlapping crops is on and <b>detector</b> when the Crop detector runs without it. In the plant table, <b>crop_detector</b> marks detections that used the dedicated crop model. Manual checks do not change the automatic counts.</p>
+  <p>In overlap mode, <b>overlap_model</b> shows whether a specialist helped identify that plant, and <b>nearby_crop</b> flags crop boxes overlapping another crop box. Both fields stay blank for weeds. In Crop counts, <b>nearby_crops</b> gives the number of flagged plants in each photo.</p>
+  <p>Image dimensions, boxes and visible pixel counts use the analysis image. The longest side is limited to 2,048 pixels with Distant weeds and 1,280 pixels for standard scans and separate close-ups. The scan_mode column records which setting produced each result. Box coordinates start at the top left. The right and bottom bounds are exclusive. Cover is the percentage of image pixels. Background includes soil and anything missed by the model.</p>
+  <p>With Crop check on and Crop detector off, <b>scan_mode</b> is <b>checked</b>. The plant table records the initial label where available in <b>prior_class</b> and the broad mask category in <b>class</b>. The score in <b>crop_probability</b> estimates whether the plant is a crop. <b>crop_common</b> and <b>crop_latin</b> give its suggested species. <b>crop_score</b> ranks that species among the eight choices. These decisions can disagree. The mask category determines eligibility for beet leaf counts. Separate crop photos use <b>crop-close-up</b>.</p>
+  <p>The plant table leaves the leaf count blank for weeds and other crops. Only sugar beets have trained leaf links in the field view. Class-agnostic exports hide classes and leave the count blank for any plant without linked leaves. Unlinked leaves have blank plant IDs in the leaf table. Review predictions before using them for field decisions.</p>
+  <h3>Using raw masks</h3>
+  <p>Each raw mask is a 16-bit grayscale PNG with one integer label per pixel. Low values appear almost black in a photo viewer. Use <b>Save this view</b> for the colored overlay.</p>
+  <p>In the class mask, 0 means background, 1 sugar beet, 2 weed and 3 other crop. Class 3 appears only with Crop check on. In class-agnostic mode, 1 covers all plants. In Crop species, 0 means no crop name. In the plant and leaf masks, each nonzero value is an ID from the corresponding CSV. The leaf mask includes unlinked leaves. Use its table’s plant ID to find the parent.</p>
+  <p>Export masks and tables with the same confidence settings and the same class mode so the IDs match. Opacity, plant selection and the Original switch only affect the display and saved view.</p>
+  <h3>Model scope and credits</h3>
+   <p>Field Scout Pro v1.1 uses YOLO11 segmentation models, DINOv2 and ONNX Runtime Web 1.17.3. The original research used PhenoBench, CropAndWeed and CropAndWeedAndLeaf. The accompanying project documentation describes the training data, validation and limitations. Use the original release assets for noncommercial research.</p>
+   <p>Check detections against the original photograph. A label suggestion can be wrong even at a high score. Treat tiny weed boxes and crowded potato counts as prompts for inspection.</p>
+   <details><summary>Component notices and licenses</summary><!--LICENSES--></details>
+ </div>
+</dialog>
+<div id="drop" hidden>Drop photos to analyze</div>
+<!--RUNTIME-->
+<!--INTERFACE-->
+</body>
+</html>

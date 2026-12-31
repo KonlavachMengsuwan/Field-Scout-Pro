@@ -1,10 +1,12 @@
 # Model specifications and decision rules
 
-*Technical supplement to [Materials and Methods](materials-and-methods.md) for Field Scout Pro v1.0, Detail Edition.*
+*Technical supplement to [Materials and Methods](materials-and-methods.md) for Field Scout Pro v1.1 and v1.0 Detail Edition.*
 
-[Earlier models](#a-earlier-plant-and-leaf-models) · [Detail training](#b-detail-model-training) · [Validation](#c-validation-and-operating-points) · [Inference](#d-inference-and-instance-assembly) · [Public browser models](materials-and-methods.md#semantic-segmentation-in-the-public-analyzer)
+[v1.1 tiny weed review](#e-v11-tiny-weed-review) · [Earlier models](#a-earlier-plant-and-leaf-models) · [Detail training](#b-detail-model-training) · [Validation](#c-validation-and-operating-points) · [Inference](#d-inference-and-instance-assembly) · [Public browser models](materials-and-methods.md#semantic-segmentation-in-the-public-analyzer)
 
 This supplement describes how the offline models were trained and how their outputs became a single plant inventory. Training counts refer to model inputs before online augmentation. A photograph can contribute to several stages or provide multiple training regions, so counts across tables cannot be added to estimate the number of unique field observations. The [runtime inventory](../app/README.md#model-compatibility) lists the eleven exported graphs.
+
+Sections A–D describe the original pipeline. Section E identifies the changes in v1.1. The public photo analyzer has its own models and evaluation.
 
 ## A. Earlier plant and leaf models
 
@@ -230,5 +232,50 @@ We moved an existing potato box halfway toward a matching proposal at most once.
 New weeds required score ≥ 0.32, box area ≥ 225 pixels² and length ≤ 30 pixels. This inclusive admission limit differs from the strict evaluation cutoff of < 30 pixels. New weeds received no automatic name. The duplicate thresholds were IoU ≥ 0.21 for new weeds, ≥ 0.36 for matching potato proposals to crops and ≥ 0.34 for potato replacement of weeds. Each also included IoU ≥ 0.14 with coverage > 0.75.
 
 **Visible support and leaf links.** For both specialists, positive support required a quantized mask value ≥ −3. Potato proposals could initially claim pixels of duplicate weeds marked for removal. After remapping the surviving instances, each new mask required the minimum visible pixel area and an unclaimed fraction of at least 29% for potatoes or 52% for weeds. Surviving plants kept their pixels. We assigned each leaf to the eligible parent with the greatest pixel intersection if this covered at least 45% of the leaf and met the area minimum. We clipped assigned leaves to their parent and retained unassigned leaves with parent ID zero. The class-aware hierarchy admitted beet parents only. The class-agnostic hierarchy admitted any plant, while using the same beet-trained leaf predictions.
+
+## E. v1.1 tiny weed review
+
+The [v1.1 study](materials-and-methods.md#v11-tiny-weed-study) compared five systems on the same field pipeline. The selected detector, **Model B**, replaced the original `tiny.onnx` graph. The ten other graphs retained their original weights. The browser still passes 608-pixel windows to the tiny detector at a side length of 672 pixels and applies potato review before tiny weed review.
+
+### Detection and verification heads
+
+The compact detector A and larger detector B use output strides 8, 16 and 32. For a 672 × 672 input, their three feature maps provide 84² + 42² + 21² = 9,261 locations. Each location supplies four box parameters, two class scores and 32 mask coefficients. A separate tensor contains 32 mask prototypes at 168 × 168 pixels. Both models retain the class order crop, weed.
+
+For C, we upsampled the stride-8 feature map by a factor of two with nearest-neighbor interpolation, concatenated it with the stride-4 backbone features and projected the result with a 1 × 1 convolution. The segmentation head received the original three scales followed by the additional P2 scale. This preserved the prototype resolution and increased the total to 37,485 locations. D used the same architecture after additional hard-negative training.
+
+System E paired D with a separate patch verifier. For each proposal left after duplicate suppression, the verifier received a 48 × 48 RGB square spanning twice the longer box side. It transformed each channel value *x* in [0, 1] to 4(*x* − 0.4). Seven 3 × 3 convolution blocks with batch normalization and ReLU had 16, 24, 32, 32, 48, 64 and 80 output channels and strides 2, 1, 2, 1, 2, 1 and 2. A flattened 80 × 3 × 3 feature map fed a dropout layer (0.20) and a three-way classifier for background, crop and weed. The network had 110,323 trainable parameters.
+
+The [score adjustment](../app/v11/detail.js) for E multiplied the detector's weed odds by [*p*/(1 − *p*)]<sup>λ</sup>, where *p* was the verifier weed score clipped to [0.05, 0.95]. Candidates were then sorted by adjusted score. This could change the order and acceptance of proposals. A weed absent from D’s proposals could not be recovered by verification. The deployed B model skips this step.
+
+### Validation settings
+
+Each detector used the eight admission thresholds 0.20, 0.26, 0.32, 0.38, 0.44, 0.50, 0.56 and 0.62, crossed with five matched-pair thresholds (off, 0.15, 0.25, 0.35 and 0.45), three minimum areas (144, 225 and 289 px²) and two blending fractions (0.75 and 1). E additionally evaluated λ = 0.25, 0.55 and 1. The table shows the retained settings under the [validation selection rule](materials-and-methods.md#v11-tiny-weed-study). The score in the last column uses β = 1.25. Selection first compared eligibility tiers, then scores within a tier.
+
+| System | New box | Matched pair | Min. area (px²) | λ | Tier | Validation F<sub>1.25</sub> |
+|---|---:|---:|---:|---:|---:|---:|
+| v1.0 retuned control | 0.32 | 0.15 | 225 | — | 2 | 0.4425 |
+| A | 0.38 | 0.25 | 225 | — | 1 | 0.4396 |
+| **B** | **0.32** | **0.25** | **225** | **—** | **3** | **0.4514** |
+| C | 0.26 | 0.25 | 225 | — | 3 | 0.4486 |
+| D | 0.20 | Off | 289 | — | 2 | 0.4416 |
+| E | 0.32 | 0.15 | 289 | 0.25 | 1 | 0.4478 |
+
+All retained settings used a blending fraction of 1, an unmatched prior score floor of 0.72 and a maximum new box length of 30 px. The control changed the original detector’s operating point and was excluded from the competition among A–E.
+
+### Model B in the application
+
+The [three settings](../app/v11/settings.json) reuse the same proposals. The thresholds below apply at the default Weeds slider of 32%.
+
+| Menu choice | CSV value | New box threshold | Matched pair threshold | Min. new area (px²) |
+|---|---|---:|---:|---:|
+| Standard | `standard` | 0.32 | 0.25 | 225 |
+| Fewer alerts | `strict` | 0.44 | 0.25 | 144 |
+| Wider search | `wide` | 0.26 | 0.15 | 225 |
+
+For each existing weed shorter than 42 pixels, the reviewer selected the best unused specialist proposal with IoU > 0.19. If **both** boxes were shorter than 30 pixels and the existing score was below 0.72, the specialist score had to reach the matched-pair threshold. A failed match consumed the specialist proposal and removed the existing weed. Accepted pairs used the coordinate blending rule in section D. The new-box area rule applied only to additions. Fewer alerts therefore raises the score requirement while allowing some smaller additions. Its output need not be a subset of Standard.
+
+For either threshold *t*, a specialist score *s* was converted to odds *s*/(1 − *s*) × (0.32/0.68) × (1 − *t*)/*t*. The corresponding probability-scale score was compared with the current Weeds slider. The transformation aligns settings with the slider. It does not calibrate the probability that a weed is present.
+
+The [local builder](../app/README.md#build-v11-with-the-model-b-detector) checks the selected Model B file and assembles the v1.1 page. The field CSV records the model and review setting alongside the ordinary confidence filters. The [results](results-and-discussion.md) compare full-photo detections after final mask competition.
 
 [Return to Materials and Methods](materials-and-methods.md) · [Field evaluation](materials-and-methods.md#paired-field-evaluation) · [Training commands](training.md)

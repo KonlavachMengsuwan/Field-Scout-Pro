@@ -1,0 +1,26 @@
+{
+  "source": "distance.pt",
+  "source_sha256": "f1c26a0630f80861555b725c8d78bfab541918c7b0ed879775d739cfac91a42b",
+  "source_parameters": 2842998,
+  "all_source_tensors_transferred": 561,
+  "added_tensors": 51,
+  "p2_parameters": 2968280,
+  "ultralytics": "8.3.228",
+  "torch": "2.8.0+cu128",
+  "strides": [
+    8.0,
+    16.0,
+    32.0,
+    4.0
+  ],
+  "prototype_stride": 4,
+  "sources": [
+    16,
+    19,
+    22,
+    25
+  ],
+  "fusion": "Conv+BN+SiLU, 1x1 projection initialized [I, 0.1 I]",
+  "branch_init": "P3 box, class and mask coefficient copies. Class biases reduced by log(4).",
+  "original_yolo11_license": "AGPL-3.0 (https://ultralytics.com/license)"
+}

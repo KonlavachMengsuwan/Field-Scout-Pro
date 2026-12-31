@@ -1,0 +1,26 @@
+{
+  "distinct": {
+    "train": {
+      "name": 2505,
+      "session": 522,
+      "sha256": 2505
+    },
+    "val": {
+      "name": 204,
+      "session": 53,
+      "sha256": 204
+    },
+    "test_including_supplement": {
+      "name": 231,
+      "session": 60,
+      "sha256": 231
+    }
+  },
+  "cross_split_overlap": 0,
+  "checked_detections": {
+    "background": 8328,
+    "crop": 1663
+  },
+  "training_additions": 560,
+  "distinct_photos_in_additions": 539
+}

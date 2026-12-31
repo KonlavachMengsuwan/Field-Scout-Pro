@@ -69,21 +69,40 @@
   el("prev").onclick = () => inspect(el("photo").selectedIndex-1);
   el("next").onclick = () => inspect(el("photo").selectedIndex+1);
   inspect(rows.findIndex(r=>r.photo===197));
-  let localURL;
+  let localURL, verifiedKit, activeVersion;
   const report = s => el("status").textContent=s;
   el("pick").onclick = () => el("kit").click();
-  el("kit").onchange = async () => {
-    const file = el("kit").files[0];
+  el("pick11").onclick = () => el("detector11").click();
+  el("kit").onchange = () => assemble(el("kit"));
+  el("detector11").onchange = () => assemble(el("detector11"));
+  async function assemble(input) {
+    const file = input.files[0];
     if (!file) return;
-    el("pick").disabled = true;
+    const upgrade = input === el("detector11");
+    const kit = upgrade ? verifiedKit : file;
+    el("pick").disabled = el("pick11").disabled = true;
     el("open").hidden = el("save").hidden = true;
-    if(localURL) URL.revokeObjectURL(localURL);
     try {
-      const result = await buildFromKit(file,reviewData.bundle,report);
-      localURL = URL.createObjectURL(result);
-      for(const id of ["open","save"]) { el(id).href=localURL; el(id).hidden=false; }
-      report("Verified. Open the app and choose Open photos. The saved HTML includes the models and runtime. Keep it private.");
-    } catch (e) { report(e.message || "Unable to open the kit."); }
-    finally { el("pick").disabled=false; el("kit").value=""; }
-  };
+      const result = await buildFromKit(kit,reviewData.bundle,report,upgrade ? file : null);
+      const next = URL.createObjectURL(result);
+      if(localURL) URL.revokeObjectURL(localURL);
+      localURL = next;
+      verifiedKit = kit;
+      activeVersion = upgrade ? "v1.1" : "v1.0";
+      el("pick11").hidden = upgrade;
+      el("open").textContent = "Open Field Scout Pro " + activeVersion + " ↗";
+      el("save").download = "Field-Scout-Pro-" + activeVersion + ".html";
+      for (const id of ["open","save"]) el(id).href = localURL;
+      report(upgrade ?
+        "Verified v1.1. Open photos with Detail scan on to try Standard, Fewer alerts and Wider search. Keep the saved app private." :
+        "Verified v1.0. Open it now or choose Add v1.1 detector and select Training/trained/B.onnx from v1.1. Keep the saved app private.");
+    } catch (e) {
+      report((e.message || "Unable to open this file.") +
+        (localURL ? " Your verified " + activeVersion + " remains available." : ""));
+    } finally {
+      el("open").hidden = el("save").hidden = !localURL;
+      el("pick").disabled = el("pick11").disabled = false;
+      input.value = "";
+    }
+  }
 })();
