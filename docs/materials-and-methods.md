@@ -6,6 +6,8 @@ The [seven-view browser study](../seven/README.md) describes the separate networ
 
 For the [leaf attachment study](../seven/stem/training.md), we marked 251 projected plant junctions and 868 blade outlines in the WeedsGalore spatial partitions. We fitted two networks to the 190 training plants and selected a decoder on 27 validation plants. The [evaluation protocol](../seven/stem/README.md#evaluation-and-selection) required both class-correct parent and leaf mask matches. Each endpoint had to fall within 10% of the longer reference plant dimension, with a minimum tolerance of three pixels.
 
+For [individual leaf segmentation](../seven/detail/README.md#materials-and-methods), we fitted two plant-scale networks on 750 marked blades and evaluated 48 configurations on 221 validation blades. We froze the selected settings before scoring 288 marked leaves. We subsequently trained a separate box-guided plant model on 5,061 training masks and evaluated it with perturbed reference rectangles. A second panel comprised 122 blades on 29 different plants. The [fitting protocol](../seven/detail/training.md) specifies the crop geometry, objectives, perturbations and optimization schedules.
+
 [v1.1 study](#v11-tiny-weed-study) · [Data](#image-sources-and-annotations) · [Field models](#plant-and-leaf-analysis) · [Field evaluation](#paired-field-evaluation) · [Browser analysis](#semantic-segmentation-in-the-public-analyzer) · [Reproducibility](#reproducibility-and-data-access) · [Technical supplement](model-specifications.md) · [Results and Discussion](results-and-discussion.md)
 
 ## Study design

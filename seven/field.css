@@ -141,3 +141,11 @@ footer p{max-width:1080px;font-size:13px;color:#e3efdf;margin-top:7px}
 .marker.base{background:#ff7566}
 .marker.hub{background:#ffe04b;border-radius:0;transform:rotate(45deg);margin:0 2px}
 #stemInfo{background:#edf5ee;color:#204b37;padding:9px 11px;font-size:13px;border-left:3px solid #437a53;margin:8px 0 12px;line-height:1.55}
+#zoomPlant{background:#154f40;border-color:#154f40;color:white;text-align:left}
+#zoomPlant:hover{background:#0b372e}
+.isolate{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;font-size:13px;color:#294a3d;margin:0 0 11px}
+.isolate span{flex:1 1 155px}
+.isolate button{font-size:14px;padding:6px 10px;min-height:34px}
+#isolate{background:#e5f1d7;border-color:#94b57c}
+#isolate[aria-pressed=true]{color:white;background:#154f40}
+#photo.boxing{touch-action:none;cursor:crosshair}

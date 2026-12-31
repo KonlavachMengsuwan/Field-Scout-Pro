@@ -113,7 +113,7 @@ async function releaseCheck() {
   const sandbox={
     onmessage:null, crypto:webcrypto,
     importScripts(...files) {
-      assert.deepEqual(files,['net.js','decode.js','association/infer.js','stem/predict.js','stem/connect.js']);
+      assert.deepEqual(files,['net.js','decode.js','association/infer.js','stem/predict.js','stem/connect.js','detail/infer.js']);
     },
     SevenNet:require('../net.js'), SevenDecode:require('../decode.js'),
     SevenParent:require('../association/infer.js'),

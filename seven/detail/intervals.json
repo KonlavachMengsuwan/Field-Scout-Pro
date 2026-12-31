@@ -1,0 +1,134 @@
+{
+  "baseline": "previous",
+  "selected": "focus/1/0.32/8/0",
+  "settings": {
+    "model": "focus",
+    "passes": 1,
+    "cut": 0.32,
+    "radius": 8,
+    "shift": 0.82,
+    "refine": false
+  },
+  "photos": 16,
+  "plants": 69,
+  "seed": 8881,
+  "repetitions": 10000,
+  "contrast": "Validation winner minus previous, as fractions. Numerators and denominators follow previous and winner order. F1 and PQ use twice the hits or matched IoU sum over reference plus predicted leaves on complete plants. PriorBoth uses all prior leaves.",
+  "method": "Paired whole-image bootstrap of pooled rates. 95% percentile limits use finite differences only. Revisited field sites may be correlated.",
+  "metrics": {
+    "all": {
+      "photos": 16,
+      "plants": 69,
+      "references": 288,
+      "numerator": [
+        92.0,
+        155.0
+      ],
+      "denominator": [
+        288,
+        288
+      ],
+      "baseline": 0.3194444444444444,
+      "selected": 0.5381944444444444,
+      "difference": 0.21875,
+      "low": 0.16886457869307472,
+      "high": 0.2951392712922173,
+      "valid": 10000
+    },
+    "small": {
+      "photos": 12,
+      "plants": 40,
+      "references": 130,
+      "numerator": [
+        41.0,
+        78.0
+      ],
+      "denominator": [
+        130,
+        130
+      ],
+      "baseline": 0.3153846153846154,
+      "selected": 0.6,
+      "difference": 0.2846153846153846,
+      "low": 0.19834125994074536,
+      "high": 0.41747839539101667,
+      "valid": 10000
+    },
+    "overlap": {
+      "photos": 7,
+      "plants": 12,
+      "references": 30,
+      "numerator": [
+        3.0,
+        2.0
+      ],
+      "denominator": [
+        30,
+        30
+      ],
+      "baseline": 0.1,
+      "selected": 0.06666666666666667,
+      "difference": -0.03333333333333334,
+      "low": -0.18764880952380947,
+      "high": 0.09375,
+      "valid": 9999
+    },
+    "completeF1": {
+      "photos": 9,
+      "plants": 18,
+      "references": 71,
+      "numerator": [
+        50.0,
+        94.0
+      ],
+      "denominator": [
+        113,
+        132
+      ],
+      "baseline": 0.4424778761061947,
+      "selected": 0.7121212121212122,
+      "difference": 0.26964333601501744,
+      "low": 0.1582218681912499,
+      "high": 0.44210705334765477,
+      "valid": 10000
+    },
+    "completePQ": {
+      "photos": 9,
+      "plants": 18,
+      "references": 71,
+      "numerator": [
+        31.2204098,
+        61.04191719999999
+      ],
+      "denominator": [
+        113,
+        132
+      ],
+      "baseline": 0.2762868123893805,
+      "selected": 0.4624387666666666,
+      "difference": 0.1861519542772861,
+      "low": 0.11628299873725112,
+      "high": 0.2963966065418443,
+      "valid": 10000
+    },
+    "priorBoth": {
+      "photos": 15,
+      "plants": 34,
+      "references": 142,
+      "numerator": [
+        45.0,
+        75.0
+      ],
+      "denominator": [
+        142,
+        142
+      ],
+      "baseline": 0.31690140845070425,
+      "selected": 0.528169014084507,
+      "difference": 0.21126760563380276,
+      "low": 0.12799999999999997,
+      "high": 0.30000000000000004,
+      "valid": 10000
+    }
+  }
+}

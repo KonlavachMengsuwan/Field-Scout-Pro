@@ -2,7 +2,9 @@
 
 [Open the browser tool](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) · [Page source](../field.html) · [Training code](train.py) · [Evaluation code](evaluate.cjs) · [Credits and reuse](SOURCES.md)
 
-**Stem links** is now the default for maize and weeds. It uses the updated masks and adds an estimated leaf base and shared plant junction. See the [interactive example and test results](stem/README.md) and [annotation and training protocol](stem/training.md).
+**Leaf detail** is the default for maize and weeds. It adds a model for small leaves and an optional **Isolate plant** tool. Read the [paired mask study](detail/README.md) and [training protocol](detail/training.md).
+
+Choose **Stem links** for the previous release. It uses the updated masks and adds an estimated leaf base and shared plant junction. See the [interactive example and test results](stem/README.md) and [annotation and training protocol](stem/training.md).
 
 **Updated leaf matching.** [Open the paired comparison and experiment plan](association/README.md) for the new weights and field results. Choose **Original** in the field tool to reproduce the first release described below. The soybean and cotton mode is unchanged.
 

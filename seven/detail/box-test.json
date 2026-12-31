@@ -1,0 +1,3166 @@
+{
+  "assisted": {
+    "config": {
+      "passes": 4,
+      "cut": 0.65
+    },
+    "meanPlantIoU": 0.7145392,
+    "matchedPlants": 66,
+    "leaves": {
+      "all": {
+        "n": 288,
+        "hits": 178,
+        "sumIoU": 114.6471421
+      },
+      "prior": {
+        "n": 142,
+        "hits": 87,
+        "sumIoU": 54.7817408
+      },
+      "both": 75,
+      "small": {
+        "n": 130,
+        "hits": 97,
+        "sumIoU": 63.080536
+      },
+      "overlap": {
+        "n": 30,
+        "hits": 6,
+        "sumIoU": 3.6678019
+      },
+      "maize": {
+        "n": 117,
+        "hits": 56,
+        "sumIoU": 35.2233582
+      },
+      "weed": {
+        "n": 171,
+        "hits": 122,
+        "sumIoU": 79.423784
+      },
+      "complete": {
+        "n": 71,
+        "hits": 57,
+        "sumIoU": 37.8937804,
+        "predicted": 71,
+        "plants": 18,
+        "f1": 0.8028169,
+        "pq": 0.5337152
+      }
+    }
+  },
+  "rows": [
+    {
+      "file": "2023-06-15_0735",
+      "id": 74,
+      "cls": 1,
+      "extra": true,
+      "complete": false,
+      "parent": 0,
+      "predicted": 0,
+      "leaves": [
+        {
+          "area": 2192,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 1978,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 2173,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 2368,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 1589,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 2341,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        308,
+        177,
+        600,
+        425
+      ],
+      "plantIoU": 0.3399507
+    },
+    {
+      "file": "2023-06-15_0735",
+      "id": 81,
+      "cls": 1,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 6,
+      "leaves": [
+        {
+          "area": 2602,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 745,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 1282,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 1381,
+          "overlap": true,
+          "match": 4,
+          "iou": 0.5554913
+        },
+        {
+          "area": 540,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        94,
+        146,
+        327,
+        295
+      ],
+      "plantIoU": 0.5196228
+    },
+    {
+      "file": "2023-06-15_0735",
+      "id": 17,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 133,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 538,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.7873754
+        },
+        {
+          "area": 141,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 322,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 212,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        520,
+        329,
+        595,
+        383
+      ],
+      "plantIoU": 0.6437126
+    },
+    {
+      "file": "2023-06-06_0736",
+      "id": 40,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 0,
+      "predicted": 0,
+      "leaves": [
+        {
+          "area": 794,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 498,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 1136,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 203,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 376,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        258,
+        387,
+        408,
+        491
+      ],
+      "plantIoU": 0.4942779
+    },
+    {
+      "file": "2023-06-06_0736",
+      "id": 39,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 397,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.573508,
+          "both": true
+        },
+        {
+          "area": 513,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6174377,
+          "both": true
+        },
+        {
+          "area": 932,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 269,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.6742671,
+          "both": false
+        },
+        {
+          "area": 148,
+          "overlap": null,
+          "match": 5,
+          "iou": 0.6234568,
+          "both": true
+        }
+      ],
+      "box": [
+        346,
+        386,
+        490,
+        505
+      ],
+      "plantIoU": 0.6541682
+    },
+    {
+      "file": "2023-06-06_0736",
+      "id": 64,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 37,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.5737705
+        },
+        {
+          "area": 66,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.5444444
+        },
+        {
+          "area": 92,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.7809524
+        },
+        {
+          "area": 97,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.8431373
+        }
+      ],
+      "box": [
+        306,
+        111,
+        326,
+        137
+      ],
+      "plantIoU": 0.8035191
+    },
+    {
+      "file": "2023-06-06_0736",
+      "id": 52,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 70,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6989247
+        },
+        {
+          "area": 54,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.630137
+        },
+        {
+          "area": 60,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.765625
+        },
+        {
+          "area": 88,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.8269231
+        }
+      ],
+      "box": [
+        480,
+        232,
+        500,
+        256
+      ],
+      "plantIoU": 0.8333333
+    },
+    {
+      "file": "2023-06-06_0736",
+      "id": 24,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 126,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.6411765
+        },
+        {
+          "area": 105,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6455696
+        },
+        {
+          "area": 160,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.7552083
+        }
+      ],
+      "box": [
+        102,
+        568,
+        136,
+        594
+      ],
+      "plantIoU": 0.8546169
+    },
+    {
+      "file": "2023-06-06_0736",
+      "id": 73,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 298,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6337662
+        },
+        {
+          "area": 319,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.7722222
+        },
+        {
+          "area": 329,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 153,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 171,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        194,
+        41,
+        251,
+        79
+      ],
+      "plantIoU": 0.6886378
+    },
+    {
+      "file": "2023-05-30_0720",
+      "id": 15,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 175,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 174,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5035714,
+          "both": true
+        },
+        {
+          "area": 321,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6833713,
+          "both": true
+        }
+      ],
+      "box": [
+        385,
+        448,
+        496,
+        496
+      ],
+      "plantIoU": 0.6910377
+    },
+    {
+      "file": "2023-05-30_0720",
+      "id": 8,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 68,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 159,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6470588,
+          "both": true
+        },
+        {
+          "area": 75,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.6190476,
+          "both": true
+        },
+        {
+          "area": 204,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        485,
+        76,
+        521,
+        157
+      ],
+      "plantIoU": 0.5375648
+    },
+    {
+      "file": "2023-05-30_0720",
+      "id": 12,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 61,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6588235,
+          "both": true
+        },
+        {
+          "area": 54,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.72,
+          "both": true
+        },
+        {
+          "area": 48,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.5679012,
+          "both": true
+        }
+      ],
+      "box": [
+        473,
+        461,
+        493,
+        483
+      ],
+      "plantIoU": 0.7689076
+    },
+    {
+      "file": "2023-05-30_0720",
+      "id": 32,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 50,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6133333,
+          "both": true
+        },
+        {
+          "area": 43,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6774194,
+          "both": true
+        },
+        {
+          "area": 33,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.6744186,
+          "both": true
+        },
+        {
+          "area": 43,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6491228,
+          "both": true
+        }
+      ],
+      "box": [
+        48,
+        514,
+        66,
+        535
+      ],
+      "plantIoU": 0.737069
+    },
+    {
+      "file": "2023-05-30_0720",
+      "id": 35,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 65,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6122449
+        },
+        {
+          "area": 81,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.7526882
+        },
+        {
+          "area": 66,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6941176
+        },
+        {
+          "area": 64,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.5915493
+        }
+      ],
+      "box": [
+        166,
+        549,
+        188,
+        570
+      ],
+      "plantIoU": 0.8372781
+    },
+    {
+      "file": "2023-05-25_0750",
+      "id": 15,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 100,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.826087,
+          "both": true
+        },
+        {
+          "area": 85,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.7777778,
+          "both": true
+        },
+        {
+          "area": 56,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5066667,
+          "both": true
+        }
+      ],
+      "box": [
+        0,
+        139,
+        32,
+        182
+      ],
+      "plantIoU": 0.7509025
+    },
+    {
+      "file": "2023-06-06_0770",
+      "id": 18,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 892,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.7899008,
+          "both": true
+        },
+        {
+          "area": 460,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5667166,
+          "both": true
+        },
+        {
+          "area": 350,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 1275,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.7860858,
+          "both": true
+        }
+      ],
+      "box": [
+        103,
+        204,
+        196,
+        386
+      ],
+      "plantIoU": 0.7675866
+    },
+    {
+      "file": "2023-06-06_0770",
+      "id": 34,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 8,
+      "leaves": [
+        {
+          "area": 930,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6246472,
+          "both": true
+        },
+        {
+          "area": 388,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.5238095,
+          "both": true
+        },
+        {
+          "area": 288,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 447,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 553,
+          "overlap": null,
+          "match": 7,
+          "iou": 0.5319149,
+          "both": true
+        }
+      ],
+      "box": [
+        287,
+        254,
+        444,
+        377
+      ],
+      "plantIoU": 0.572973
+    },
+    {
+      "file": "2023-06-06_0770",
+      "id": 1,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 154,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 198,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 141,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 183,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 141,
+          "overlap": null,
+          "match": 5,
+          "iou": 0.6012658,
+          "both": true
+        }
+      ],
+      "box": [
+        67,
+        32,
+        103,
+        78
+      ],
+      "plantIoU": 0.8687231
+    },
+    {
+      "file": "2023-06-06_0770",
+      "id": 23,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 6,
+      "leaves": [
+        {
+          "area": 234,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.612069,
+          "both": true
+        },
+        {
+          "area": 200,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5412088,
+          "both": true
+        },
+        {
+          "area": 193,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6959707,
+          "both": true
+        },
+        {
+          "area": 149,
+          "overlap": null,
+          "match": 5,
+          "iou": 0.6630435,
+          "both": true
+        },
+        {
+          "area": 159,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        54,
+        417,
+        106,
+        461
+      ],
+      "plantIoU": 0.8973666
+    },
+    {
+      "file": "2023-06-06_0770",
+      "id": 10,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 105,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.7936508
+        },
+        {
+          "area": 74,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.8089888
+        },
+        {
+          "area": 108,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.5597826
+        }
+      ],
+      "box": [
+        509,
+        119,
+        538,
+        145
+      ],
+      "plantIoU": 0.8397129
+    },
+    {
+      "file": "2023-06-06_0770",
+      "id": 38,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 88,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.7924528
+        },
+        {
+          "area": 88,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.745098
+        },
+        {
+          "area": 69,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6153846
+        },
+        {
+          "area": 62,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.7333333
+        }
+      ],
+      "box": [
+        560,
+        318,
+        586,
+        340
+      ],
+      "plantIoU": 0.8567416
+    },
+    {
+      "file": "2023-06-06_0770",
+      "id": 33,
+      "cls": 1,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 192,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 798,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6083854
+        },
+        {
+          "area": 474,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        273,
+        267,
+        338,
+        404
+      ],
+      "plantIoU": 0.6828132
+    },
+    {
+      "file": "2023-05-30_0750",
+      "id": 22,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 235,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.7948718,
+          "both": true
+        },
+        {
+          "area": 314,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.5783133,
+          "both": true
+        },
+        {
+          "area": 108,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5087719,
+          "both": true
+        },
+        {
+          "area": 184,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6186047,
+          "both": true
+        }
+      ],
+      "box": [
+        344,
+        448,
+        388,
+        538
+      ],
+      "plantIoU": 0.6716867
+    },
+    {
+      "file": "2023-05-30_0750",
+      "id": 9,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 273,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.7645161,
+          "both": true
+        },
+        {
+          "area": 111,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 165,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 129,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        304,
+        146,
+        385,
+        201
+      ],
+      "plantIoU": 0.6619898
+    },
+    {
+      "file": "2023-05-30_0750",
+      "id": 47,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 34,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5,
+          "both": true
+        },
+        {
+          "area": 61,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6567164,
+          "both": true
+        },
+        {
+          "area": 73,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.7564103,
+          "both": false
+        }
+      ],
+      "box": [
+        228,
+        256,
+        248,
+        273
+      ],
+      "plantIoU": 0.7830189
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 68,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 878,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6463298,
+          "both": true
+        },
+        {
+          "area": 367,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6059226,
+          "both": true
+        },
+        {
+          "area": 127,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 458,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 967,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6264808,
+          "both": true
+        }
+      ],
+      "box": [
+        20,
+        372,
+        96,
+        508
+      ],
+      "plantIoU": 0.708169
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 69,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 264,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 1274,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6047314,
+          "both": true
+        },
+        {
+          "area": 285,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 187,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 750,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5748503,
+          "both": true
+        }
+      ],
+      "box": [
+        86,
+        355,
+        172,
+        575
+      ],
+      "plantIoU": 0.7203203
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 41,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 387,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.566719,
+          "both": true
+        },
+        {
+          "area": 438,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6607143,
+          "both": true
+        },
+        {
+          "area": 399,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5564648,
+          "both": true
+        },
+        {
+          "area": 698,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.7092025,
+          "both": true
+        },
+        {
+          "area": 103,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        395,
+        37,
+        467,
+        114
+      ],
+      "plantIoU": 0.8959683
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 36,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 6,
+      "leaves": [
+        {
+          "area": 175,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 306,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6621984,
+          "both": true
+        },
+        {
+          "area": 116,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 246,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5939394,
+          "both": true
+        }
+      ],
+      "box": [
+        360,
+        197,
+        401,
+        248
+      ],
+      "plantIoU": 0.8447924
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 34,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 250,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 368,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5251142,
+          "both": true
+        },
+        {
+          "area": 176,
+          "overlap": null,
+          "match": 5,
+          "iou": 0.5219298,
+          "both": true
+        },
+        {
+          "area": 199,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6199377,
+          "both": true
+        },
+        {
+          "area": 130,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        318,
+        220,
+        361,
+        261
+      ],
+      "plantIoU": 0.8695994
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 14,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 86,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.7567568
+        },
+        {
+          "area": 25,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 128,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.7058824
+        },
+        {
+          "area": 75,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6853933
+        }
+      ],
+      "box": [
+        54,
+        236,
+        83,
+        257
+      ],
+      "plantIoU": 0.8383562
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 16,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 67,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6962025
+        },
+        {
+          "area": 64,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.6428571
+        },
+        {
+          "area": 54,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 39,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 47,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6
+        }
+      ],
+      "box": [
+        207,
+        362,
+        230,
+        383
+      ],
+      "plantIoU": 0.8196203
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 25,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 64,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.7972973
+        },
+        {
+          "area": 30,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 63,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.5333333
+        },
+        {
+          "area": 47,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 44,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        491,
+        396,
+        513,
+        418
+      ],
+      "plantIoU": 0.790625
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 85,
+      "cls": 1,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 934,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6840039
+        },
+        {
+          "area": 225,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 379,
+          "overlap": true,
+          "match": 4,
+          "iou": 0.5505882
+        },
+        {
+          "area": 226,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        500,
+        411,
+        588,
+        500
+      ],
+      "plantIoU": 0.7756286
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 49,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 27,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 101,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 44,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 44,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 112,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6580645
+        }
+      ],
+      "box": [
+        136,
+        86,
+        168,
+        116
+      ],
+      "plantIoU": 0.6813627
+    },
+    {
+      "file": "2023-06-06_0670",
+      "id": 33,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 6,
+      "leaves": [
+        {
+          "area": 159,
+          "overlap": true,
+          "match": 6,
+          "iou": 0.5355191
+        },
+        {
+          "area": 276,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6707617
+        },
+        {
+          "area": 271,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 279,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 272,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        359,
+        277,
+        426,
+        322
+      ],
+      "plantIoU": 0.7321112
+    },
+    {
+      "file": "2023-05-30_0649",
+      "id": 50,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 374,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6117886,
+          "both": true
+        },
+        {
+          "area": 216,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.6069869,
+          "both": true
+        },
+        {
+          "area": 164,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 498,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6022187,
+          "both": true
+        }
+      ],
+      "box": [
+        166,
+        280,
+        244,
+        372
+      ],
+      "plantIoU": 0.6414844
+    },
+    {
+      "file": "2023-05-30_0649",
+      "id": 8,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 48,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.5222222,
+          "both": false
+        },
+        {
+          "area": 66,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6774194,
+          "both": true
+        },
+        {
+          "area": 86,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6759259,
+          "both": false
+        }
+      ],
+      "box": [
+        228,
+        529,
+        251,
+        550
+      ],
+      "plantIoU": 0.7508197
+    },
+    {
+      "file": "2023-05-30_0649",
+      "id": 22,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 72,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.7159091
+        },
+        {
+          "area": 62,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.6966292
+        },
+        {
+          "area": 57,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        111,
+        553,
+        133,
+        575
+      ],
+      "plantIoU": 0.597786
+    },
+    {
+      "file": "2023-05-30_0649",
+      "id": 31,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 39,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 34,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.5483871
+        },
+        {
+          "area": 66,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6206897
+        }
+      ],
+      "box": [
+        352,
+        461,
+        372,
+        477
+      ],
+      "plantIoU": 0.7280335
+    },
+    {
+      "file": "2023-05-30_0649",
+      "id": 67,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 84,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6307692
+        },
+        {
+          "area": 102,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.601626
+        }
+      ],
+      "box": [
+        528,
+        102,
+        547,
+        132
+      ],
+      "plantIoU": 0.5789474
+    },
+    {
+      "file": "2023-05-30_0649",
+      "id": 82,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 32,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 43,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.5909091
+        },
+        {
+          "area": 95,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.7589286
+        }
+      ],
+      "box": [
+        337,
+        504,
+        358,
+        522
+      ],
+      "plantIoU": 0.6734694
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 88,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 442,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 867,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.5569791,
+          "both": true
+        },
+        {
+          "area": 297,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 557,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 224,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        86,
+        24,
+        165,
+        165
+      ],
+      "plantIoU": 0.6569668
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 89,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 348,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 934,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6409884,
+          "both": true
+        },
+        {
+          "area": 247,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5315315,
+          "both": true
+        },
+        {
+          "area": 677,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5836431,
+          "both": true
+        }
+      ],
+      "box": [
+        192,
+        0,
+        275,
+        133
+      ],
+      "plantIoU": 0.7378263
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 49,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 145,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 211,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6245734,
+          "both": false
+        },
+        {
+          "area": 195,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 147,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 305,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.7890173,
+          "both": false
+        }
+      ],
+      "box": [
+        142,
+        70,
+        190,
+        123
+      ],
+      "plantIoU": 0.7881988
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 27,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 63,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 101,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6533333
+        },
+        {
+          "area": 79,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.6229508
+        },
+        {
+          "area": 22,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 102,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.5294118
+        }
+      ],
+      "box": [
+        265,
+        338,
+        298,
+        368
+      ],
+      "plantIoU": 0.7490196
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 41,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 60,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.58
+        },
+        {
+          "area": 56,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.627907
+        },
+        {
+          "area": 46,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.5081967
+        },
+        {
+          "area": 77,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6571429
+        }
+      ],
+      "box": [
+        389,
+        160,
+        414,
+        180
+      ],
+      "plantIoU": 0.754491
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 52,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 48,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6075949
+        },
+        {
+          "area": 46,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.5833333
+        },
+        {
+          "area": 28,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.5483871
+        },
+        {
+          "area": 58,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 38,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        248,
+        19,
+        271,
+        44
+      ],
+      "plantIoU": 0.7366667
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 55,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 74,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.531746
+        },
+        {
+          "area": 69,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.5041322
+        },
+        {
+          "area": 61,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        296,
+        58,
+        325,
+        76
+      ],
+      "plantIoU": 0.6615854
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 68,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 6,
+      "leaves": [
+        {
+          "area": 52,
+          "overlap": true,
+          "match": 4,
+          "iou": 0.630137
+        },
+        {
+          "area": 42,
+          "overlap": false,
+          "match": 5,
+          "iou": 0.7118644
+        },
+        {
+          "area": 50,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6
+        },
+        {
+          "area": 52,
+          "overlap": true,
+          "match": 1,
+          "iou": 0.7246377
+        }
+      ],
+      "box": [
+        470,
+        70,
+        491,
+        97
+      ],
+      "plantIoU": 0.6355932
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 74,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 161,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.647541
+        },
+        {
+          "area": 192,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.7587719
+        },
+        {
+          "area": 260,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.7125
+        },
+        {
+          "area": 70,
+          "overlap": false,
+          "match": 5,
+          "iou": 0.515625
+        },
+        {
+          "area": 274,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        553,
+        89,
+        582,
+        135
+      ],
+      "plantIoU": 0.7512998
+    },
+    {
+      "file": "2023-06-06_0667",
+      "id": 73,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 6,
+      "leaves": [
+        {
+          "area": 99,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 216,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.7777778
+        },
+        {
+          "area": 159,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6127451
+        },
+        {
+          "area": 115,
+          "overlap": true,
+          "match": 2,
+          "iou": 0.6714286
+        }
+      ],
+      "box": [
+        520,
+        141,
+        563,
+        175
+      ],
+      "plantIoU": 0.7888601
+    },
+    {
+      "file": "2023-05-30_0652",
+      "id": 13,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 343,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6240602,
+          "both": true
+        },
+        {
+          "area": 118,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5086705,
+          "both": true
+        },
+        {
+          "area": 227,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        390,
+        300,
+        474,
+        370
+      ],
+      "plantIoU": 0.7033898
+    },
+    {
+      "file": "2023-05-30_0652",
+      "id": 12,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 207,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6222222,
+          "both": true
+        },
+        {
+          "area": 99,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5026738,
+          "both": true
+        },
+        {
+          "area": 233,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        473,
+        278,
+        547,
+        370
+      ],
+      "plantIoU": 0.5567376
+    },
+    {
+      "file": "2023-05-30_0652",
+      "id": 11,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 105,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.740458,
+          "both": false
+        },
+        {
+          "area": 67,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6344086,
+          "both": false
+        },
+        {
+          "area": 86,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5,
+          "both": false
+        }
+      ],
+      "box": [
+        551,
+        359,
+        573,
+        388
+      ],
+      "plantIoU": 0.8095238
+    },
+    {
+      "file": "2023-05-30_0652",
+      "id": 48,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 59,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6666667
+        },
+        {
+          "area": 35,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6034483
+        },
+        {
+          "area": 77,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.7222222
+        }
+      ],
+      "box": [
+        300,
+        569,
+        319,
+        589
+      ],
+      "plantIoU": 0.7837838
+    },
+    {
+      "file": "2023-06-15_0169",
+      "id": 65,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 6,
+      "leaves": [
+        {
+          "area": 1905,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.785076,
+          "both": true
+        },
+        {
+          "area": 1084,
+          "overlap": null,
+          "match": 5,
+          "iou": 0.5384615,
+          "both": true
+        },
+        {
+          "area": 2279,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 1319,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 1101,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        377,
+        276,
+        556,
+        466
+      ],
+      "plantIoU": 0.6133581
+    },
+    {
+      "file": "2023-06-15_0169",
+      "id": 33,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 827,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5789474,
+          "both": true
+        },
+        {
+          "area": 1026,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.7175302,
+          "both": true
+        },
+        {
+          "area": 1922,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.8498789,
+          "both": true
+        },
+        {
+          "area": 528,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 1847,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.6562992,
+          "both": true
+        }
+      ],
+      "box": [
+        87,
+        294,
+        292,
+        493
+      ],
+      "plantIoU": 0.7775092
+    },
+    {
+      "file": "2023-06-15_0169",
+      "id": 63,
+      "cls": 1,
+      "extra": true,
+      "complete": false,
+      "parent": 0,
+      "predicted": 0,
+      "leaves": [
+        {
+          "area": 1550,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 1317,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 812,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 204,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 616,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 112,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        254,
+        304,
+        452,
+        437
+      ],
+      "plantIoU": 0
+    },
+    {
+      "file": "2023-05-25_0170",
+      "id": 4,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 46,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5373134,
+          "both": true
+        },
+        {
+          "area": 79,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 45,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6349206,
+          "both": true
+        }
+      ],
+      "box": [
+        356,
+        326,
+        373,
+        367
+      ],
+      "plantIoU": 0.6007605
+    },
+    {
+      "file": "2023-06-06_0161",
+      "id": 33,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 467,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.6608084,
+          "both": true
+        },
+        {
+          "area": 80,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 387,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.7532189,
+          "both": true
+        },
+        {
+          "area": 146,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.6173469,
+          "both": true
+        },
+        {
+          "area": 221,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.5,
+          "both": true
+        }
+      ],
+      "box": [
+        474,
+        87,
+        573,
+        179
+      ],
+      "plantIoU": 0.785967
+    },
+    {
+      "file": "2023-06-06_0161",
+      "id": 41,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 42,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 32,
+          "overlap": false,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 81,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6979167
+        },
+        {
+          "area": 49,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6216216
+        },
+        {
+          "area": 43,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.537037
+        }
+      ],
+      "box": [
+        370,
+        527,
+        394,
+        548
+      ],
+      "plantIoU": 0.8471761
+    },
+    {
+      "file": "2023-05-30_0044",
+      "id": 10,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 98,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.7024793,
+          "both": true
+        },
+        {
+          "area": 58,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 96,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 77,
+          "overlap": null,
+          "match": 4,
+          "iou": 0.7021277,
+          "both": true
+        }
+      ],
+      "box": [
+        213,
+        152,
+        241,
+        217
+      ],
+      "plantIoU": 0.7363636
+    },
+    {
+      "file": "2023-06-06_0231",
+      "id": 61,
+      "cls": 1,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 3,
+      "leaves": [
+        {
+          "area": 379,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 274,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 125,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 367,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        },
+        {
+          "area": 101,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        211,
+        453,
+        296,
+        570
+      ],
+      "plantIoU": 0.6882821
+    },
+    {
+      "file": "2023-06-06_0231",
+      "id": 46,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 91,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.7807018
+        },
+        {
+          "area": 66,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.5663717
+        },
+        {
+          "area": 82,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.5
+        },
+        {
+          "area": 107,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.8220339
+        }
+      ],
+      "box": [
+        162,
+        317,
+        188,
+        340
+      ],
+      "plantIoU": 0.8333333
+    },
+    {
+      "file": "2023-06-06_0231",
+      "id": 54,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 4,
+      "leaves": [
+        {
+          "area": 101,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6111111
+        },
+        {
+          "area": 91,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.6176471
+        },
+        {
+          "area": 68,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.6632653
+        },
+        {
+          "area": 97,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.6239316
+        }
+      ],
+      "box": [
+        514,
+        4,
+        543,
+        32
+      ],
+      "plantIoU": 0.7160494
+    },
+    {
+      "file": "2023-06-06_0231",
+      "id": 40,
+      "cls": 2,
+      "extra": true,
+      "complete": true,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 34,
+          "overlap": false,
+          "match": 5,
+          "iou": 0.7209302
+        },
+        {
+          "area": 56,
+          "overlap": false,
+          "match": 4,
+          "iou": 0.6341463
+        },
+        {
+          "area": 52,
+          "overlap": false,
+          "match": 3,
+          "iou": 0.7222222
+        },
+        {
+          "area": 38,
+          "overlap": false,
+          "match": 2,
+          "iou": 0.6166667
+        },
+        {
+          "area": 58,
+          "overlap": false,
+          "match": 1,
+          "iou": 0.7037037
+        }
+      ],
+      "box": [
+        295,
+        512,
+        317,
+        535
+      ],
+      "plantIoU": 0.7462236
+    },
+    {
+      "file": "2023-06-06_0231",
+      "id": 43,
+      "cls": 2,
+      "extra": true,
+      "complete": false,
+      "parent": 1,
+      "predicted": 6,
+      "leaves": [
+        {
+          "area": 85,
+          "overlap": false,
+          "match": 6,
+          "iou": 0.6736842
+        },
+        {
+          "area": 101,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 41,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        },
+        {
+          "area": 66,
+          "overlap": true,
+          "match": 0,
+          "iou": 0
+        }
+      ],
+      "box": [
+        153,
+        495,
+        182,
+        532
+      ],
+      "plantIoU": 0.6251748
+    },
+    {
+      "file": "2023-06-06_0166",
+      "id": 76,
+      "cls": 2,
+      "extra": false,
+      "complete": false,
+      "parent": 1,
+      "predicted": 5,
+      "leaves": [
+        {
+          "area": 114,
+          "overlap": null,
+          "match": 3,
+          "iou": 0.5170455,
+          "both": false
+        },
+        {
+          "area": 132,
+          "overlap": null,
+          "match": 2,
+          "iou": 0.6885246,
+          "both": false
+        },
+        {
+          "area": 114,
+          "overlap": null,
+          "match": 1,
+          "iou": 0.5833333,
+          "both": false
+        },
+        {
+          "area": 133,
+          "overlap": null,
+          "match": 0,
+          "iou": 0,
+          "both": false
+        }
+      ],
+      "box": [
+        306,
+        129,
+        339,
+        161
+      ],
+      "plantIoU": 0.8147567
+    }
+  ]
+}

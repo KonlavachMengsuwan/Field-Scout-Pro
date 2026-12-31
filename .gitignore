@@ -17,6 +17,9 @@
 !seven/association/D/leaves.f16
 !seven/stem/B/stem.f16
 !seven/stem/D/stem.f16
+!seven/detail/focus/leaf.f16
+!seven/detail/cross/leaf.f16
+!seven/detail/box/box.f16
 *.engine
 *.safetensors
 *.zip

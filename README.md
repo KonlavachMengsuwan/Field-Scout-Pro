@@ -10,9 +10,15 @@ The seven views cover plant and leaf detection, semantic segmentation, plant pan
 
 Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. The seven-view models use only WeedsGalore and SoyCotton v3. Both datasets and the released browser weights use [CC BY 4.0](seven/SOURCES.md).
 
-**Follow a leaf toward its stem.** The new **Stem links** view draws a white point inside a blade, a coral dot at its estimated visible base and a yellow diamond where leaves appear to meet. Click a plant to isolate its connections. Export coordinates and distances in analysis pixels. The stem itself can be hidden.
+**Separate small leaves.** The new **Leaf detail** mode zooms in on each detected plant. Select **Leaf instances** and use **Zoom to plant** to inspect the outlines. For a crowded plant, choose **Isolate plant** and draw a box around it. **Full photo** restores automatic analysis. Photos stay on your device.
 
-On 15 test photos, the model placed both endpoints within tolerance for **45 of 142** marked leaves, compared with **19 of 142** using mask geometry. Only 52 marked leaves had both a matching leaf and plant mask. Junction error fell for maize and rose for weeds. The AI-assisted reference marks are approximate. **Stem links** preserves the previous plant assignments.
+On the main test panel, automatic matches rose from 92 to **155 of 288** marked blades and from 41 to **78 of 130** small weed blades. Automatic overlap results were mixed (3 to 2 of 30 and 3 to 5 of 39 in a second panel). Simulated user boxes yielded 6/30 and 10/39. These exploratory results come from AI-assisted annotations on one field. An extra segment may represent a false split.
+
+[Before and after images, methods and results](seven/detail/README.md) · [Three training runs](seven/detail/training.md) · [Limits of assisted analysis](seven/detail/README.md#assisted-analysis-and-additional-plants)
+
+**Follow a leaf toward its stem.** The earlier **Stem links** view draws a white point inside a blade, a coral dot at its estimated visible base and a yellow diamond where leaves appear to meet. Click a plant to isolate its connections. Export coordinates and distances in analysis pixels. The stem itself can be hidden.
+
+In the earlier attachment study on 15 test photos, the model placed both endpoints within tolerance for **45 of 142** marked leaves, compared with **19 of 142** using mask geometry. Only 52 marked leaves had both a matching leaf and plant mask. Junction error fell for maize and rose for weeds. The AI-assisted reference marks are approximate. **Stem links** preserves the previous plant assignments.
 
 [See the example and results](seven/stem/README.md) · [How we annotated and trained](seven/stem/training.md) · [Test records](seven/stem/results.json)
 

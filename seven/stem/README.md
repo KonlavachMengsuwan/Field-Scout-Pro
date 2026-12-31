@@ -2,6 +2,8 @@
 
 [Try Stem links](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) · [Annotations and training](training.md) · [Results by plant](results.json) · [Data credits and terms](../SOURCES.md)
 
+The [Leaf detail release](../detail/README.md) retains the attachment estimator and changes the leaf masks. Select **Stem links** for the study described here.
+
 An overhead photograph can show where a blade disappears under other foliage. It can also suggest where the leaves converge. We trained a network to estimate these two positions, the **visible leaf base** and the **projected plant junction**. The intervening stem may be hidden. A straight line between the estimates helps inspect the model’s interpretation of the photograph.
 
 **Both endpoints were within tolerance for 45 of 142 marked leaves (31.7%)**, up from 19 (13.4%) with a geometric rule applied to the same masks. The largest gain was in maize. The network located weed junctions less precisely on average. Only 52 marked leaves had a matching leaf and plant mask, which limited the number of connections either method could recover.

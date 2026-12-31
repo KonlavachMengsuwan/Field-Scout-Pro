@@ -1,0 +1,28 @@
+{
+  "best": {
+    "focus": {
+      "model": "focus",
+      "passes": 1,
+      "cut": 0.32,
+      "radius": 8,
+      "shift": 0.82,
+      "refine": false
+    },
+    "cross": {
+      "model": "cross",
+      "passes": 2,
+      "cut": 0.32,
+      "radius": 8,
+      "shift": 0.94,
+      "refine": true
+    }
+  },
+  "winner": {
+    "model": "focus",
+    "passes": 1,
+    "cut": 0.32,
+    "radius": 8,
+    "shift": 0.82,
+    "refine": false
+  }
+}

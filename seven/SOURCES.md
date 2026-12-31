@@ -1,6 +1,6 @@
 # Data sources, model provenance and reuse
 
-Konlavach Mengsuwan releases the nine model weight files listed below, the accompanying sample photo adaptations, illustrated masks, AI-assisted leaf and junction annotations and derived study data under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
+Konlavach Mengsuwan releases the twelve model weight files listed below, the accompanying sample photo adaptations, illustrated masks, AI-assisted leaf and junction annotations and derived study data under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
 
 | Model file | Training inputs | Intended interpretation |
 |---|---|---|
@@ -13,10 +13,13 @@ Konlavach Mengsuwan releases the nine model weight files listed below, the accom
 | [D](association/D/leaves.f16) | The project’s field leaf checkpoint, scaled training windows and WeedsGalore training masks | Leaf foreground and scale adaptation |
 | [Attachment model B](stem/B/stem.f16) | Plant checkpoint B, fine-tuned on WeedsGalore RGB, plant masks and supplemental junction, blade and base annotations | Projected plant junctions and visible leaf bases |
 | [Attachment model D](stem/D/stem.f16) | Leaf checkpoint D, which descends from the SoyCotton network, fine-tuned on the same WeedsGalore material as attachment model B | Projected plant junctions and visible leaf bases |
+| [Focus](detail/focus/leaf.f16) | D leaf weights, WeedsGalore plant crops and AI-assisted blade masks | Individual visible blades |
+| [Cross](detail/cross/leaf.f16) | Same training material plus synthetic occlusion and loss of image detail | Alternative leaf model for comparison |
+| [Box-guided model](detail/box/box.f16) | B plant weights, WeedsGalore plants and perturbed reference rectangles | One plant within a user-supplied box |
 
 For the [paired comparison](association/README.md), AI assistants added location annotations to WeedsGalore plant masks. The [validation panel](association/validation.json) contains 131 marked locations. Separate [May](association/early.json) and [June](association/late.json) test panels contain 277 new locations. The original plant classes and instance IDs come from Celikkan et al. The new points and within-plant pairings describe visually inferred leaves. They have no expert review. All new annotations and derived reports follow the CC BY 4.0 terms above. The [study protocol](association/methods.md) describes the modifications, selection and evaluation.
 
-The [training procedure](README.md) started the two base networks from independent random initializations. All nine weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
+The [training procedure](README.md) started the two base networks from independent random initializations. All twelve weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
 
 ## WeedsGalore
 
@@ -29,6 +32,8 @@ The [field preparation script](prepare.py) preserves the supplied spatial split 
 **Additional leaf labels.** WeedsGalore provides whole-plant masks. On 11 training tiles an AI assistant traced [120 maize blades](blades.json) on 30 plants and [83 broadleaf weed leaves](broad.json) on 15 plants. For [leaf adaptation](adapt.py), we clipped these outlines to their parent masks. The resulting material comprised 135 plant-centered windows, 192 synthetic scenes with rotated and scaled cutouts, and 64 additional SoyCotton training patches. The outlines lack expert verification. Unmarked plant pixels may contain leaves.
 
 Before viewing predictions, an AI assistant selected [47 leaf landmarks](landmarks.json) on 15 plants in five test tiles. These points were excluded from training. They favor conspicuous plants and support only a qualitative check of parent links.
+
+**Plant-scale leaf records.** AI assistants traced additional visible leaf regions inside the plant masks of Celikkan et al. (2025). New [training](detail/train.json), [validation](detail/val.json), [test](detail/test.json) and [challenge](detail/challenge/test.json) records include partial polygons and visual interpretation of blade locations. Evaluation supplements also indicate apparent overlap and completeness. The [training methods](detail/training.md) describe the adaptations. The [earlier](detail/previous.jpg) and [new](detail/focus.jpg) browser views are cropped screen captures of the RGB maize row example with predicted leaf masks. These adaptations, derived results and the three weights follow the CC BY 4.0 terms above.
 
 **Leaf attachment records.** AI assistants used the RGB images and plant masks of Celikkan et al. to mark projected whorls or rosettes, approximate blade outlines, visible proximal ends and interior points. The [training records](stem/train.json) cover 190 plants. Of these, 167 have 626 marked blades in total and 23 have only a junction marked. Separate [validation](stem/val.json) and [test](stem/test.json) records cover 27 plants with 100 blades and 34 plants with 142 blades, respectively. The [training methods](stem/training.md) document tracing, partitioning and clipping to the source plant masks. The marks are visual estimates without independent anatomical verification. These records, their derived data and both attachment weight files share the CC BY 4.0 terms above.
 

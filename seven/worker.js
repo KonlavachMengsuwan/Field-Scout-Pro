@@ -1,11 +1,15 @@
 /* This worker fetches fixed same-site assets only. Image bytes stay inside the worker. */
 'use strict';
-importScripts('net.js','decode.js','association/infer.js','stem/predict.js','stem/connect.js');
+importScripts('net.js','decode.js','association/infer.js','stem/predict.js','stem/connect.js','detail/infer.js');
 const release={"id":"B/4/broadJoin/D","files":["association/B/parent.f16","association/D/leaves.f16"],"passes":4,"method":"broadJoin"};
 const stemConfig={"localizer":"B/4/peak","strength":0};
 const [stemName,stemPasses,stemMode]=stemConfig.localizer.split('/');
 const connected={...release,id:release.id+'+stem-'+stemConfig.localizer,
   files:[...release.files,'stem/'+stemName+'/stem.f16']};
+const detailConfig={"model":"focus","passes":1,"cut":0.32,"radius":8,"shift":0.82,"refine":false};
+const boxConfig={"passes":4,"cut":0.65};
+const fine={...connected,id:'B/4/broadJoin/'+detailConfig.model+'-'+detailConfig.passes+'+stem-'+stemConfig.localizer,
+  files:[connected.files[0],'detail/'+detailConfig.model+'/leaf.f16',connected.files[2],'detail/box/box.f16']};
 const baseline={id:'field/1/original',files:['field.f16','blade.f16'],passes:1,method:'original'};
 let active=null,loaded=null;
 async function asset(file,hash){
@@ -18,7 +22,7 @@ async function asset(file,hash){
   return bytes;
 }
 async function initialize(kind,profile) {
-  const res=await fetch('models.json?v=3',{credentials:'omit',referrerPolicy:'no-referrer'});
+  const res=await fetch('models.json?v=4',{credentials:'omit',referrerPolicy:'no-referrer'});
   if(!res.ok)throw Error('Model list unavailable');
   const hashes=await res.json();
   const get=name=>asset(name,hashes[name]);
@@ -28,7 +32,7 @@ async function initialize(kind,profile) {
 }
 onmessage=async({data})=>{
   const {kind,w,h,pixels}=data;
-  const profile=data.profile==='stem'?connected:data.profile==='updated'?release:baseline;
+  const profile=data.profile==='detail'?fine:data.profile==='stem'?connected:data.profile==='updated'?release:baseline;
   const key=kind==='field'?profile.id:'soy';
   try{
     if(kind!=='field'&&kind!=='soy')throw Error('Unknown field type');
@@ -40,22 +44,30 @@ onmessage=async({data})=>{
     }
     const field=kind==='field';
     postMessage({status:field?'Finding maize and weeds…':'Separating soybean and cotton leaves…'});
-    let result=field?
+    const assisted=field&&profile===fine&&data.box;
+    let result=assisted?SevenDetail.isolate(loaded[3],pixels,w,h,data.box,boxConfig):field?
       SevenParent.group(SevenParent.predict(loaded[0],pixels,w,h,profile.passes),w,h,profile.method):
       SevenDecode.decode(loaded[0].run(pixels,w,h),w,h,kind);
     let maps;
-    if(field&&profile===connected){
+    if(field&&(profile===connected||profile===fine)){
       postMessage({status:'Estimating visible leaf bases and plant junctions…'});
       maps=StemPredict.predict(loaded[2],pixels,w,h,Number(stemPasses));
       result=StemConnect.reunite(result,maps,w,stemConfig.strength);
     }
     const transfer=[result.semantic.buffer,result.ids.buffer];
     if(field){
-      postMessage({status:'Linking leaves to plants…'});
-      const leaves=SevenDecode.link(result,loaded[1].run(pixels,w,h),w,h);
+      let leaves;
+      if(profile===fine){
+        postMessage({status:'Separating leaves on individual plants…'});
+        const parts=SevenDetail.predict(loaded[1],pixels,w,h,result,detailConfig.passes);
+        leaves=SevenDetail.decode(result,parts,w,h,detailConfig);
+      }else{
+        postMessage({status:'Linking leaves to plants…'});
+        leaves=SevenDecode.link(result,loaded[1].run(pixels,w,h),w,h);
+      }
       if(maps)StemConnect.trace(result,leaves,w,maps,stemMode);
       transfer.push(leaves.ids.buffer);
-      postMessage({result,leaves,pipeline:profile.id},transfer);
+      postMessage({result,leaves,pipeline:profile.id+(assisted?'+box':'')},transfer);
     }else postMessage({result,pipeline:'soy'},transfer);
   }catch(error){
     loaded=null;

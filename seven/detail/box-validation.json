@@ -1,0 +1,452 @@
+[
+  {
+    "config": {
+      "passes": 4,
+      "cut": 0.65
+    },
+    "meanPlantIoU": 0.7204581,
+    "matchedPlants": 49,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 174,
+        "sumIoU": 119.6378492
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 57.1333522
+      },
+      "both": 77,
+      "small": {
+        "n": 110,
+        "hits": 103,
+        "sumIoU": 72.2404613
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.367799
+      },
+      "maize": {
+        "n": 102,
+        "hits": 62,
+        "sumIoU": 40.7980706
+      },
+      "weed": {
+        "n": 119,
+        "hits": 112,
+        "sumIoU": 78.8397786
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.3475694,
+        "predicted": 54,
+        "plants": 15,
+        "f1": 0.8235294,
+        "pq": 0.5772701
+      }
+    }
+  },
+  {
+    "config": {
+      "passes": 4,
+      "cut": 0.5
+    },
+    "meanPlantIoU": 0.7161542,
+    "matchedPlants": 49,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 170,
+        "sumIoU": 116.619245
+      },
+      "prior": {
+        "n": 100,
+        "hits": 84,
+        "sumIoU": 56.2965673
+      },
+      "both": 77,
+      "small": {
+        "n": 110,
+        "hits": 100,
+        "sumIoU": 70.1750332
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.3077547
+      },
+      "maize": {
+        "n": 102,
+        "hits": 61,
+        "sumIoU": 40.0650243
+      },
+      "weed": {
+        "n": 119,
+        "hits": 109,
+        "sumIoU": 76.5542207
+      },
+      "complete": {
+        "n": 65,
+        "hits": 46,
+        "sumIoU": 32.4404982,
+        "predicted": 54,
+        "plants": 15,
+        "f1": 0.7731092,
+        "pq": 0.5452185
+      }
+    }
+  },
+  {
+    "config": {
+      "passes": 2,
+      "cut": 0.65
+    },
+    "meanPlantIoU": 0.7055742,
+    "matchedPlants": 47,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 169,
+        "sumIoU": 116.4384872
+      },
+      "prior": {
+        "n": 100,
+        "hits": 81,
+        "sumIoU": 54.7602674
+      },
+      "both": 73,
+      "small": {
+        "n": 110,
+        "hits": 100,
+        "sumIoU": 70.4712001
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.3638721
+      },
+      "maize": {
+        "n": 102,
+        "hits": 60,
+        "sumIoU": 39.5299019
+      },
+      "weed": {
+        "n": 119,
+        "hits": 109,
+        "sumIoU": 76.9085853
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.330532,
+        "predicted": 54,
+        "plants": 15,
+        "f1": 0.8235294,
+        "pq": 0.5769837
+      }
+    }
+  },
+  {
+    "config": {
+      "passes": 1,
+      "cut": 0.65
+    },
+    "meanPlantIoU": 0.7036495,
+    "matchedPlants": 48,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 173,
+        "sumIoU": 118.5839532
+      },
+      "prior": {
+        "n": 100,
+        "hits": 82,
+        "sumIoU": 54.7181154
+      },
+      "both": 75,
+      "small": {
+        "n": 110,
+        "hits": 99,
+        "sumIoU": 69.9434174
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.2923813
+      },
+      "maize": {
+        "n": 102,
+        "hits": 66,
+        "sumIoU": 42.8628401
+      },
+      "weed": {
+        "n": 119,
+        "hits": 107,
+        "sumIoU": 75.7211131
+      },
+      "complete": {
+        "n": 65,
+        "hits": 50,
+        "sumIoU": 35.2363844,
+        "predicted": 61,
+        "plants": 15,
+        "f1": 0.7936508,
+        "pq": 0.5593077
+      }
+    }
+  },
+  {
+    "config": {
+      "passes": 2,
+      "cut": 0.5
+    },
+    "meanPlantIoU": 0.7013454,
+    "matchedPlants": 48,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 166,
+        "sumIoU": 114.2076184
+      },
+      "prior": {
+        "n": 100,
+        "hits": 79,
+        "sumIoU": 53.1815753
+      },
+      "both": 72,
+      "small": {
+        "n": 110,
+        "hits": 99,
+        "sumIoU": 69.6080464
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.2987634
+      },
+      "maize": {
+        "n": 102,
+        "hits": 60,
+        "sumIoU": 39.339164
+      },
+      "weed": {
+        "n": 119,
+        "hits": 106,
+        "sumIoU": 74.8684543
+      },
+      "complete": {
+        "n": 65,
+        "hits": 47,
+        "sumIoU": 32.9128301,
+        "predicted": 55,
+        "plants": 15,
+        "f1": 0.7833333,
+        "pq": 0.5485472
+      }
+    }
+  },
+  {
+    "config": {
+      "passes": 4,
+      "cut": 0.35
+    },
+    "meanPlantIoU": 0.6998109,
+    "matchedPlants": 49,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 170,
+        "sumIoU": 114.7288254
+      },
+      "prior": {
+        "n": 100,
+        "hits": 85,
+        "sumIoU": 55.5376322
+      },
+      "both": 77,
+      "small": {
+        "n": 110,
+        "hits": 98,
+        "sumIoU": 68.3325326
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.2422853
+      },
+      "maize": {
+        "n": 102,
+        "hits": 63,
+        "sumIoU": 39.9848694
+      },
+      "weed": {
+        "n": 119,
+        "hits": 107,
+        "sumIoU": 74.7439561
+      },
+      "complete": {
+        "n": 65,
+        "hits": 45,
+        "sumIoU": 31.4933955,
+        "predicted": 56,
+        "plants": 15,
+        "f1": 0.7438017,
+        "pq": 0.520552
+      }
+    }
+  },
+  {
+    "config": {
+      "passes": 1,
+      "cut": 0.5
+    },
+    "meanPlantIoU": 0.6954003,
+    "matchedPlants": 49,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 171,
+        "sumIoU": 116.3011619
+      },
+      "prior": {
+        "n": 100,
+        "hits": 82,
+        "sumIoU": 54.158047
+      },
+      "both": 75,
+      "small": {
+        "n": 110,
+        "hits": 99,
+        "sumIoU": 69.2570508
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.2423164
+      },
+      "maize": {
+        "n": 102,
+        "hits": 63,
+        "sumIoU": 40.8011431
+      },
+      "weed": {
+        "n": 119,
+        "hits": 108,
+        "sumIoU": 75.5000188
+      },
+      "complete": {
+        "n": 65,
+        "hits": 49,
+        "sumIoU": 34.0657894,
+        "predicted": 60,
+        "plants": 15,
+        "f1": 0.784,
+        "pq": 0.5450526
+      }
+    }
+  },
+  {
+    "config": {
+      "passes": 2,
+      "cut": 0.35
+    },
+    "meanPlantIoU": 0.6807293,
+    "matchedPlants": 48,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 167,
+        "sumIoU": 112.8229383
+      },
+      "prior": {
+        "n": 100,
+        "hits": 81,
+        "sumIoU": 53.0974171
+      },
+      "both": 73,
+      "small": {
+        "n": 110,
+        "hits": 97,
+        "sumIoU": 67.7791657
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.342462
+      },
+      "maize": {
+        "n": 102,
+        "hits": 62,
+        "sumIoU": 39.3982032
+      },
+      "weed": {
+        "n": 119,
+        "hits": 105,
+        "sumIoU": 73.4247351
+      },
+      "complete": {
+        "n": 65,
+        "hits": 46,
+        "sumIoU": 31.9521846,
+        "predicted": 57,
+        "plants": 15,
+        "f1": 0.7540984,
+        "pq": 0.5238063
+      }
+    }
+  },
+  {
+    "config": {
+      "passes": 1,
+      "cut": 0.35
+    },
+    "meanPlantIoU": 0.6788523,
+    "matchedPlants": 48,
+    "leaves": {
+      "all": {
+        "n": 221,
+        "hits": 167,
+        "sumIoU": 112.0815152
+      },
+      "prior": {
+        "n": 100,
+        "hits": 81,
+        "sumIoU": 52.7901035
+      },
+      "both": 74,
+      "small": {
+        "n": 110,
+        "hits": 98,
+        "sumIoU": 67.9886791
+      },
+      "overlap": {
+        "n": 11,
+        "hits": 2,
+        "sumIoU": 1.2815647
+      },
+      "maize": {
+        "n": 102,
+        "hits": 60,
+        "sumIoU": 37.840539
+      },
+      "weed": {
+        "n": 119,
+        "hits": 107,
+        "sumIoU": 74.2409762
+      },
+      "complete": {
+        "n": 65,
+        "hits": 46,
+        "sumIoU": 31.6153347,
+        "predicted": 57,
+        "plants": 15,
+        "f1": 0.7540984,
+        "pq": 0.5182842
+      }
+    }
+  }
+]
