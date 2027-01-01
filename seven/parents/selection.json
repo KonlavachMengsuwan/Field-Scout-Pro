@@ -1,0 +1,56 @@
+{
+  "id": "B_repair_2",
+  "passed": true,
+  "ids": {
+    "baseline": "B_repair_0",
+    "context": "context_repair_0",
+    "contact": "contact_repair_2",
+    "blend": "B-contact_repair_2",
+    "recovery": "B_recovery_2",
+    "selected": "B_repair_2"
+  },
+  "configs": {
+    "baseline": {
+      "source": "B",
+      "fix": "repair",
+      "post": null
+    },
+    "context": {
+      "source": "context",
+      "fix": "repair",
+      "post": null
+    },
+    "contact": {
+      "source": "contact",
+      "fix": "repair",
+      "post": [
+        2.25,
+        1.5
+      ]
+    },
+    "blend": {
+      "source": "B-contact",
+      "fix": "repair",
+      "post": [
+        2.25,
+        1.5
+      ]
+    },
+    "recovery": {
+      "source": "B",
+      "fix": "recovery",
+      "post": [
+        2.25,
+        1.5
+      ]
+    },
+    "selected": {
+      "source": "B",
+      "fix": "repair",
+      "post": [
+        2.25,
+        1.5
+      ]
+    }
+  }
+}

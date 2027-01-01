@@ -9,9 +9,9 @@ function sample(m,x,y){
   const i=side*(y|0)+(x|0),a=x-(x|0),b=y-(y|0);
   return ((1-a)*m[i]+a*m[i+1])*(1-b)+((1-a)*m[i+side]+a*m[i+1+side])*b;
 }
-function patch(img,w,h,field,p){
+function patch(img,w,h,field,p,span=80){
   const [l,t,r,b]=p.box,cx=(l+r-1)*.5,cy=(t+b-1)*.5;
-  const scale=80/Math.max(r-l,b-t),stride=img.length/(w*h);
+  const scale=span/Math.max(r-l,b-t),stride=img.length/(w*h);
   const rgba=new Uint8Array(4*side*side);
   for(let y=0;y<side;y++)for(let x=0;x<side;x++){
     const u=(x-mid)/scale+cx,v=(y-mid)/scale+cy;
@@ -29,11 +29,11 @@ function patch(img,w,h,field,p){
   }
   return {rgba,cx,cy,scale};
 }
-function candidates(net,img,w,h,field,passes=1){
+function candidates(net,img,w,h,field,passes=1,span=80){
   const out=[];
   const selected=field.list.filter(p=>p.area>=90).sort((a,b)=>b.area-a.area||a.id-b.id).slice(0,64);
   for(const p of selected){
-    const {rgba,cx,cy,scale}=patch(img,w,h,field,p);
+    const {rgba,cx,cy,scale}=patch(img,w,h,field,p,span);
     const maps=rotate.predict(net,rgba,side,side,passes);
     const r=62.9/scale;
     const left=Math.max(0,Math.ceil(cx-r)),top=Math.max(0,Math.ceil(cy-r));

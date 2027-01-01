@@ -6,7 +6,7 @@
 
 ## Try it on a photograph
 
-1. Open a close overhead photo of young maize and weeds, or select **Dense weeds**. Select **Crowded leaves** for this comparison. The [Leaf boundaries study](../overlap/README.md) describes the newer default. Analysis starts automatically and your photo stays on this device.
+1. Open a close overhead photo of young maize and weeds, or select **Dense weeds**. Select **Crowded leaves** for this comparison. The [parent plant study](../parents/README.md) describes the current default. Analysis starts automatically and your photo stays on this device.
 2. Select **Leaf instances**. **Inspect neighbors** visits up to ten areas where predicted plants lie close together. It changes the view only. A close pair can be two plants growing side by side.
 3. Compare **Photo only** with the colored outlines. Select **Fit** for the whole scene. Switch to **Leaf detail** for the earlier automatic result or its optional box tool.
 

@@ -54,7 +54,7 @@
       let best=1,winner=null;
       for(const q of anchors){
         if(p.cls!==q.cls)continue;
-        const radius=Math.min(32,3+Math.sqrt(q.area)*.30)*strength;
+        const radius=Math.min(32,3+Math.sqrt(q.area)*.30)*(Array.isArray(strength)?strength[p.cls-1]:strength);
         const d=near(p,q);
         if(d>radius)continue;
         const between=Math.hypot(p.ix-q.ix,p.iy-q.iy);
@@ -95,7 +95,7 @@
     const field=decoder.decode(maps,w,h,'field',s);
     return s.rejoin?rejoin(field,maps,w,h,s.rejoin):field;
   }
-  const api={predict,group,settings};
+  const api={predict,group,settings,rejoin};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   else scope.SevenParent=api;
 })(globalThis);

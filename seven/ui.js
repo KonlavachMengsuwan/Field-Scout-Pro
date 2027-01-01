@@ -30,8 +30,8 @@
  const pc=(x,n)=>(x*100/n).toFixed(2)+'%';
  let kind='field',source=null,view='hier',data=null,leaves=null,chosen=0,zoom=1,compare=false;
  let pipeline='',region=null,boxing=false,startBox=null;
- let groups=[],groupIndex=0;
- const crowded=()=>isField()&&['overlap','crowd'].includes($('profile').value);
+ let groups=[],groupIndex=0,joined=[],joinIndex=0;
+ const crowded=()=>isField()&&['parents','blend','context','overlap','crowd'].includes($('profile').value);
  // Locate neighboring masks for visual inspection only. The network has
  // already completed segmentation before this list is constructed.
  function neighbors(){
@@ -61,12 +61,24 @@
  }
  function reviewHint(){
    $('crowdTools').hidden=!crowded();
+   $('reviewJoin').hidden=!joined.length||!['parents','blend'].includes($('profile').value);
+   $('reviewJoin').disabled=busy||!data||!joined.length;
+   $('reviewJoin').textContent='Review joins'+(joined.length?' ('+joined.length+')':'');
    $('inspectGroup').disabled=busy||!data||!groups.length;
    $('inspectGroup').textContent='Inspect neighbors';
    $('crowdInfo').textContent=busy?'Automatic analysis · No tracing required.':groups.length?
      'Automatic analysis · Zoom to nearby plant outlines to check the leaves.':
      'No close pairs with visible leaves found. Select an individual plant to inspect it.';
  }
+ $('reviewJoin').onclick=()=>{
+   if(!joined.length||busy||!crowded())return;
+   const obj=joined[joinIndex];
+   view='hier';show();choose(obj.id);$('zoomPlant').click();
+   $('crowdInfo').textContent='Join '+(joinIndex+1)+' of '+joined.length+' · '+obj.sourceMasks+
+     ' masks grouped as plant #'+obj.id+'. Check for merged neighbors with Photo only.';
+   joinIndex=(joinIndex+1)%joined.length;
+   $('reviewJoin').textContent=joined.length>1?'Next join':'Review join';
+ };
  $('inspectGroup').onclick=()=>{
    if(!groups.length||busy||!crowded())return;
    const pair=groups[groupIndex];
@@ -135,7 +147,7 @@
  const objects=()=>leafMode()?leaves:data;
  const setError=s=>{$('error').hidden=!s;$('error').textContent=s;};
  const profileName=()=>$('profile').selectedOptions[0].textContent;
- const tracing=()=>isField()&&['overlap','crowd','detail','stem'].includes($('profile').value)&&['leaves','links','hier'].includes(view);
+ const tracing=()=>isField()&&['parents','blend','context','overlap','crowd','detail','stem'].includes($('profile').value)&&['leaves','links','hier'].includes(view);
  function activeView(){
    $('stemKey').hidden=!tracing();reviewHint();
    $('methodRow').hidden=!isField();
@@ -390,7 +402,7 @@
    const pixels=input.getImageData(0,0,w,h).data;
    $('caption').textContent=(key?examples[key][1]:'Your photo')+' · '+ow+' × '+oh+' px · Analysis grid '+w+' × '+h+' px'+(isField()?' · '+profileName():'');
    if(region)$('caption').textContent+=' · Box-assisted';
-   if(!worker)worker=new Worker('seven/worker.js?v=6');
+   if(!worker)worker=new Worker('seven/worker.js?v=7');
    worker.onerror=()=>failure(seq,'The browser worker could not start. Open the live site in a current browser and try again.');
    worker.onmessage=({data:reply})=>{
      if(seq!==serial)return;
@@ -402,7 +414,10 @@
        for(const p of data.list)p.count=0;
        for(const l of leaves.list)data.list[l.parent-1].count++;
      }
-     if(crowded())groups=neighbors();
+     if(crowded()){
+       groups=neighbors();
+       joined=data.list.filter(p=>p.sourceMasks>1).sort((a,b)=>b.area-a.area);
+     }
      setBusy(false);show();
      if(region&&view==='hier'&&data.list.length){
        choose(1);$('zoomPlant').click();
@@ -419,7 +434,7 @@
    $('detail').textContent='Try a different photo or example.';
  }
  async function load(value,target=kind,box=null){
-   region=box;startBox=null;boxing=false;groups=[];groupIndex=0;
+   region=box;startBox=null;boxing=false;groups=[];groupIndex=0;joined=[];joinIndex=0;
    const seq=++serial;
    const key=typeof value==='string'?value:null;
    if(busy&&worker){worker.terminate();worker=null;}
@@ -534,6 +549,9 @@
    }catch{setError('The export could not be prepared. Please try another format.');}
  };
  $('output').onchange();
+ if(location.hash==='#context')$('profile').value='context';
+ if(location.hash==='#parents')$('profile').value='parents';
+ if(location.hash==='#blend')$('profile').value='blend';
  if(location.hash==='#overlap')$('profile').value='overlap';
  if(location.hash==='#crowd')$('profile').value='crowd';
  load('row');

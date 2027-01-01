@@ -1,6 +1,6 @@
 # Data sources, model provenance and reuse
 
-Konlavach Mengsuwan releases the nineteen model weight files listed below, the accompanying sample photo adaptations, illustrated masks, AI-assisted leaf and junction annotations and derived study data under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
+Konlavach Mengsuwan releases the twenty-two model weight files listed below, the accompanying sample photo adaptations, illustrated masks, AI-assisted leaf and junction annotations and derived study data under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Original photographs and labels retain the credits and CC BY 4.0 terms below. Licenses for software, earlier models, other illustrations and third-party components remain unchanged.
 
 | Model file | Training inputs | Intended interpretation |
 |---|---|---|
@@ -22,11 +22,14 @@ Konlavach Mengsuwan releases the nineteen model weight files listed below, the a
 | [Control](overlap/control/leaf.f16) | Mixed and additional WeedsGalore training views | Matched training budget without PS-Plant |
 | [Transfer](overlap/transfer/leaf.f16) | Mixed, WeedsGalore and PS-Plant November crops | Additional manual leaf supervision |
 | [Boundary](overlap/boundary/leaf.f16) | Same inputs with extra loss on boundaries | Separate touching blades |
-| [Layered](overlap/layered/leaf.f16) | Boundary training recipe with additional synthetic crossings | Default Leaf boundaries model |
+| [Layered](overlap/layered/leaf.f16) | Boundary training recipe with additional synthetic crossings | Leaf network for Leaf boundaries and the three parent comparisons |
+| [Context](parents/context/parent.f16) | B with wider views of WeedsGalore training tiles | Plant context |
+| [Contact](parents/contact/parent.f16) | B with additional supervision near WeedsGalore plant contacts | Second parent predictor in Plant ensemble |
+| [Recovery](parents/recovery/mask.f16) | Repair with WeedsGalore proposals and synthetic missing or borrowed fragments | Wider local correction experiment |
 
 For the [paired comparison](association/README.md), AI assistants added location annotations to WeedsGalore plant masks. The [validation panel](association/validation.json) contains 131 marked locations. Separate [May](association/early.json) and [June](association/late.json) test panels contain 277 new locations. The original plant classes and instance IDs come from Celikkan et al. The new points and within-plant pairings describe visually inferred leaves. They have no expert review. All new annotations and derived reports follow the CC BY 4.0 terms above. The [study protocol](association/methods.md) describes the modifications, selection and evaluation.
 
-The [training procedure](README.md) started the two base networks from independent random initializations. All nineteen weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
+The [training procedure](README.md) started the two base networks from independent random initializations. All twenty-two weight files use parameters learned within this project. Sample images include resized RGB photographs and overlays showing estimated boundaries, IDs and parent links.
 
 ## WeedsGalore
 
@@ -41,6 +44,8 @@ The [field preparation script](prepare.py) preserves the supplied spatial split 
 Before viewing predictions, an AI assistant selected [47 leaf landmarks](landmarks.json) on 15 plants in five test tiles. These points were excluded from training. They favor conspicuous plants and support only a qualitative check of parent links.
 
 **Plant-scale leaf records.** AI assistants traced additional visible leaf regions inside the plant masks of Celikkan et al. (2025). New [training](detail/train.json), [validation](detail/val.json), [test](detail/test.json) and [challenge](detail/challenge/test.json) records include partial polygons and visual interpretation of blade locations. Evaluation supplements also indicate apparent overlap and completeness. The [training methods](detail/training.md) describe the adaptations. The [earlier](detail/previous.jpg) and [new](detail/focus.jpg) browser views are cropped screen captures of the RGB maize row example with predicted leaf masks. These adaptations, derived results and the three weights follow the CC BY 4.0 terms above.
+
+**Parent plant study.** The [field photograph](parents/photo.jpg) and [three comparison views](parents/README.md#inspect-a-plant) are magnified browser captures of the RGB conversion of validation tile `2023-06-15_0956` by Celikkan et al. (2025). Field Scout Pro added plant boundaries and color overlays. The [training code and protocol](parents/training.md) document modifications to training images, use of plant IDs and inherited supervision. The four images, three fitted models and derived evaluation records follow the CC BY 4.0 terms above.
 
 **Crowded foliage.** AI assistants drew additional partial outlines and assigned crossing flags on the evaluation panels using RGB and plant masks from Celikkan et al. (2025). The [training](crowd/train.json), [validation](crowd/val.json) and [test](crowd/test.json) records describe the modifications. The [photo](crowd/photo.jpg), [earlier outlines](crowd/earlier.jpg) and [revised outlines](crowd/automatic.jpg) are cropped browser views of the RGB conversion of validation tile `2023-06-15_0956`. The annotations, views, study data and three weights follow the CC BY 4.0 terms above. See the [training protocol](crowd/training.md) for inherited inputs and updated objectives.
 

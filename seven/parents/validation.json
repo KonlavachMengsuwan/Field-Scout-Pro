@@ -1,0 +1,3390 @@
+{
+  "selection": {
+    "id": "B_repair_2",
+    "passed": true,
+    "ids": {
+      "baseline": "B_repair_0",
+      "context": "context_repair_0",
+      "contact": "contact_repair_2",
+      "blend": "B-contact_repair_2",
+      "recovery": "B_recovery_2",
+      "selected": "B_repair_2"
+    },
+    "configs": {
+      "baseline": {
+        "source": "B",
+        "fix": "repair",
+        "post": null
+      },
+      "context": {
+        "source": "context",
+        "fix": "repair",
+        "post": null
+      },
+      "contact": {
+        "source": "contact",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "blend": {
+        "source": "B-contact",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "recovery": {
+        "source": "B",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "selected": {
+        "source": "B",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1.5
+        ]
+      }
+    }
+  },
+  "scores": {
+    "B_repair_0": {
+      "config": {
+        "source": "B",
+        "fix": "repair",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 187,
+          "sumIoU": 129.4187919
+        },
+        "prior": {
+          "n": 100,
+          "hits": 85,
+          "sumIoU": 58.6063622
+        },
+        "both": 78,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.4588851
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 7.9395164
+        },
+        "maize": {
+          "n": 127,
+          "hits": 71,
+          "sumIoU": 47.2051604
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.2136315
+        },
+        "complete": {
+          "n": 65,
+          "hits": 49,
+          "sumIoU": 35.0758828,
+          "predicted": 66,
+          "plants": 15,
+          "f1": 0.7480916,
+          "pq": 0.5355097
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 32,
+        "crossingParents": {
+          "n": 45,
+          "hits": 26
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 69
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2020,
+        "hit": 1351,
+        "iou": 944.6871296,
+        "tiny": 1494,
+        "tinyHit": 789,
+        "maskF1": 0.6314559,
+        "maskPQ": 0.4415457,
+        "tinyRecall": 0.5281124
+      },
+      "covered": 24,
+      "cover": 0.4373529,
+      "objective": 0.4838384,
+      "eligible": true
+    },
+    "B_repair_1": {
+      "config": {
+        "source": "B",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 192,
+          "sumIoU": 132.1894952
+        },
+        "prior": {
+          "n": 100,
+          "hits": 82,
+          "sumIoU": 56.5423102
+        },
+        "both": 77,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.4588851
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 16,
+          "sumIoU": 9.6415489
+        },
+        "maize": {
+          "n": 127,
+          "hits": 76,
+          "sumIoU": 49.9758637
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.2136315
+        },
+        "complete": {
+          "n": 65,
+          "hits": 50,
+          "sumIoU": 35.6367751,
+          "predicted": 66,
+          "plants": 15,
+          "f1": 0.7633588,
+          "pq": 0.5440729
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 8
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 36,
+        "crossingParents": {
+          "n": 45,
+          "hits": 30
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 72
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1989,
+        "hit": 1354,
+        "iou": 947.1230841,
+        "tiny": 1494,
+        "tinyHit": 789,
+        "maskF1": 0.6374765,
+        "maskPQ": 0.4459148,
+        "tinyRecall": 0.5281124
+      },
+      "covered": 28,
+      "cover": 0.506083,
+      "objective": 0.5306106,
+      "eligible": true
+    },
+    "B_repair_2": {
+      "config": {
+        "source": "B",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 192,
+          "sumIoU": 132.1894952
+        },
+        "prior": {
+          "n": 100,
+          "hits": 82,
+          "sumIoU": 56.5423102
+        },
+        "both": 77,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.4588851
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 16,
+          "sumIoU": 9.6415489
+        },
+        "maize": {
+          "n": 127,
+          "hits": 76,
+          "sumIoU": 49.9758637
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.2136315
+        },
+        "complete": {
+          "n": 65,
+          "hits": 50,
+          "sumIoU": 35.6367751,
+          "predicted": 66,
+          "plants": 15,
+          "f1": 0.7633588,
+          "pq": 0.5440729
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 8
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 36,
+        "crossingParents": {
+          "n": 45,
+          "hits": 30
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 72
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1985,
+        "hit": 1353,
+        "iou": 946.766074,
+        "tiny": 1494,
+        "tinyHit": 789,
+        "maskF1": 0.637606,
+        "maskPQ": 0.4461669,
+        "tinyRecall": 0.5281124
+      },
+      "covered": 28,
+      "cover": 0.506083,
+      "objective": 0.5306484,
+      "eligible": true
+    },
+    "B_repair_3": {
+      "config": {
+        "source": "B",
+        "fix": "repair",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 177,
+          "sumIoU": 122.2425745
+        },
+        "prior": {
+          "n": 100,
+          "hits": 78,
+          "sumIoU": 53.826764
+        },
+        "both": 73,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.4588851
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 7.7892931
+        },
+        "maize": {
+          "n": 127,
+          "hits": 61,
+          "sumIoU": 40.028943
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.2136315
+        },
+        "complete": {
+          "n": 65,
+          "hits": 43,
+          "sumIoU": 30.9131807,
+          "predicted": 56,
+          "plants": 15,
+          "f1": 0.7107438,
+          "pq": 0.5109617
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 33,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1976,
+        "hit": 1343,
+        "iou": 939.7081147,
+        "tiny": 1494,
+        "tinyHit": 789,
+        "maskF1": 0.6342385,
+        "maskPQ": 0.4437819,
+        "tinyRecall": 0.5281124
+      },
+      "covered": 26,
+      "cover": 0.4633601,
+      "objective": 0.4900452,
+      "eligible": false
+    },
+    "B_recovery_0": {
+      "config": {
+        "source": "B",
+        "fix": "recovery",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 183,
+          "sumIoU": 126.7763598
+        },
+        "prior": {
+          "n": 100,
+          "hits": 86,
+          "sumIoU": 58.8921315
+        },
+        "both": 79,
+        "small": {
+          "n": 115,
+          "hits": 97,
+          "sumIoU": 69.053102
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 11,
+          "sumIoU": 6.8499106
+        },
+        "maize": {
+          "n": 127,
+          "hits": 68,
+          "sumIoU": 45.2255997
+        },
+        "weed": {
+          "n": 144,
+          "hits": 115,
+          "sumIoU": 81.5507602
+        },
+        "complete": {
+          "n": 65,
+          "hits": 48,
+          "sumIoU": 34.3197391,
+          "predicted": 68,
+          "plants": 15,
+          "f1": 0.7218045,
+          "pq": 0.5160863
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 3
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 31,
+        "crossingParents": {
+          "n": 45,
+          "hits": 25
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2020,
+        "hit": 1344,
+        "iou": 939.1940913,
+        "tiny": 1494,
+        "tinyHit": 784,
+        "maskF1": 0.6281842,
+        "maskPQ": 0.4389783,
+        "tinyRecall": 0.5247657
+      },
+      "covered": 24,
+      "cover": 0.4145379,
+      "objective": 0.4650128,
+      "eligible": false
+    },
+    "B_recovery_1": {
+      "config": {
+        "source": "B",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 184,
+          "sumIoU": 127.4613497
+        },
+        "prior": {
+          "n": 100,
+          "hits": 83,
+          "sumIoU": 56.8695194
+        },
+        "both": 77,
+        "small": {
+          "n": 115,
+          "hits": 97,
+          "sumIoU": 69.053102
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 8.0924203
+        },
+        "maize": {
+          "n": 127,
+          "hits": 69,
+          "sumIoU": 45.9105895
+        },
+        "weed": {
+          "n": 144,
+          "hits": 115,
+          "sumIoU": 81.5507602
+        },
+        "complete": {
+          "n": 65,
+          "hits": 48,
+          "sumIoU": 34.4100575,
+          "predicted": 68,
+          "plants": 15,
+          "f1": 0.7218045,
+          "pq": 0.5174445
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 34,
+        "crossingParents": {
+          "n": 45,
+          "hits": 28
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1988,
+        "hit": 1347,
+        "iou": 941.5135203,
+        "tiny": 1494,
+        "tinyHit": 784,
+        "maskF1": 0.6343301,
+        "maskPQ": 0.4433782,
+        "tinyRecall": 0.5247657
+      },
+      "covered": 27,
+      "cover": 0.4650245,
+      "objective": 0.4981431,
+      "eligible": true
+    },
+    "B_recovery_2": {
+      "config": {
+        "source": "B",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 184,
+          "sumIoU": 127.4613497
+        },
+        "prior": {
+          "n": 100,
+          "hits": 83,
+          "sumIoU": 56.8695194
+        },
+        "both": 77,
+        "small": {
+          "n": 115,
+          "hits": 97,
+          "sumIoU": 69.053102
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 8.0924203
+        },
+        "maize": {
+          "n": 127,
+          "hits": 69,
+          "sumIoU": 45.9105895
+        },
+        "weed": {
+          "n": 144,
+          "hits": 115,
+          "sumIoU": 81.5507602
+        },
+        "complete": {
+          "n": 65,
+          "hits": 48,
+          "sumIoU": 34.4100575,
+          "predicted": 68,
+          "plants": 15,
+          "f1": 0.7218045,
+          "pq": 0.5174445
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 34,
+        "crossingParents": {
+          "n": 45,
+          "hits": 28
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1984,
+        "hit": 1346,
+        "iou": 941.0801702,
+        "tiny": 1494,
+        "tinyHit": 784,
+        "maskF1": 0.6344568,
+        "maskPQ": 0.4435919,
+        "tinyRecall": 0.5247657
+      },
+      "covered": 27,
+      "cover": 0.4650245,
+      "objective": 0.4981751,
+      "eligible": true
+    },
+    "B_recovery_3": {
+      "config": {
+        "source": "B",
+        "fix": "recovery",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 171,
+          "sumIoU": 118.6539927
+        },
+        "prior": {
+          "n": 100,
+          "hits": 79,
+          "sumIoU": 54.3627457
+        },
+        "both": 73,
+        "small": {
+          "n": 115,
+          "hits": 97,
+          "sumIoU": 69.053102
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.3521442
+        },
+        "maize": {
+          "n": 127,
+          "hits": 56,
+          "sumIoU": 37.1032325
+        },
+        "weed": {
+          "n": 144,
+          "hits": 115,
+          "sumIoU": 81.5507602
+        },
+        "complete": {
+          "n": 65,
+          "hits": 41,
+          "sumIoU": 29.4834235,
+          "predicted": 56,
+          "plants": 15,
+          "f1": 0.677686,
+          "pq": 0.4873293
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 31,
+        "crossingParents": {
+          "n": 45,
+          "hits": 25
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 66
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1977,
+        "hit": 1338,
+        "iou": 935.8790985,
+        "tiny": 1494,
+        "tinyHit": 784,
+        "maskF1": 0.631728,
+        "maskPQ": 0.4418693,
+        "tinyRecall": 0.5247657
+      },
+      "covered": 25,
+      "cover": 0.4239445,
+      "objective": 0.466203,
+      "eligible": false
+    },
+    "context_repair_0": {
+      "config": {
+        "source": "context",
+        "fix": "repair",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 187,
+          "sumIoU": 129.2806092
+        },
+        "prior": {
+          "n": 100,
+          "hits": 86,
+          "sumIoU": 58.9152605
+        },
+        "both": 80,
+        "small": {
+          "n": 115,
+          "hits": 99,
+          "sumIoU": 70.1809381
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.4371634
+        },
+        "maize": {
+          "n": 127,
+          "hits": 70,
+          "sumIoU": 46.3305259
+        },
+        "weed": {
+          "n": 144,
+          "hits": 117,
+          "sumIoU": 82.9500833
+        },
+        "complete": {
+          "n": 65,
+          "hits": 48,
+          "sumIoU": 34.2930054,
+          "predicted": 62,
+          "plants": 15,
+          "f1": 0.7559055,
+          "pq": 0.5400473
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 33,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2065,
+        "hit": 1375,
+        "iou": 962.718522,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6359852,
+        "maskPQ": 0.4452907,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 25,
+      "cover": 0.4438792,
+      "objective": 0.4880691,
+      "eligible": false
+    },
+    "context_repair_1": {
+      "config": {
+        "source": "context",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 185,
+          "sumIoU": 127.6605147
+        },
+        "prior": {
+          "n": 100,
+          "hits": 83,
+          "sumIoU": 56.8403318
+        },
+        "both": 79,
+        "small": {
+          "n": 115,
+          "hits": 99,
+          "sumIoU": 70.1809381
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.2936514
+        },
+        "maize": {
+          "n": 127,
+          "hits": 68,
+          "sumIoU": 44.7104313
+        },
+        "weed": {
+          "n": 144,
+          "hits": 117,
+          "sumIoU": 82.9500833
+        },
+        "complete": {
+          "n": 65,
+          "hits": 47,
+          "sumIoU": 33.626879,
+          "predicted": 57,
+          "plants": 15,
+          "f1": 0.7704918,
+          "pq": 0.5512603
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 31,
+        "crossingParents": {
+          "n": 45,
+          "hits": 26
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 66
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2043,
+        "hit": 1372,
+        "iou": 961.0680894,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6378429,
+        "maskPQ": 0.4468006,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 24,
+      "cover": 0.4216686,
+      "objective": 0.4729052,
+      "eligible": false
+    },
+    "context_repair_2": {
+      "config": {
+        "source": "context",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 185,
+          "sumIoU": 127.6605147
+        },
+        "prior": {
+          "n": 100,
+          "hits": 83,
+          "sumIoU": 56.8403318
+        },
+        "both": 79,
+        "small": {
+          "n": 115,
+          "hits": 99,
+          "sumIoU": 70.1809381
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.2936514
+        },
+        "maize": {
+          "n": 127,
+          "hits": 68,
+          "sumIoU": 44.7104313
+        },
+        "weed": {
+          "n": 144,
+          "hits": 117,
+          "sumIoU": 82.9500833
+        },
+        "complete": {
+          "n": 65,
+          "hits": 47,
+          "sumIoU": 33.626879,
+          "predicted": 57,
+          "plants": 15,
+          "f1": 0.7704918,
+          "pq": 0.5512603
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 31,
+        "crossingParents": {
+          "n": 45,
+          "hits": 26
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 66
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2041,
+        "hit": 1372,
+        "iou": 961.3204736,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6381395,
+        "maskPQ": 0.4471258,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 24,
+      "cover": 0.4216686,
+      "objective": 0.472954,
+      "eligible": false
+    },
+    "context_repair_3": {
+      "config": {
+        "source": "context",
+        "fix": "repair",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 174,
+          "sumIoU": 120.3714489
+        },
+        "prior": {
+          "n": 100,
+          "hits": 81,
+          "sumIoU": 55.7018658
+        },
+        "both": 77,
+        "small": {
+          "n": 115,
+          "hits": 99,
+          "sumIoU": 70.1809381
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 11,
+          "sumIoU": 6.5251092
+        },
+        "maize": {
+          "n": 127,
+          "hits": 57,
+          "sumIoU": 37.4213656
+        },
+        "weed": {
+          "n": 144,
+          "hits": 117,
+          "sumIoU": 82.9500833
+        },
+        "complete": {
+          "n": 65,
+          "hits": 42,
+          "sumIoU": 30.1427518,
+          "predicted": 52,
+          "plants": 15,
+          "f1": 0.7179487,
+          "pq": 0.5152607
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 3
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 28,
+        "crossingParents": {
+          "n": 45,
+          "hits": 23
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 63
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2026,
+        "hit": 1364,
+        "iou": 955.4216661,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6366394,
+        "maskPQ": 0.4459378,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 23,
+      "cover": 0.3947628,
+      "objective": 0.4439262,
+      "eligible": false
+    },
+    "context_recovery_0": {
+      "config": {
+        "source": "context",
+        "fix": "recovery",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 183,
+          "sumIoU": 127.0594843
+        },
+        "prior": {
+          "n": 100,
+          "hits": 85,
+          "sumIoU": 58.3683219
+        },
+        "both": 77,
+        "small": {
+          "n": 115,
+          "hits": 97,
+          "sumIoU": 69.0071288
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 11,
+          "sumIoU": 6.9880911
+        },
+        "maize": {
+          "n": 127,
+          "hits": 69,
+          "sumIoU": 45.8072085
+        },
+        "weed": {
+          "n": 144,
+          "hits": 114,
+          "sumIoU": 81.2522759
+        },
+        "complete": {
+          "n": 65,
+          "hits": 49,
+          "sumIoU": 35.1835074,
+          "predicted": 67,
+          "plants": 15,
+          "f1": 0.7424242,
+          "pq": 0.5330834
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 7
+        },
+        "eligible": 34,
+        "crossingParents": {
+          "n": 45,
+          "hits": 28
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2065,
+        "hit": 1376,
+        "iou": 961.46436,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6364477,
+        "maskPQ": 0.4447106,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 25,
+      "cover": 0.4415706,
+      "objective": 0.4880466,
+      "eligible": false
+    },
+    "context_recovery_1": {
+      "config": {
+        "source": "context",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 180,
+          "sumIoU": 125.0268622
+        },
+        "prior": {
+          "n": 100,
+          "hits": 82,
+          "sumIoU": 56.3424281
+        },
+        "both": 75,
+        "small": {
+          "n": 115,
+          "hits": 97,
+          "sumIoU": 69.0071288
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 11,
+          "sumIoU": 6.8562512
+        },
+        "maize": {
+          "n": 127,
+          "hits": 66,
+          "sumIoU": 43.7745863
+        },
+        "weed": {
+          "n": 144,
+          "hits": 114,
+          "sumIoU": 81.2522759
+        },
+        "complete": {
+          "n": 65,
+          "hits": 48,
+          "sumIoU": 34.5727411,
+          "predicted": 64,
+          "plants": 15,
+          "f1": 0.744186,
+          "pq": 0.5360115
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 7
+        },
+        "eligible": 32,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2044,
+        "hit": 1373,
+        "iou": 959.9505064,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6381594,
+        "maskPQ": 0.4461773,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 24,
+      "cover": 0.4201573,
+      "objective": 0.4726268,
+      "eligible": false
+    },
+    "context_recovery_2": {
+      "config": {
+        "source": "context",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 180,
+          "sumIoU": 125.0268622
+        },
+        "prior": {
+          "n": 100,
+          "hits": 82,
+          "sumIoU": 56.3424281
+        },
+        "both": 75,
+        "small": {
+          "n": 115,
+          "hits": 97,
+          "sumIoU": 69.0071288
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 11,
+          "sumIoU": 6.8562512
+        },
+        "maize": {
+          "n": 127,
+          "hits": 66,
+          "sumIoU": 43.7745863
+        },
+        "weed": {
+          "n": 144,
+          "hits": 114,
+          "sumIoU": 81.2522759
+        },
+        "complete": {
+          "n": 65,
+          "hits": 48,
+          "sumIoU": 34.5727411,
+          "predicted": 64,
+          "plants": 15,
+          "f1": 0.744186,
+          "pq": 0.5360115
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 7
+        },
+        "eligible": 32,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2043,
+        "hit": 1373,
+        "iou": 960.0385514,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6383078,
+        "maskPQ": 0.446322,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 24,
+      "cover": 0.4201573,
+      "objective": 0.4726485,
+      "eligible": false
+    },
+    "context_recovery_3": {
+      "config": {
+        "source": "context",
+        "fix": "recovery",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 170,
+          "sumIoU": 118.2896691
+        },
+        "prior": {
+          "n": 100,
+          "hits": 80,
+          "sumIoU": 55.192931
+        },
+        "both": 73,
+        "small": {
+          "n": 115,
+          "hits": 97,
+          "sumIoU": 69.0071288
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 10,
+          "sumIoU": 6.11002
+        },
+        "maize": {
+          "n": 127,
+          "hits": 56,
+          "sumIoU": 37.0373933
+        },
+        "weed": {
+          "n": 144,
+          "hits": 114,
+          "sumIoU": 81.2522759
+        },
+        "complete": {
+          "n": 65,
+          "hits": 41,
+          "sumIoU": 29.720923,
+          "predicted": 51,
+          "plants": 15,
+          "f1": 0.7068966,
+          "pq": 0.5124297
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 3
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 7
+        },
+        "eligible": 29,
+        "crossingParents": {
+          "n": 45,
+          "hits": 24
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 65
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2030,
+        "hit": 1366,
+        "iou": 955.4630393,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6369783,
+        "maskPQ": 0.4455412,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 24,
+      "cover": 0.3983513,
+      "objective": 0.4448157,
+      "eligible": false
+    },
+    "contact_repair_0": {
+      "config": {
+        "source": "contact",
+        "fix": "repair",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 184,
+          "sumIoU": 126.4394398
+        },
+        "prior": {
+          "n": 100,
+          "hits": 82,
+          "sumIoU": 55.8928139
+        },
+        "both": 76,
+        "small": {
+          "n": 115,
+          "hits": 101,
+          "sumIoU": 71.5467227
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.2935401
+        },
+        "maize": {
+          "n": 127,
+          "hits": 67,
+          "sumIoU": 43.5285371
+        },
+        "weed": {
+          "n": 144,
+          "hits": 117,
+          "sumIoU": 82.9109027
+        },
+        "complete": {
+          "n": 65,
+          "hits": 50,
+          "sumIoU": 35.2663311,
+          "predicted": 64,
+          "plants": 15,
+          "f1": 0.7751938,
+          "pq": 0.5467648
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 6
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 6
+        },
+        "eligible": 27,
+        "crossingParents": {
+          "n": 45,
+          "hits": 24
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 67
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2279,
+        "hit": 1394,
+        "iou": 966.9095061,
+        "tiny": 1494,
+        "tinyHit": 824,
+        "maskF1": 0.6143676,
+        "maskPQ": 0.4261391,
+        "tinyRecall": 0.5515395
+      },
+      "covered": 22,
+      "cover": 0.3669203,
+      "objective": 0.4401227,
+      "eligible": false
+    },
+    "contact_repair_1": {
+      "config": {
+        "source": "contact",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 187,
+          "sumIoU": 128.7674972
+        },
+        "prior": {
+          "n": 100,
+          "hits": 81,
+          "sumIoU": 55.4744433
+        },
+        "both": 77,
+        "small": {
+          "n": 115,
+          "hits": 101,
+          "sumIoU": 71.5467227
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 14,
+          "sumIoU": 8.4384209
+        },
+        "maize": {
+          "n": 127,
+          "hits": 70,
+          "sumIoU": 45.8565945
+        },
+        "weed": {
+          "n": 144,
+          "hits": 117,
+          "sumIoU": 82.9109027
+        },
+        "complete": {
+          "n": 65,
+          "hits": 48,
+          "sumIoU": 34.1285211,
+          "predicted": 61,
+          "plants": 15,
+          "f1": 0.7619048,
+          "pq": 0.5417226
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 8
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 6
+        },
+        "eligible": 31,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2227,
+        "hit": 1399,
+        "iou": 970.5516007,
+        "tiny": 1494,
+        "tinyHit": 824,
+        "maskF1": 0.6237182,
+        "maskPQ": 0.4327025,
+        "tinyRecall": 0.5515395
+      },
+      "covered": 25,
+      "cover": 0.4163907,
+      "objective": 0.4798235,
+      "eligible": false
+    },
+    "contact_repair_2": {
+      "config": {
+        "source": "contact",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 187,
+          "sumIoU": 128.7407923
+        },
+        "prior": {
+          "n": 100,
+          "hits": 81,
+          "sumIoU": 55.4744433
+        },
+        "both": 77,
+        "small": {
+          "n": 115,
+          "hits": 101,
+          "sumIoU": 71.5467227
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 14,
+          "sumIoU": 8.4384209
+        },
+        "maize": {
+          "n": 127,
+          "hits": 70,
+          "sumIoU": 45.8565945
+        },
+        "weed": {
+          "n": 144,
+          "hits": 117,
+          "sumIoU": 82.8841978
+        },
+        "complete": {
+          "n": 65,
+          "hits": 48,
+          "sumIoU": 34.1285211,
+          "predicted": 61,
+          "plants": 15,
+          "f1": 0.7619048,
+          "pq": 0.5417226
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 8
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 6
+        },
+        "eligible": 31,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2216,
+        "hit": 1398,
+        "iou": 969.941197,
+        "tiny": 1494,
+        "tinyHit": 824,
+        "maskF1": 0.6248045,
+        "maskPQ": 0.4334933,
+        "tinyRecall": 0.5515395
+      },
+      "covered": 25,
+      "cover": 0.416639,
+      "objective": 0.4799794,
+      "eligible": false
+    },
+    "contact_repair_3": {
+      "config": {
+        "source": "contact",
+        "fix": "repair",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 176,
+          "sumIoU": 121.6098344
+        },
+        "prior": {
+          "n": 100,
+          "hits": 77,
+          "sumIoU": 52.8841126
+        },
+        "both": 73,
+        "small": {
+          "n": 115,
+          "hits": 101,
+          "sumIoU": 71.5467227
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.1798548
+        },
+        "maize": {
+          "n": 127,
+          "hits": 59,
+          "sumIoU": 38.6989317
+        },
+        "weed": {
+          "n": 144,
+          "hits": 117,
+          "sumIoU": 82.9109027
+        },
+        "complete": {
+          "n": 65,
+          "hits": 43,
+          "sumIoU": 30.6092224,
+          "predicted": 55,
+          "plants": 15,
+          "f1": 0.7166667,
+          "pq": 0.5101537
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 6
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 6
+        },
+        "eligible": 30,
+        "crossingParents": {
+          "n": 45,
+          "hits": 26
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2212,
+        "hit": 1395,
+        "iou": 967.6829068,
+        "tiny": 1494,
+        "tinyHit": 824,
+        "maskF1": 0.6240215,
+        "maskPQ": 0.4328709,
+        "tinyRecall": 0.5515395
+      },
+      "covered": 24,
+      "cover": 0.3988953,
+      "objective": 0.4599579,
+      "eligible": false
+    },
+    "contact_recovery_0": {
+      "config": {
+        "source": "contact",
+        "fix": "recovery",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 178,
+          "sumIoU": 123.5543699
+        },
+        "prior": {
+          "n": 100,
+          "hits": 80,
+          "sumIoU": 55.2743752
+        },
+        "both": 74,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.9981457
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 11,
+          "sumIoU": 6.5888947
+        },
+        "maize": {
+          "n": 127,
+          "hits": 64,
+          "sumIoU": 42.1571714
+        },
+        "weed": {
+          "n": 144,
+          "hits": 114,
+          "sumIoU": 81.3971985
+        },
+        "complete": {
+          "n": 65,
+          "hits": 49,
+          "sumIoU": 35.3073587,
+          "predicted": 65,
+          "plants": 15,
+          "f1": 0.7538462,
+          "pq": 0.5431901
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 6
+        },
+        "eligible": 26,
+        "crossingParents": {
+          "n": 45,
+          "hits": 23
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 65
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2279,
+        "hit": 1391,
+        "iou": 963.8316846,
+        "tiny": 1494,
+        "tinyHit": 822,
+        "maskF1": 0.6130454,
+        "maskPQ": 0.4247826,
+        "tinyRecall": 0.5502008
+      },
+      "covered": 21,
+      "cover": 0.3598015,
+      "objective": 0.4270696,
+      "eligible": false
+    },
+    "contact_recovery_1": {
+      "config": {
+        "source": "contact",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 180,
+          "sumIoU": 125.2742417
+        },
+        "prior": {
+          "n": 100,
+          "hits": 80,
+          "sumIoU": 55.4997053
+        },
+        "both": 75,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.9981457
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.2078628
+        },
+        "maize": {
+          "n": 127,
+          "hits": 66,
+          "sumIoU": 43.8770432
+        },
+        "weed": {
+          "n": 144,
+          "hits": 114,
+          "sumIoU": 81.3971985
+        },
+        "complete": {
+          "n": 65,
+          "hits": 47,
+          "sumIoU": 33.9654705,
+          "predicted": 60,
+          "plants": 15,
+          "f1": 0.752,
+          "pq": 0.5434475
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 6
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 6
+        },
+        "eligible": 30,
+        "crossingParents": {
+          "n": 45,
+          "hits": 26
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2230,
+        "hit": 1394,
+        "iou": 966.1474348,
+        "tiny": 1494,
+        "tinyHit": 822,
+        "maskF1": 0.6210737,
+        "maskPQ": 0.4304511,
+        "tinyRecall": 0.5502008
+      },
+      "covered": 25,
+      "cover": 0.41486,
+      "objective": 0.4633317,
+      "eligible": false
+    },
+    "contact_recovery_2": {
+      "config": {
+        "source": "contact",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 180,
+          "sumIoU": 125.2895603
+        },
+        "prior": {
+          "n": 100,
+          "hits": 80,
+          "sumIoU": 55.4997053
+        },
+        "both": 75,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.9981457
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.2078628
+        },
+        "maize": {
+          "n": 127,
+          "hits": 66,
+          "sumIoU": 43.8770432
+        },
+        "weed": {
+          "n": 144,
+          "hits": 114,
+          "sumIoU": 81.4125171
+        },
+        "complete": {
+          "n": 65,
+          "hits": 47,
+          "sumIoU": 33.9654705,
+          "predicted": 60,
+          "plants": 15,
+          "f1": 0.752,
+          "pq": 0.5434475
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 6
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 6
+        },
+        "eligible": 30,
+        "crossingParents": {
+          "n": 45,
+          "hits": 26
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2218,
+        "hit": 1393,
+        "iou": 965.6113413,
+        "tiny": 1494,
+        "tinyHit": 822,
+        "maskF1": 0.6222917,
+        "maskPQ": 0.4313654,
+        "tinyRecall": 0.5502008
+      },
+      "covered": 25,
+      "cover": 0.4151082,
+      "objective": 0.4635061,
+      "eligible": false
+    },
+    "contact_recovery_3": {
+      "config": {
+        "source": "contact",
+        "fix": "recovery",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 167,
+          "sumIoU": 116.7541246
+        },
+        "prior": {
+          "n": 100,
+          "hits": 76,
+          "sumIoU": 52.9007331
+        },
+        "both": 71,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.9981457
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 9,
+          "sumIoU": 5.4349898
+        },
+        "maize": {
+          "n": 127,
+          "hits": 53,
+          "sumIoU": 35.3569261
+        },
+        "weed": {
+          "n": 144,
+          "hits": 114,
+          "sumIoU": 81.3971985
+        },
+        "complete": {
+          "n": 65,
+          "hits": 40,
+          "sumIoU": 29.0595351,
+          "predicted": 50,
+          "plants": 15,
+          "f1": 0.6956522,
+          "pq": 0.5053832
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 3
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 6
+        },
+        "eligible": 28,
+        "crossingParents": {
+          "n": 45,
+          "hits": 24
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 65
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2210,
+        "hit": 1387,
+        "iou": 961.8770483,
+        "tiny": 1494,
+        "tinyHit": 822,
+        "maskF1": 0.6207205,
+        "maskPQ": 0.4304663,
+        "tinyRecall": 0.5502008
+      },
+      "covered": 23,
+      "cover": 0.3818439,
+      "objective": 0.4309431,
+      "eligible": false
+    },
+    "B-context_repair_0": {
+      "config": {
+        "source": "B-context",
+        "fix": "repair",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 189,
+          "sumIoU": 130.9218165
+        },
+        "prior": {
+          "n": 100,
+          "hits": 86,
+          "sumIoU": 59.2818018
+        },
+        "both": 79,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.4186176
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 11,
+          "sumIoU": 6.8604828
+        },
+        "maize": {
+          "n": 127,
+          "hits": 73,
+          "sumIoU": 48.7811355
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.140681
+        },
+        "complete": {
+          "n": 65,
+          "hits": 50,
+          "sumIoU": 35.7014124,
+          "predicted": 66,
+          "plants": 15,
+          "f1": 0.7633588,
+          "pq": 0.5450597
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 3
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 34,
+        "crossingParents": {
+          "n": 45,
+          "hits": 28
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2018,
+        "hit": 1360,
+        "iou": 952.7599252,
+        "tiny": 1494,
+        "tinyHit": 796,
+        "maskF1": 0.6359598,
+        "maskPQ": 0.4455272,
+        "tinyRecall": 0.5327979
+      },
+      "covered": 25,
+      "cover": 0.4427449,
+      "objective": 0.4902246,
+      "eligible": false
+    },
+    "B-context_repair_1": {
+      "config": {
+        "source": "B-context",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 190,
+          "sumIoU": 131.2949914
+        },
+        "prior": {
+          "n": 100,
+          "hits": 83,
+          "sumIoU": 57.2079534
+        },
+        "both": 78,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.4186176
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 8.0466019
+        },
+        "maize": {
+          "n": 127,
+          "hits": 74,
+          "sumIoU": 49.1543104
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.140681
+        },
+        "complete": {
+          "n": 65,
+          "hits": 50,
+          "sumIoU": 35.7014124,
+          "predicted": 66,
+          "plants": 15,
+          "f1": 0.7633588,
+          "pq": 0.5450597
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 36,
+        "crossingParents": {
+          "n": 45,
+          "hits": 30
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 71
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1997,
+        "hit": 1359,
+        "iou": 952.3369375,
+        "tiny": 1494,
+        "tinyHit": 796,
+        "maskF1": 0.6386278,
+        "maskPQ": 0.4475268,
+        "tinyRecall": 0.5327979
+      },
+      "covered": 28,
+      "cover": 0.4950386,
+      "objective": 0.5176055,
+      "eligible": true
+    },
+    "B-context_repair_2": {
+      "config": {
+        "source": "B-context",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 190,
+          "sumIoU": 131.2949914
+        },
+        "prior": {
+          "n": 100,
+          "hits": 83,
+          "sumIoU": 57.2079534
+        },
+        "both": 78,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.4186176
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 8.0466019
+        },
+        "maize": {
+          "n": 127,
+          "hits": 74,
+          "sumIoU": 49.1543104
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.140681
+        },
+        "complete": {
+          "n": 65,
+          "hits": 50,
+          "sumIoU": 35.7014124,
+          "predicted": 66,
+          "plants": 15,
+          "f1": 0.7633588,
+          "pq": 0.5450597
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 36,
+        "crossingParents": {
+          "n": 45,
+          "hits": 30
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 71
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1995,
+        "hit": 1359,
+        "iou": 952.5102457,
+        "tiny": 1494,
+        "tinyHit": 796,
+        "maskF1": 0.6389281,
+        "maskPQ": 0.4478186,
+        "tinyRecall": 0.5327979
+      },
+      "covered": 28,
+      "cover": 0.4950386,
+      "objective": 0.5176493,
+      "eligible": true
+    },
+    "B-context_repair_3": {
+      "config": {
+        "source": "B-context",
+        "fix": "repair",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 173,
+          "sumIoU": 119.8054721
+        },
+        "prior": {
+          "n": 100,
+          "hits": 79,
+          "sumIoU": 54.5244697
+        },
+        "both": 74,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.4186176
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 11,
+          "sumIoU": 6.6356138
+        },
+        "maize": {
+          "n": 127,
+          "hits": 57,
+          "sumIoU": 37.6647911
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.140681
+        },
+        "complete": {
+          "n": 65,
+          "hits": 42,
+          "sumIoU": 30.2041048,
+          "predicted": 51,
+          "plants": 15,
+          "f1": 0.7241379,
+          "pq": 0.5207604
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 3
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 29,
+        "crossingParents": {
+          "n": 45,
+          "hits": 24
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 64
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1979,
+        "hit": 1349,
+        "iou": 945.8113545,
+        "tiny": 1494,
+        "tinyHit": 796,
+        "maskF1": 0.636621,
+        "maskPQ": 0.446348,
+        "tinyRecall": 0.5327979
+      },
+      "covered": 24,
+      "cover": 0.412249,
+      "objective": 0.4515673,
+      "eligible": false
+    },
+    "B-context_recovery_0": {
+      "config": {
+        "source": "B-context",
+        "fix": "recovery",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 188,
+          "sumIoU": 129.9822744
+        },
+        "prior": {
+          "n": 100,
+          "hits": 87,
+          "sumIoU": 59.5022479
+        },
+        "both": 80,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.5919352
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.5169423
+        },
+        "maize": {
+          "n": 127,
+          "hits": 72,
+          "sumIoU": 47.8980489
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.0842256
+        },
+        "complete": {
+          "n": 65,
+          "hits": 49,
+          "sumIoU": 35.0813736,
+          "predicted": 68,
+          "plants": 15,
+          "f1": 0.7368421,
+          "pq": 0.5275395
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 33,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2018,
+        "hit": 1362,
+        "iou": 951.951485,
+        "tiny": 1494,
+        "tinyHit": 797,
+        "maskF1": 0.636895,
+        "maskPQ": 0.4451492,
+        "tinyRecall": 0.5334672
+      },
+      "covered": 26,
+      "cover": 0.4378693,
+      "objective": 0.4872477,
+      "eligible": false
+    },
+    "B-context_recovery_1": {
+      "config": {
+        "source": "B-context",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 186,
+          "sumIoU": 128.6511936
+        },
+        "prior": {
+          "n": 100,
+          "hits": 84,
+          "sumIoU": 57.4827609
+        },
+        "both": 78,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.5919352
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 14,
+          "sumIoU": 8.7812646
+        },
+        "maize": {
+          "n": 127,
+          "hits": 70,
+          "sumIoU": 46.566968
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.0842256
+        },
+        "complete": {
+          "n": 65,
+          "hits": 49,
+          "sumIoU": 35.0813736,
+          "predicted": 68,
+          "plants": 15,
+          "f1": 0.7368421,
+          "pq": 0.5275395
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 6
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 33,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 69
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1996,
+        "hit": 1359,
+        "iou": 950.4639479,
+        "tiny": 1494,
+        "tinyHit": 797,
+        "maskF1": 0.6387779,
+        "maskPQ": 0.4467516,
+        "tinyRecall": 0.5334672
+      },
+      "covered": 27,
+      "cover": 0.4579876,
+      "objective": 0.4973149,
+      "eligible": true
+    },
+    "B-context_recovery_2": {
+      "config": {
+        "source": "B-context",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 186,
+          "sumIoU": 128.6511936
+        },
+        "prior": {
+          "n": 100,
+          "hits": 84,
+          "sumIoU": 57.4827609
+        },
+        "both": 78,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.5919352
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 14,
+          "sumIoU": 8.7812646
+        },
+        "maize": {
+          "n": 127,
+          "hits": 70,
+          "sumIoU": 46.566968
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.0842256
+        },
+        "complete": {
+          "n": 65,
+          "hits": 49,
+          "sumIoU": 35.0813736,
+          "predicted": 68,
+          "plants": 15,
+          "f1": 0.7368421,
+          "pq": 0.5275395
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 6
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 33,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 69
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1994,
+        "hit": 1359,
+        "iou": 950.64264,
+        "tiny": 1494,
+        "tinyHit": 797,
+        "maskF1": 0.6390783,
+        "maskPQ": 0.4470457,
+        "tinyRecall": 0.5334672
+      },
+      "covered": 27,
+      "cover": 0.4579876,
+      "objective": 0.497359,
+      "eligible": true
+    },
+    "B-context_recovery_3": {
+      "config": {
+        "source": "B-context",
+        "fix": "recovery",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 175,
+          "sumIoU": 121.1758833
+        },
+        "prior": {
+          "n": 100,
+          "hits": 80,
+          "sumIoU": 54.9117897
+        },
+        "both": 74,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.5919352
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 8.0344133
+        },
+        "maize": {
+          "n": 127,
+          "hits": 59,
+          "sumIoU": 39.0916577
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.0842256
+        },
+        "complete": {
+          "n": 65,
+          "hits": 42,
+          "sumIoU": 30.1770345,
+          "predicted": 55,
+          "plants": 15,
+          "f1": 0.7,
+          "pq": 0.5029506
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 33,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 1982,
+        "hit": 1354,
+        "iou": 946.9286687,
+        "tiny": 1494,
+        "tinyHit": 797,
+        "maskF1": 0.6385286,
+        "maskPQ": 0.4465591,
+        "tinyRecall": 0.5334672
+      },
+      "covered": 28,
+      "cover": 0.463709,
+      "objective": 0.4903116,
+      "eligible": false
+    },
+    "B-contact_repair_0": {
+      "config": {
+        "source": "B-contact",
+        "fix": "repair",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 188,
+          "sumIoU": 130.1194687
+        },
+        "prior": {
+          "n": 100,
+          "hits": 84,
+          "sumIoU": 57.7862837
+        },
+        "both": 79,
+        "small": {
+          "n": 115,
+          "hits": 100,
+          "sumIoU": 71.054879
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 14,
+          "sumIoU": 8.3803483
+        },
+        "maize": {
+          "n": 127,
+          "hits": 70,
+          "sumIoU": 46.4981038
+        },
+        "weed": {
+          "n": 144,
+          "hits": 118,
+          "sumIoU": 83.6213649
+        },
+        "complete": {
+          "n": 65,
+          "hits": 49,
+          "sumIoU": 35.2348011,
+          "predicted": 67,
+          "plants": 15,
+          "f1": 0.7424242,
+          "pq": 0.5338606
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 6
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 32,
+        "crossingParents": {
+          "n": 45,
+          "hits": 27
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 69
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2105,
+        "hit": 1368,
+        "iou": 954.8768492,
+        "tiny": 1494,
+        "tinyHit": 800,
+        "maskF1": 0.6269478,
+        "maskPQ": 0.4376154,
+        "tinyRecall": 0.5354752
+      },
+      "covered": 28,
+      "cover": 0.4749777,
+      "objective": 0.4937715,
+      "eligible": true
+    },
+    "B-contact_repair_1": {
+      "config": {
+        "source": "B-contact",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 188,
+          "sumIoU": 130.0243846
+        },
+        "prior": {
+          "n": 100,
+          "hits": 83,
+          "sumIoU": 57.0364753
+        },
+        "both": 80,
+        "small": {
+          "n": 115,
+          "hits": 100,
+          "sumIoU": 71.054879
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 15,
+          "sumIoU": 9.0240176
+        },
+        "maize": {
+          "n": 127,
+          "hits": 70,
+          "sumIoU": 46.4030197
+        },
+        "weed": {
+          "n": 144,
+          "hits": 118,
+          "sumIoU": 83.6213649
+        },
+        "complete": {
+          "n": 65,
+          "hits": 47,
+          "sumIoU": 33.8931285,
+          "predicted": 62,
+          "plants": 15,
+          "f1": 0.7401575,
+          "pq": 0.5337501
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 7
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 35,
+        "crossingParents": {
+          "n": 45,
+          "hits": 29
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 71
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2068,
+        "hit": 1368,
+        "iou": 955.5439361,
+        "tiny": 1494,
+        "tinyHit": 800,
+        "maskF1": 0.6323088,
+        "maskPQ": 0.4416658,
+        "tinyRecall": 0.5354752
+      },
+      "covered": 30,
+      "cover": 0.5144768,
+      "objective": 0.5210586,
+      "eligible": true
+    },
+    "B-contact_repair_2": {
+      "config": {
+        "source": "B-contact",
+        "fix": "repair",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 188,
+          "sumIoU": 130.0243846
+        },
+        "prior": {
+          "n": 100,
+          "hits": 83,
+          "sumIoU": 57.0364753
+        },
+        "both": 80,
+        "small": {
+          "n": 115,
+          "hits": 100,
+          "sumIoU": 71.054879
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 15,
+          "sumIoU": 9.0240176
+        },
+        "maize": {
+          "n": 127,
+          "hits": 70,
+          "sumIoU": 46.4030197
+        },
+        "weed": {
+          "n": 144,
+          "hits": 118,
+          "sumIoU": 83.6213649
+        },
+        "complete": {
+          "n": 65,
+          "hits": 47,
+          "sumIoU": 33.8931285,
+          "predicted": 62,
+          "plants": 15,
+          "f1": 0.7401575,
+          "pq": 0.5337501
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 7
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 35,
+        "crossingParents": {
+          "n": 45,
+          "hits": 29
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 71
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2063,
+        "hit": 1367,
+        "iou": 954.9365765,
+        "tiny": 1494,
+        "tinyHit": 800,
+        "maskF1": 0.6325775,
+        "maskPQ": 0.4418957,
+        "tinyRecall": 0.5354752
+      },
+      "covered": 30,
+      "cover": 0.5144768,
+      "objective": 0.5210931,
+      "eligible": true
+    },
+    "B-contact_repair_3": {
+      "config": {
+        "source": "B-contact",
+        "fix": "repair",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 177,
+          "sumIoU": 122.8531271
+        },
+        "prior": {
+          "n": 100,
+          "hits": 79,
+          "sumIoU": 54.4135425
+        },
+        "both": 76,
+        "small": {
+          "n": 115,
+          "hits": 100,
+          "sumIoU": 71.054879
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 7.7643447
+        },
+        "maize": {
+          "n": 127,
+          "hits": 59,
+          "sumIoU": 39.2317622
+        },
+        "weed": {
+          "n": 144,
+          "hits": 118,
+          "sumIoU": 83.6213649
+        },
+        "complete": {
+          "n": 65,
+          "hits": 42,
+          "sumIoU": 30.5010078,
+          "predicted": 56,
+          "plants": 15,
+          "f1": 0.6942149,
+          "pq": 0.5041489
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 8
+        },
+        "eligible": 35,
+        "crossingParents": {
+          "n": 45,
+          "hits": 29
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2054,
+        "hit": 1362,
+        "iou": 951.2515011,
+        "tiny": 1494,
+        "tinyHit": 800,
+        "maskF1": 0.6315789,
+        "maskPQ": 0.441109,
+        "tinyRecall": 0.5354752
+      },
+      "covered": 30,
+      "cover": 0.5141238,
+      "objective": 0.5093159,
+      "eligible": false
+    },
+    "B-contact_recovery_0": {
+      "config": {
+        "source": "B-contact",
+        "fix": "recovery",
+        "post": null
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 181,
+          "sumIoU": 125.7756515
+        },
+        "prior": {
+          "n": 100,
+          "hits": 82,
+          "sumIoU": 56.3216097
+        },
+        "both": 76,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.9297125
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 12,
+          "sumIoU": 7.5944616
+        },
+        "maize": {
+          "n": 127,
+          "hits": 65,
+          "sumIoU": 43.3126506
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.4630009
+        },
+        "complete": {
+          "n": 65,
+          "hits": 49,
+          "sumIoU": 35.1631879,
+          "predicted": 67,
+          "plants": 15,
+          "f1": 0.7424242,
+          "pq": 0.5327756
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 3
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 9
+        },
+        "eligible": 32,
+        "crossingParents": {
+          "n": 45,
+          "hits": 26
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 68
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2105,
+        "hit": 1370,
+        "iou": 954.7177115,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6278643,
+        "maskPQ": 0.4375425,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 28,
+      "cover": 0.4718201,
+      "objective": 0.4832236,
+      "eligible": false
+    },
+    "B-contact_recovery_1": {
+      "config": {
+        "source": "B-contact",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 182,
+          "sumIoU": 126.2729774
+        },
+        "prior": {
+          "n": 100,
+          "hits": 81,
+          "sumIoU": 55.5978026
+        },
+        "both": 76,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.9297125
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 14,
+          "sumIoU": 8.7918406
+        },
+        "maize": {
+          "n": 127,
+          "hits": 66,
+          "sumIoU": 43.8099765
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.4630009
+        },
+        "complete": {
+          "n": 65,
+          "hits": 47,
+          "sumIoU": 33.7945188,
+          "predicted": 61,
+          "plants": 15,
+          "f1": 0.7460317,
+          "pq": 0.5364209
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 9
+        },
+        "eligible": 35,
+        "crossingParents": {
+          "n": 45,
+          "hits": 28
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2070,
+        "hit": 1371,
+        "iou": 955.7790213,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6334026,
+        "maskPQ": 0.4415703,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 30,
+      "cover": 0.5111523,
+      "objective": 0.5146249,
+      "eligible": false
+    },
+    "B-contact_recovery_2": {
+      "config": {
+        "source": "B-contact",
+        "fix": "recovery",
+        "post": [
+          2.25,
+          1.5
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 182,
+          "sumIoU": 126.2856556
+        },
+        "prior": {
+          "n": 100,
+          "hits": 81,
+          "sumIoU": 55.5978026
+        },
+        "both": 76,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.9416217
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 14,
+          "sumIoU": 8.8045188
+        },
+        "maize": {
+          "n": 127,
+          "hits": 66,
+          "sumIoU": 43.8099765
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.4756791
+        },
+        "complete": {
+          "n": 65,
+          "hits": 47,
+          "sumIoU": 33.7945188,
+          "predicted": 61,
+          "plants": 15,
+          "f1": 0.7460317,
+          "pq": 0.5364209
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 5
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 9
+        },
+        "eligible": 35,
+        "crossingParents": {
+          "n": 45,
+          "hits": 28
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 70
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2064,
+        "hit": 1370,
+        "iou": 955.205417,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6338191,
+        "maskPQ": 0.4419178,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 30,
+      "cover": 0.5115427,
+      "objective": 0.5147356,
+      "eligible": false
+    },
+    "B-contact_recovery_3": {
+      "config": {
+        "source": "B-contact",
+        "fix": "recovery",
+        "post": [
+          2.7,
+          1
+        ]
+      },
+      "all": {
+        "all": {
+          "n": 271,
+          "hits": 172,
+          "sumIoU": 119.6852452
+        },
+        "prior": {
+          "n": 100,
+          "hits": 77,
+          "sumIoU": 53.0349604
+        },
+        "both": 72,
+        "small": {
+          "n": 115,
+          "hits": 98,
+          "sumIoU": 69.9297125
+        },
+        "overlap": {
+          "n": 53,
+          "hits": 13,
+          "sumIoU": 8.0446708
+        },
+        "maize": {
+          "n": 127,
+          "hits": 56,
+          "sumIoU": 37.2222443
+        },
+        "weed": {
+          "n": 144,
+          "hits": 116,
+          "sumIoU": 82.4630009
+        },
+        "complete": {
+          "n": 65,
+          "hits": 42,
+          "sumIoU": 30.3878937,
+          "predicted": 55,
+          "plants": 15,
+          "f1": 0.7,
+          "pq": 0.5064649
+        },
+        "maizeCrossings": {
+          "n": 33,
+          "hits": 4
+        },
+        "weedCrossings": {
+          "n": 20,
+          "hits": 9
+        },
+        "eligible": 35,
+        "crossingParents": {
+          "n": 45,
+          "hits": 28
+        },
+        "anyParents": {
+          "n": 89,
+          "hits": 69
+        }
+      },
+      "field": {
+        "ref": 2259,
+        "pred": 2056,
+        "hit": 1368,
+        "iou": 953.6858466,
+        "tiny": 1494,
+        "tinyHit": 801,
+        "maskF1": 0.6340672,
+        "maskPQ": 0.4420328,
+        "tinyRecall": 0.5361446
+      },
+      "covered": 30,
+      "cover": 0.5111875,
+      "objective": 0.507236,
+      "eligible": false
+    }
+  }
+}

@@ -49,3 +49,6 @@ Thumbs.db
 !seven/overlap/transfer/leaf.f16
 !seven/overlap/boundary/leaf.f16
 !seven/overlap/layered/leaf.f16
+!seven/parents/context/parent.f16
+!seven/parents/contact/parent.f16
+!seven/parents/recovery/mask.f16

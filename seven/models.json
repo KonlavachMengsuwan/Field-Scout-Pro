@@ -10,5 +10,7 @@
   "detail/box/box.f16": "bd8d7f8d75296275cc1f0c2c45fc3ccdc488b344517f35f1a8eec4564f0baaba",
   "crowd/repair/mask.f16": "035c6aab88c0c38a3d20e19eeb1dae7869b061e29a39a91d0fc7fb6b2676f32e",
   "crowd/mixed/leaf.f16": "5ad66dfede8af9765fc35980077d3213a2e879fc2c22edd6eab454cef91e52b5",
-  "overlap/layered/leaf.f16": "d9ed71cafafacfccbeb213f4997c0bae0266c4ec670dc828a40293828a11bf3a"
+  "overlap/layered/leaf.f16": "d9ed71cafafacfccbeb213f4997c0bae0266c4ec670dc828a40293828a11bf3a",
+  "parents/context/parent.f16": "de4a8c80938b24787ecc80fe5a6b15994933d482201c7958724172edc527c8bc",
+  "parents/contact/parent.f16": "aa1e5e1ed00074b4abbe587ac98bb98bb686ea9a92d80047d573ec53224ee7bd"
 }

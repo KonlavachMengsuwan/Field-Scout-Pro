@@ -10,9 +10,21 @@ The seven views cover plant and leaf detection, semantic segmentation, plant pan
 
 Your browser loads the models automatically and processes the photo on your device. No account or model kit is required. The seven-view models use WeedsGalore, SoyCotton v3 and PS-Plant. All three datasets and the released browser weights use [CC BY 4.0](seven/SOURCES.md).
 
-**Separate overlapping leaves automatically.** [Open Leaf boundaries](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html#overlap) or choose **Dense weeds**. Select **Leaf instances** and **Inspect neighbors** to see where plants meet. Use **Photo only** to compare the edges. You can switch back to **Crowded leaves** on the same photo. Neither mode requires drawing.
+**Which mask should I try?** Start with [Plant groups](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html#parents), the new default for maize and weeds. Choose **Dense weeds** and **Review joins** to see where the model grouped fragments into one plant. Check the original photograph before accepting a join. Use **Leaf matching** to switch modes on the same image.
 
-The new default matched **22 of 97 visibly overlapping leaves (22.7%)**, up from **17 (17.5%)** with Crowded leaves. Matches increased from 241 to 248 of 476 marked leaves overall and from 98 to 101 of 181 small weed leaves. The model still missed 75 marked crossings. These are exploratory joint plant and leaf matches on 19 images from one field. Closely inspect dense areas before using counts.
+| Goal | Browser mode | Test result |
+| --- | --- | --- |
+| Inspect fragmented plants | [Plant groups](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html#parents) | Plant mask F1 rose from 55.95% to 56.40%. Overlapping leaf matches stayed at 22/97. |
+| Separate crossing blades | [Plant ensemble](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html#blend) | 28/97 matched (28.9%), up from 22/97. Small weed leaf matches fell from 101 to 99 of 181. |
+| Inspect small weeds | [Plant context](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html#context) | 613/1,321 tiny weed plants matched, up from 590. Plant mask F1 reached 56.94%. |
+
+All comparisons use **Leaf boundaries** as the reference. Plant groups won on validation. The ensemble and context results are exploratory. Only eight test photos had marked overlaps, and the ensemble gained matches in two of them. Most crossings remain unresolved.
+
+[Side-by-side field images and results](seven/parents/README.md) · [Three training runs and 40 validation settings](seven/parents/training.md) · [Paired uncertainty estimates](seven/parents/intervals.json)
+
+**Earlier automatic leaf comparison.** [Open Leaf boundaries](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html#overlap) or choose **Dense weeds**. Select **Leaf instances** and **Inspect neighbors** to see where plants meet. Use **Photo only** to compare the edges. You can switch back to **Crowded leaves** on the same photo. Neither mode requires drawing.
+
+Leaf boundaries matched **22 of 97 visibly overlapping leaves (22.7%)**, up from **17 (17.5%)** with Crowded leaves. Matches increased from 241 to 248 of 476 marked leaves overall and from 98 to 101 of 181 small weed leaves. The model still missed 75 marked crossings. These are exploratory joint plant and leaf matches on 19 images from one field. Closely inspect dense areas before using counts.
 
 [Leaf boundaries study and field examples](seven/overlap/README.md) · [Four training runs and reproducible evaluation](seven/overlap/training.md) · [Paired uncertainty estimates](seven/overlap/intervals.json)
 

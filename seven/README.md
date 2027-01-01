@@ -2,7 +2,9 @@
 
 [Open the browser tool](https://konlavachmengsuwan.github.io/Field-Scout-Pro/field.html) · [Page source](../field.html) · [Training code](train.py) · [Evaluation code](evaluate.cjs) · [Credits and reuse](SOURCES.md)
 
-**Leaf boundaries** is the default for maize and weeds. It combines field training with manual leaf masks from the University of Edinburgh’s PS-Plant dataset. [Compare the two automatic modes](overlap/README.md) and [reproduce the training and testing](overlap/training.md).
+**Plant groups** is the default for maize and weeds. It reconnects fragments after plant mask correction. Choose **Review joins** to inspect a group against the original photo. Try **Plant ensemble** for crossing leaves or **Plant context** for small weeds. The optional models showed different strengths in a single field. [Compare the six tested configurations](parents/README.md) and [reproduce the training and selection](parents/training.md).
+
+**Leaf boundaries** retains the preceding plant masks. It combines field training with manual leaf masks from the University of Edinburgh’s PS-Plant dataset. [Compare the two automatic modes](overlap/README.md) and [reproduce the training and testing](overlap/training.md).
 
 **Crowded leaves** remains available. It revises automatic plant masks before separating blades. Use **Inspect neighbors** to review nearby plants without drawing a box. See the [overlap comparison](crowd/README.md) and [training protocol](crowd/training.md).
 

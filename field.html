@@ -8,8 +8,8 @@
 <title>Seven views · Field Scout Pro</title>
 <meta name="description" content="Detect maize and weeds, outline visible leaves and inspect parent plants in your own field photo. Seven views run in the browser with no separate model kit.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23103e33'/%3E%3Cpath fill='%23ddf49d' d='M18 29Q3 28 5 13Q21 13 18 29M20 24Q17 5 35 6Q36 24 20 24'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="seven/field.css?v=6">
-<script src="seven/ui.js?v=6" defer></script>
+<link rel="stylesheet" href="seven/field.css?v=7">
+<script src="seven/ui.js?v=7" defer></script>
 </head>
 <body>
 <header><nav>
@@ -29,7 +29,7 @@
 <div><label for="domain">Field type</label>
 <select id="domain"><option value="field">Maize &amp; weeds · 7 views</option><option value="soy">Soybean &amp; cotton · leaves only</option></select></div>
 <div id="methodRow"><label for="profile">Leaf matching</label>
-<select id="profile"><option id="overlap" value="overlap">Leaf boundaries</option><option id="crowd" value="crowd">Crowded leaves</option><option value="detail">Leaf detail</option><option value="stem">Stem links</option><option value="updated">Updated</option><option value="original">Original</option></select></div>
+<select id="profile"><option id="parents" value="parents">Plant groups</option><option id="blend" value="blend">Plant ensemble</option><option id="context" value="context">Plant context</option><option id="overlap" value="overlap">Leaf boundaries</option><option id="crowd" value="crowd">Crowded leaves</option><option value="detail">Leaf detail</option><option value="stem">Stem links</option><option value="updated">Updated</option><option value="original">Original</option></select></div>
 <div class="samples" aria-label="Sample photos"><span>Try a sample</span>
 <button data-photo="row">Maize row</button><button data-photo="dense">Dense weeds</button><button data-photo="cotton">Broad leaves</button></div>
 </div>
@@ -51,6 +51,7 @@
 <div class="work">
 <div class="workHeading"><h2 id="viewTitle">Plants &amp; leaves</h2><button id="original" aria-pressed="false" disabled>Photo only</button></div>
 <div class="isolate" id="crowdTools" hidden>
+<button type="button" id="reviewJoin" hidden disabled>Review joins</button>
 <button type="button" id="inspectGroup" disabled>Inspect neighbors</button>
 <span id="crowdInfo" role="status">Automatic analysis · The model checks nearby plants and separates visible leaves.</span>
 </div>
@@ -99,17 +100,20 @@
 <section id="about">
 <div class="over">Research notes &nbsp; / &nbsp; Seven views</div>
 <h2>Which leaves belong to the same plant?</h2>
+<p class="study"><b>Plant groups</b> reconnects fragments that point to the same plant center. Where joins occur, use <b>Review joins</b> to zoom in and <b>Photo only</b> to check whether the pieces belong together. Nearby plants can merge by mistake. On the test photos it matched five more leaves overall and the same 22 of 97 overlapping leaves as Leaf boundaries. <a href="guide.html#parents">See the parent mask study ↗</a></p>
+<p class="study"><b>Plant ensemble</b> also uses a second network trained on touching plants. It runs more slowly. It matched 28 of 97 overlapping leaves in an exploratory comparison, up from 22, but matched two fewer small weed leaves. <b>Plant context</b> uses a model trained with a wider field of view. It had the highest plant mask F1 of the six tested configurations (56.9%). Choose <b>Leaf boundaries</b> to compare the previous masks. Plant numbers can change across modes.</p>
 <p class="study"><b>Leaf boundaries</b> uses additional hand-traced leaf masks from the University of Edinburgh’s PS-Plant dataset. Choose <b>Leaf instances</b> to see individual blades. Compare with <b>Crowded leaves</b> on the same photo. On the same one-field test panel, automatic matches rose from 17 to 22 of 97 overlapping leaves. The model still missed most crossings. <a href="guide.html#overlap">Read the field comparison ↗</a></p>
-<p class="study">Both modes run automatically on maize and weed photos. Try <b>Dense weeds</b> and choose <b>Inspect neighbors</b> to zoom in on nearby plants. Use <b>Photo only</b> to compare the visible boundaries. Nearby outlines can touch without overlapping. <a href="guide.html#crowd">See the overlap study ↗</a></p>
+<p class="study">These modes run automatically on maize and weed photos. Try <b>Dense weeds</b> and choose <b>Inspect neighbors</b> to zoom in on nearby plants. Use <b>Photo only</b> to compare the visible boundaries. Nearby outlines can touch without overlapping. <a href="guide.html#crowd">See the overlap study ↗</a></p>
 <p class="study"><b>Leaf detail</b> zooms in on each detected plant to separate visible blades. Try <b>Dense weeds</b>, click a plant and choose <b>Zoom to plant</b>. Switch to <b>Stem links</b> for the previous leaf masks. Both modes use the same plant IDs. <a href="guide.html#detail">Compare leaf masks and test results ↗</a></p>
-<p class="study">Choose <b>Leaf instances</b>, select a leaf and choose <b>Show parent plant</b>. Follow the numbered leaf links to inspect its neighbors. With <b>Leaf boundaries</b>, <b>Crowded leaves</b>, <b>Leaf detail</b> or <b>Stem links</b>, the line connects a point inside each blade to its estimated visible base and then to a shared plant junction. Leaves can hide the stem. The line is a visual guide and may cross another leaf. <b>Updated</b> keeps the same masks without estimating endpoints. <b>Original</b> runs the earlier, faster models. <a href="guide.html#stem">See how we tested the connections ↗</a></p>
+<p class="study">Choose <b>Leaf instances</b>, select a leaf and choose <b>Show parent plant</b>. Follow the numbered leaf links to inspect its neighbors. With <b>Plant groups</b>, <b>Plant context</b>, <b>Plant ensemble</b>, <b>Leaf boundaries</b>, <b>Crowded leaves</b>, <b>Leaf detail</b> or <b>Stem links</b>, the line connects a point inside each blade to its estimated visible base and then to a shared plant junction. Leaves can hide the stem. The line is a visual guide and may cross another leaf. <b>Updated</b> keeps the same masks without estimating endpoints. <b>Original</b> runs the earlier, faster models. <a href="guide.html#stem">See how we tested the connections ↗</a></p>
 <div class="notes">
 <div><h3>Choose a comparable view</h3><p>For all seven tasks, use a close, straight-down view of young maize with weeds. The training images span roughly 1.5 m. Distant landscape photos and unfamiliar crops can give misleading results. The soybean and cotton option supports two leaf views only.</p></div>
 <div><h3>Check the outlines</h3><p>A plant can be split into several masks, or two plants can merge. Leaf links are experimental. Tiny leaves, overlapping plants and shaded areas are especially hard to resolve. These predictions are for field inspection and research.</p></div>
 <div><h3>Keep your photo local</h3><p>Drop a JPEG, PNG or WebP up to 32 MB and 50 megapixels. Your browser loads small model files automatically. It sends no photos, filenames or predictions to a server. Images are resized for analysis. Exports refer to that grid.</p></div>
 </div>
 <details><summary>How the seven views were trained and tested</summary>
-<p>We trained our original networks from scratch on openly licensed photos, adding 203 AI-assisted leaf outlines. Updated matching gives extra weight to neighboring plants and evaluates each photo at four rotations. We trained the leaf network at two scales. Original matching uses one pass and can be faster on smaller devices. All six options are separate from the v1.1 YOLO detector. The seven-view tool estimates maize, weed and visible leaf instances. It does not identify the twelve weed species or reproduce the full model kit’s settings.</p>
+<p>We trained our original networks from scratch on openly licensed photos, adding 203 AI-assisted leaf outlines. Updated matching gives extra weight to neighboring plants and evaluates each photo at four rotations. We trained the leaf network at two scales. Original matching uses one pass and can be faster on smaller devices. All nine options are separate from the v1.1 YOLO detector. The seven-view tool estimates maize, weed and visible leaf instances. It does not identify the twelve weed species or reproduce the full model kit’s settings.</p>
+<p>Plant groups, Plant context and Plant ensemble use the same leaf network as Leaf boundaries. The exported hierarchy records the number of source masks per final plant in <code>sourceMasks</code> for both grouping modes. <a href="guide.html#parent-training">Training and selection</a></p>
 <p>Leaf boundaries uses two orientations per plant and enlarges the view of plants covering at least 400 analysis pixels. The training images include grayscale Arabidopsis plants with simulated color and overlaps. <a href="guide.html#overlap-training">Training and test design</a></p>
 <p>On 19 test photos from one field, Crowded leaves matched 17 of 97 visibly overlapping leaves, up from 13 with Leaf detail. Both matched 6 of 28 on newly marked plants. Most crossings remain unresolved. The reference outlines were AI-assisted. <a href="guide.html#crowd">Compare masks and results</a></p>
 <p>Leaf boundaries and Crowded leaves both start from automatic plant masks, check the outlines of up to 64 larger plants and estimate individual leaves on up to 320 plants. Leaves can hide each other. The colored regions estimate visible tissue only. Check the original photo before using counts or boundaries. <a href="guide.html#crowd-training">Model and training details</a></p>
